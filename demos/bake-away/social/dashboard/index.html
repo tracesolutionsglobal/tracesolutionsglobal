@@ -85,6 +85,7 @@ h1 { font-size: clamp(28px, 4vw, 40px); line-height: 1.1; }
 .row { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px; }
 .card h3 { font-size: 18px; line-height: 1.25; }
 .pill { font-size: 12px; font-weight: 700; border-radius: 99px; padding: 3px 10px; white-space: nowrap; }
+.kind { color: var(--ink); } .kind.photo { color: var(--gold); }
 .pill.posted { background: var(--ok-bg); color: var(--ok); }
 .pill.ready { background: var(--ready-bg); color: var(--ready); }
 .pill.planned { background: var(--plan-bg); color: var(--plan); }
@@ -112,7 +113,7 @@ footer { color: var(--muted); font-size: 13px; display: grid; gap: 4px; }
     <div class="head-text">
       <span class="eyebrow">@bake_away_sl · December 2026</span>
       <h1>Christmas Post Calendar</h1>
-      <span class="sub">One post every day, 1–25 December. New designs are made in Canva on their posting morning and go live at 11:37 AM.</span>
+      <span class="sub">One post every day, 1–25 December: two offer posters, then a real-looking cake photo. New posts are made on their posting morning and go live at 11:37 AM.</span>
     </div>
     <div class="stats" id="stats"></div>
   </header>
@@ -128,6 +129,7 @@ footer { color: var(--muted); font-size: 13px; display: grid; gap: 4px; }
         <button type="button" id="f-posted" data-f="posted" aria-pressed="false">Posted</button>
         <button type="button" id="f-ready" data-f="ready" aria-pressed="false">Ready</button>
         <button type="button" id="f-planned" data-f="planned" aria-pressed="false">Coming up</button>
+        <button type="button" id="f-photo" data-f="photo" aria-pressed="false">Cake photos</button>
       </div>
     </div>
     <div class="grid" id="grid"><div class="empty">Loading the post calendar…</div></div>
@@ -152,7 +154,7 @@ try { filter = localStorage.getItem('ba-filter') || 'all'; } catch (e) {}
 function media(p, big) {
   const chip = `<div class="datechip"><b>${fmt(p.date, { day: 'numeric' })}</b><span>${fmt(p.date, { month: 'short' })} · ${fmt(p.date, { weekday: 'short' })}</span></div>`;
   if (p.image) return `<div class="media"><img src="${esc(p.image)}" alt="${esc(p.theme)} post design" loading="${big ? 'eager' : 'lazy'}">${chip}</div>`;
-  return `<div class="media"><div class="placeholder"><span class="big">${esc(p.theme)}</span><small>Canva design is created on the morning of ${fmt(p.date, { day: 'numeric', month: 'long' })}</small></div>${chip}</div>`;
+  return `<div class="media"><div class="placeholder"><span class="big">${esc(p.theme)}</span><small>${p.type === 'photo' ? 'Cake photo is taken' : 'Canva design is created'} on the morning of ${fmt(p.date, { day: 'numeric', month: 'long' })}</small></div>${chip}</div>`;
 }
 function actions(p) {
   let a = `<button type="button" id="toggle-${p.n}" data-toggle="${p.n}">Show full caption</button><button type="button" id="copy-${p.n}" data-copy="${p.n}">Copy caption</button>`;
@@ -164,7 +166,7 @@ function card(p) {
   return `<article class="card${p.date === todayLK ? ' today' : ''}" data-status="${p.status}">
     ${media(p)}
     <div class="body">
-      <div class="row"><span class="eyebrow">Post ${p.n} of ${DATA.posts.length}</span><span class="pill ${p.status}">${LABEL[p.status]}</span></div>
+      <div class="row"><span class="eyebrow">Post ${p.n} of ${DATA.posts.length} · <span class="kind ${p.type}">${p.type === 'photo' ? 'Cake photo' : 'Offer poster'}</span></span><span class="pill ${p.status}">${LABEL[p.status]}</span></div>
       <h3>${esc(p.theme)}</h3>
       <div class="caption" id="cap-${p.n}">${esc(p.caption)}</div>
       ${actions(p)}
@@ -187,7 +189,7 @@ function render() {
     ${next.ig_permalink ? `<div class="actions"><a class="primary" href="${esc(next.ig_permalink)}" target="_blank" rel="noopener">View on Instagram</a></div>` : ''}
   </div>`;
 
-  const shown = posts.filter(p => filter === 'all' || p.status === filter);
+  const shown = posts.filter(p => filter === 'all' || p.status === filter || (filter === 'photo' && p.type === 'photo'));
   document.getElementById('grid').innerHTML = shown.length ? shown.map(card).join('') : '<div class="empty">No posts in this group yet.</div>';
   document.querySelectorAll('.filters button').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.f === filter)));
 

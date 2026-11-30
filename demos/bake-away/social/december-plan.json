@@ -14,7 +14,8 @@
    "ig_permalink": "https://www.instagram.com/p/DgYU3skEYmW/",
    "ig_media_id": "18140403208643160",
    "fb_post_id": "102582758877183_1188855110493810",
-   "posted_at": "2026-12-01 02:31 (posted early on request)"
+   "posted_at": "2026-12-01 02:31 (posted early on request)",
+   "type": "poster"
   },
   {
    "date": "2026-12-02",
@@ -23,54 +24,52 @@
    "image_ready": true,
    "canva_design_id": "DAHcYBgCwWk",
    "caption": "🎉 Our Christmas offers are officially ON! 🎉\n\nTreat your family, friends and team to something sweet this December 🎄💕\n\n🧁 Cupcakes – 20% OFF\n🎂 Cakes – 15% OFF\n🍰 Gâteaux – 15% OFF\n🎄 Christmas Cakes – pre-orders now open\n\nWhich one are you ordering first? Tell us below 👇\n\n📍 Freshly baked in Nugegoda – serving Dehiwala, Kalubowila, Kohuwala, Wellawatte, Maharagama & nearby Colombo areas\n\n📲 Order on WhatsApp: +94 77 648 0144\n🌐 bakeaway.lk\n\n#ChristmasOffers #ChristmasCake #CupcakesColombo #BakeAway #ColomboBakery #NugegodaCakes #DehiwalaCakes #KalubowilaCakes #CakesInColombo #ChristmasInSriLanka #SriLankaCakes #HomeBakerySL",
-   "n": 2
+   "n": 2,
+   "type": "poster"
   },
   {
+   "type": "photo",
    "date": "2026-12-03",
-   "file": "02-red-velvet-cupcake.jpg",
-   "theme": "Red Velvet cupcakes – 20% off",
-   "caption": "❤️ Red Velvet season is here! ❤️\n\nSoft, velvety red sponge topped with a cloud of cream cheese frosting – our most-loved cupcake, now 20% OFF for Christmas 🧁✨\n\nPerfect for a sweet treat, a little gift, or the family table 🎄\n\n📍 Freshly baked in Nugegoda – serving Dehiwala, Kalubowila, Kohuwala, Wellawatte, Maharagama & nearby Colombo areas\n\n📲 Order on WhatsApp: +94 77 648 0144\n🌐 bakeaway.lk\n\n#RedVelvetCupcake #CupcakesColombo #ChristmasOffers #BakeAway #ColomboBakery #NugegodaCakes #DehiwalaCakes #KalubowilaCakes #CakesInColombo #ChristmasInSriLanka #SriLankaCakes #HomeBakerySL",
-   "brief": "Theme: 'Red Velvet Cupcakes – 20% OFF'. Hero: two or three red velvet cupcakes with tall cream cheese swirls and red crumbs, one with a fresh strawberry. Headline: 'Classic. Soft. Beautifully Red.' Offer badge '20% OFF Cupcakes'. Instagram portrait post for Bake Away, a home bakery in Nugegoda, Sri Lanka. Footer: 'Order on WhatsApp: +94 77 648 0144', a website pill 'bakeaway.lk' (all lowercase, spelled b-a-k-e-a-w-a-y dot l-k) and tagline 'Baked fresh in Nugegoda'. Use the attached Bake Away logo exactly as provided at the top. Colour palette strictly: chocolate brown #3B2420, soft pink #E8798F, blush #F7C9D3, cream #FDF3EA, gold accents. Modern, clean, elegant style with light Christmas touches (snowflakes, fairy lights). No red/green-dominant traditional palette.",
-   "references": [
-    "MAHcYF1geNA",
-    "MAHcYCM80HQ"
-   ],
+   "theme": "Red velvet cake (photo)",
+   "file": "03-red-velvet-slice.jpg",
    "image_ready": false,
+   "photo_prompt": "Candid, unedited smartphone photo taken by a home baker in Sri Lanka. Natural daylight from a window, soft real shadows, slightly warm white balance, shallow depth of field, a little real-life mess (crumbs, a knife, a folded cloth), everyday plate and wooden or tiled kitchen counter. Not a studio shot, not glossy, no perfect symmetry, no text, no logos, no people's faces. Subject: a thick slice of homemade red velvet cake with cream cheese frosting on a simple white plate, the rest of the cake behind it slightly out of focus, a fork resting on the plate.",
+   "caption": "Red velvet, the way we love it ❤️\n\nSoft, moist sponge layered with cream cheese frosting – a classic that never goes out of style.\n\n📍 Baked fresh in Nugegoda – Dehiwala, Kalubowila, Kohuwala & nearby\n📲 WhatsApp +94 77 648 0144 · bakeaway.lk\n\n#BakeAway #ColomboBakery #NugegodaCakes #HomeBakerySL #SriLankaCakes",
    "n": 3
   },
   {
    "n": 4,
    "date": "2026-12-04",
-   "file": "03-cupcakes-20off.jpg",
+   "file": "04-cupcakes-20off.jpg",
    "theme": "20% off all cupcakes",
    "caption": "🧁 20% OFF ALL CUPCAKES this Christmas! 🧁\n\nRed Velvet ❤️ Oreo Cookies 'n' Cream 🍪 Salted Caramel 🍯 Chocolate Mocha Crumble ☕\n\nWhich one is your favourite? Tell us in the comments 👇\n\nMix and match a box for your family, friends or office team – they're the easiest Christmas treat to share 🎄\n\n📍 Freshly baked in Nugegoda – delivering around Dehiwala, Kalubowila, Kohuwala & nearby Colombo areas\n\n📲 WhatsApp: +94 77 648 0144\n🌐 bakeaway.lk\n\n#BakeAway #CupcakesColombo #ChristmasCupcakes #RedVelvetCupcake #OreoCupcake #ColomboBakery #NugegodaCakes #DehiwalaCakes #KalubowilaCakes #ChristmasOffers #SriLankaCakes #HomeBakerySL",
    "canva_design_id": "DAHcbHil8Yc",
-   "image_ready": true
+   "image_ready": true,
+   "type": "poster"
   },
   {
+   "n": 5,
    "date": "2026-12-05",
-   "file": "04-oreo-cupcake.jpg",
-   "theme": "Oreo Cookies 'n' Cream cupcakes",
-   "caption": "🍪 Cookies 'n' cream lovers, this one's for you! 🍪\n\nRich chocolate cupcake + creamy cookie frosting + a crunchy cookie on top = pure happiness 🖤🤍\n\n🎄 20% OFF all cupcakes this December\n\n📍 Freshly baked in Nugegoda – serving Dehiwala, Kalubowila, Kohuwala, Wellawatte, Maharagama & nearby Colombo areas\n\n📲 Order on WhatsApp: +94 77 648 0144\n🌐 bakeaway.lk\n\n#OreoCupcake #CookiesAndCream #CupcakesColombo #ChristmasOffers #BakeAway #ColomboBakery #NugegodaCakes #DehiwalaCakes #KalubowilaCakes #CakesInColombo #ChristmasInSriLanka #SriLankaCakes #HomeBakerySL",
-   "brief": "Theme: 'Oreo Cookies 'n' Cream Cupcakes'. Hero: chocolate cupcakes with whipped cookies-and-cream frosting, crushed cookie crumbs and a whole chocolate sandwich cookie on top. Headline: 'Where Cookies Meet Cream'. Offer badge '20% OFF Cupcakes'. Instagram portrait post for Bake Away, a home bakery in Nugegoda, Sri Lanka. Footer: 'Order on WhatsApp: +94 77 648 0144', a website pill 'bakeaway.lk' (all lowercase, spelled b-a-k-e-a-w-a-y dot l-k) and tagline 'Baked fresh in Nugegoda'. Use the attached Bake Away logo exactly as provided at the top. Colour palette strictly: chocolate brown #3B2420, soft pink #E8798F, blush #F7C9D3, cream #FDF3EA, gold accents. Modern, clean, elegant style with light Christmas touches (snowflakes, fairy lights). No red/green-dominant traditional palette.",
-   "references": [
-    "MAHcYF1geNA"
-   ],
-   "image_ready": false,
-   "n": 5
-  },
-  {
-   "n": 6,
-   "date": "2026-12-06",
    "file": "05-christmas-cake.jpg",
    "theme": "Rich Christmas cake pre-orders",
    "caption": "🎄 Our Rich Christmas Cake is here! 🎄\n\nDark, moist and packed with fruit, cashews and festive spice – the way a Sri Lankan Christmas cake should be ✨\n\n🍰 Available by the piece or in pretty gift boxes 🎁\n⏳ Pre-order before 20th December\n\nOnly a limited number baked each week, so book yours early!\n\n📍 Nugegoda · Dehiwala · Kalubowila · Kohuwala · Wellawatte · Maharagama\n\n📲 WhatsApp: +94 77 648 0144\n🌐 bakeaway.lk\n\n#BakeAway #ChristmasCake #SriLankanChristmasCake #RichCake #ChristmasInSriLanka #ColomboBakery #NugegodaCakes #DehiwalaCakes #KalubowilaCakes #CakesInColombo #ChristmasGifts #HomeBakerySL",
    "canva_design_id": "DAHcbLL5uAg",
-   "image_ready": true
+   "image_ready": true,
+   "type": "poster"
+  },
+  {
+   "type": "photo",
+   "date": "2026-12-06",
+   "theme": "Ribbon cake (photo)",
+   "file": "06-ribbon-cake.jpg",
+   "image_ready": false,
+   "photo_prompt": "Candid, unedited smartphone photo taken by a home baker in Sri Lanka. Natural daylight from a window, soft real shadows, slightly warm white balance, shallow depth of field, a little real-life mess (crumbs, a knife, a folded cloth), everyday plate and wooden or tiled kitchen counter. Not a studio shot, not glossy, no perfect symmetry, no text, no logos, no people's faces. Subject: neat slices of a classic Sri Lankan ribbon cake with pink, green and white layers and butter icing, arranged on a plate on a tiled kitchen counter.",
+   "caption": "A Sri Lankan classic 🎀\n\nNothing says celebration like a good old ribbon cake – pink, green and buttery, just like the ones we all grew up with 💕\n\n📍 Baked fresh in Nugegoda – Dehiwala, Kalubowila, Kohuwala & nearby\n📲 WhatsApp +94 77 648 0144 · bakeaway.lk\n\n#BakeAway #ColomboBakery #NugegodaCakes #HomeBakerySL #SriLankaCakes",
+   "n": 6
   },
   {
    "date": "2026-12-07",
-   "file": "06-choc-strawberry-cake.jpg",
+   "file": "07-choc-strawberry-cake.jpg",
    "theme": "Chocolate strawberry celebration cake",
    "caption": "🍓🍫 Layers of rich chocolate, finished with fresh strawberries ✨\n\nOur Chocolate Strawberry Cake is the one everyone asks for – and this December it's 15% OFF 🎉\n\nPerfect for birthdays, anniversaries and Christmas get-togethers 🎄\n\n📍 Freshly baked in Nugegoda – serving Dehiwala, Kalubowila, Kohuwala, Wellawatte, Maharagama & nearby Colombo areas\n\n📲 Order on WhatsApp: +94 77 648 0144\n🌐 bakeaway.lk\n\n#ChocolateCake #StrawberryCake #BirthdayCake #ChristmasOffers #BakeAway #ColomboBakery #NugegodaCakes #DehiwalaCakes #KalubowilaCakes #CakesInColombo #ChristmasInSriLanka #SriLankaCakes #HomeBakerySL",
    "brief": "Theme: 'Chocolate Strawberry Layer Cake – 15% OFF'. Hero: the attached two-layer chocolate cake with glossy ganache, fresh strawberries and chocolate-dipped strawberries on top. Headline: 'Layers of Pure Chocolate Joy'. Offer badge '15% OFF Cakes'. Instagram portrait post for Bake Away, a home bakery in Nugegoda, Sri Lanka. Footer: 'Order on WhatsApp: +94 77 648 0144', a website pill 'bakeaway.lk' (all lowercase, spelled b-a-k-e-a-w-a-y dot l-k) and tagline 'Baked fresh in Nugegoda'. Use the attached Bake Away logo exactly as provided at the top. Colour palette strictly: chocolate brown #3B2420, soft pink #E8798F, blush #F7C9D3, cream #FDF3EA, gold accents. Modern, clean, elegant style with light Christmas touches (snowflakes, fairy lights). No red/green-dominant traditional palette.",
@@ -79,12 +78,13 @@
     "MAHcYC-XFUk"
    ],
    "image_ready": false,
-   "n": 7
+   "n": 7,
+   "type": "poster"
   },
   {
    "n": 8,
    "date": "2026-12-08",
-   "file": "07-black-forest.jpg",
+   "file": "08-black-forest.jpg",
    "theme": "Black forest gateau 15% off",
    "caption": "🍒 A Christmas classic, 15% OFF 🍒\n\nOur Black Forest Gâteau – layers of soft chocolate sponge, fresh cream and juicy cherries, finished with chocolate shavings 🍫✨\n\nThe perfect centrepiece for your Christmas lunch or family get-together 🎄\n\n🎉 15% OFF all gâteaux this December\n\n📍 Freshly baked in Nugegoda – delivering to Dehiwala, Kalubowila & nearby Colombo areas\n\n📲 WhatsApp: +94 77 648 0144\n🌐 bakeaway.lk\n\n#BakeAway #BlackForestCake #BlackForestGateau #ChristmasCake #ColomboBakery #NugegodaCakes #DehiwalaCakes #KalubowilaCakes #CakesInColombo #ChristmasOffers #SriLankaCakes #HomeBakerySL",
    "brief": "Theme: 'Black Forest Gateau - 15% OFF'. Hero: the attached black forest gateau photo, large and centred on a cake stand. Headline: 'A Classic Christmas Indulgence'. Subtext: 'Layers of chocolate sponge, fresh cream & cherries'. Offer badge '15% OFF Gateaux'. Instagram portrait post for Bake Away, a home bakery in Nugegoda, Sri Lanka. Footer: 'Order on WhatsApp: +94 77 648 0144', a website pill 'bakeaway.lk' (all lowercase, spelled b-a-k-e-a-w-a-y dot l-k) and tagline 'Baked fresh in Nugegoda'. Use the attached Bake Away logo exactly as provided at the top. Colour palette strictly: chocolate brown #3B2420, soft pink #E8798F, blush #F7C9D3, cream #FDF3EA, gold accents. Modern, clean, elegant style with light Christmas touches (snowflakes, fairy lights). No red/green-dominant traditional palette.",
@@ -92,24 +92,23 @@
     "MAHcYF1geNA",
     "MAHcYIDylUY"
    ],
-   "image_ready": false
+   "image_ready": false,
+   "type": "poster"
   },
   {
+   "type": "photo",
    "date": "2026-12-09",
-   "file": "08-salted-caramel.jpg",
-   "theme": "Salted caramel cupcakes",
-   "caption": "🍯 Caramel swirls that melt your heart 🤍\n\nOur Salted Caramel Cupcakes – soft vanilla sponge, silky caramel buttercream and a little drizzle of golden caramel ✨\n\n🎄 20% OFF all cupcakes this Christmas\n\n📍 Freshly baked in Nugegoda – serving Dehiwala, Kalubowila, Kohuwala, Wellawatte, Maharagama & nearby Colombo areas\n\n📲 Order on WhatsApp: +94 77 648 0144\n🌐 bakeaway.lk\n\n#CaramelCupcake #SaltedCaramel #CupcakesColombo #ChristmasOffers #BakeAway #ColomboBakery #NugegodaCakes #DehiwalaCakes #KalubowilaCakes #CakesInColombo #ChristmasInSriLanka #SriLankaCakes #HomeBakerySL",
-   "brief": "Theme: 'Salted Caramel Cupcakes'. Hero: vanilla cupcakes with golden caramel buttercream swirls, a drizzle of caramel sauce and a pinch of sea salt flakes. Headline: 'Caramel Swirls to Melt Your Heart'. Offer badge '20% OFF Cupcakes'. Instagram portrait post for Bake Away, a home bakery in Nugegoda, Sri Lanka. Footer: 'Order on WhatsApp: +94 77 648 0144', a website pill 'bakeaway.lk' (all lowercase, spelled b-a-k-e-a-w-a-y dot l-k) and tagline 'Baked fresh in Nugegoda'. Use the attached Bake Away logo exactly as provided at the top. Colour palette strictly: chocolate brown #3B2420, soft pink #E8798F, blush #F7C9D3, cream #FDF3EA, gold accents. Modern, clean, elegant style with light Christmas touches (snowflakes, fairy lights). No red/green-dominant traditional palette.",
-   "references": [
-    "MAHcYF1geNA"
-   ],
+   "theme": "Chocolate brownies (photo)",
+   "file": "09-brownies.jpg",
    "image_ready": false,
+   "photo_prompt": "Candid, unedited smartphone photo taken by a home baker in Sri Lanka. Natural daylight from a window, soft real shadows, slightly warm white balance, shallow depth of field, a little real-life mess (crumbs, a knife, a folded cloth), everyday plate and wooden or tiled kitchen counter. Not a studio shot, not glossy, no perfect symmetry, no text, no logos, no people's faces. Subject: a stack of fudgy homemade chocolate brownies with crackly tops on baking paper, a few crumbs around, a glass of milk slightly out of focus behind.",
+   "caption": "Fudgy, gooey, crackly-top brownies 🍫\n\nThe kind you can't stop at one. Perfect with a cup of tea (or two).\n\n📍 Baked fresh in Nugegoda – Dehiwala, Kalubowila, Kohuwala & nearby\n📲 WhatsApp +94 77 648 0144 · bakeaway.lk\n\n#BakeAway #ColomboBakery #NugegodaCakes #HomeBakerySL #SriLankaCakes",
    "n": 9
   },
   {
    "n": 10,
    "date": "2026-12-10",
-   "file": "09-celebration-cakes.jpg",
+   "file": "10-celebration-cakes.jpg",
    "theme": "Celebration cakes 15% off",
    "caption": "🎂 December birthday? Anniversary? Family dinner? 🎂\n\nMake every celebration this month a little sweeter 💕 Our custom cakes are baked fresh to order – chocolate, strawberry, red velvet and more 🍓🍫\n\n🎉 15% OFF all cakes this December\n\nSend us your idea and we'll bring it to life ✨\n\n📍 Nugegoda · Dehiwala · Kalubowila · Kohuwala · Wellawatte · Maharagama\n\n📲 WhatsApp: +94 77 648 0144\n🌐 bakeaway.lk\n\n#BakeAway #BirthdayCake #CustomCakes #CelebrationCakes #ColomboBakery #NugegodaCakes #DehiwalaCakes #KalubowilaCakes #CakesInColombo #ChristmasOffers #SriLankaCakes #HomeBakerySL",
    "brief": "Theme: 'Celebration Cakes - 15% OFF'. Hero: the attached strawberry drip cake photo, large and centred. Headline: 'Make Every December Celebration Sweeter'. Subtext: 'Birthdays, anniversaries & family get-togethers - custom cakes made to order'. Offer badge '15% OFF Cakes'. Instagram portrait post for Bake Away, a home bakery in Nugegoda, Sri Lanka. Footer: 'Order on WhatsApp: +94 77 648 0144', a website pill 'bakeaway.lk' (all lowercase, spelled b-a-k-e-a-w-a-y dot l-k) and tagline 'Baked fresh in Nugegoda'. Use the attached Bake Away logo exactly as provided at the top. Colour palette strictly: chocolate brown #3B2420, soft pink #E8798F, blush #F7C9D3, cream #FDF3EA, gold accents. Modern, clean, elegant style with light Christmas touches (snowflakes, fairy lights). No red/green-dominant traditional palette.",
@@ -117,23 +116,12 @@
     "MAHcYF1geNA",
     "MAHcYHPa7Yo"
    ],
-   "image_ready": false
-  },
-  {
-   "date": "2026-12-11",
-   "file": "10-coffee-gateau.jpg",
-   "theme": "Coffee gâteau – 15% off",
-   "caption": "☕ Calling all coffee lovers! ☕\n\nSoft sponge layered with smooth coffee cream and finished with chocolate curls – our Coffee Gâteau is a grown-up Christmas treat 🤎✨\n\n🎉 15% OFF all gâteaux this December\n\n📍 Freshly baked in Nugegoda – serving Dehiwala, Kalubowila, Kohuwala, Wellawatte, Maharagama & nearby Colombo areas\n\n📲 Order on WhatsApp: +94 77 648 0144\n🌐 bakeaway.lk\n\n#CoffeeCake #Gateau #ChristmasOffers #BakeAway #ColomboBakery #NugegodaCakes #DehiwalaCakes #KalubowilaCakes #CakesInColombo #ChristmasInSriLanka #SriLankaCakes #HomeBakerySL",
-   "brief": "Theme: 'Coffee Gateau – 15% OFF'. Hero: an elegant coffee gateau with mocha cream layers, chocolate curls and coffee beans on top, one slice cut out. Headline: 'For the Coffee Lovers'. Offer badge '15% OFF Gateaux'. Instagram portrait post for Bake Away, a home bakery in Nugegoda, Sri Lanka. Footer: 'Order on WhatsApp: +94 77 648 0144', a website pill 'bakeaway.lk' (all lowercase, spelled b-a-k-e-a-w-a-y dot l-k) and tagline 'Baked fresh in Nugegoda'. Use the attached Bake Away logo exactly as provided at the top. Colour palette strictly: chocolate brown #3B2420, soft pink #E8798F, blush #F7C9D3, cream #FDF3EA, gold accents. Modern, clean, elegant style with light Christmas touches (snowflakes, fairy lights). No red/green-dominant traditional palette.",
-   "references": [
-    "MAHcYF1geNA"
-   ],
    "image_ready": false,
-   "n": 11
+   "type": "poster"
   },
   {
-   "n": 12,
-   "date": "2026-12-12",
+   "n": 11,
+   "date": "2026-12-11",
    "file": "11-office-party.jpg",
    "theme": "Office party bulk orders",
    "caption": "🏢🎄 Planning the office Christmas party? 🎄🏢\n\nLeave the sweets to us! Boxes of cupcakes, lamingtons, cake slices and more – made fresh for your team 🧁🍰\n\n✅ Bulk orders for offices & events\n✅ Extra discounts on large orders\n✅ Free delivery in nearby areas\n\nDM or WhatsApp us with your headcount and date, and we'll put together a box that fits 💕\n\n📍 Nugegoda · Dehiwala · Kalubowila · Kohuwala · Colombo\n\n📲 WhatsApp: +94 77 648 0144\n🌐 bakeaway.lk\n\n#BakeAway #OfficeParty #ChristmasParty #CorporateOrders #BulkOrders #ColomboBakery #NugegodaCakes #DehiwalaCakes #KalubowilaCakes #ColomboEvents #SriLankaCakes #HomeBakerySL",
@@ -142,32 +130,32 @@
     "MAHcYF1geNA",
     "MAHcYHjJ9hM"
    ],
-   "image_ready": false
+   "image_ready": false,
+   "type": "poster"
+  },
+  {
+   "type": "photo",
+   "date": "2026-12-12",
+   "theme": "Marble cake (photo)",
+   "file": "12-marble-cake.jpg",
+   "image_ready": false,
+   "photo_prompt": "Candid, unedited smartphone photo taken by a home baker in Sri Lanka. Natural daylight from a window, soft real shadows, slightly warm white balance, shallow depth of field, a little real-life mess (crumbs, a knife, a folded cloth), everyday plate and wooden or tiled kitchen counter. Not a studio shot, not glossy, no perfect symmetry, no text, no logos, no people's faces. Subject: a homemade marble cake loaf with chocolate and vanilla swirls, two slices cut and lying on a wooden board, a cup of tea beside it.",
+   "caption": "Tea-time favourite ☕\n\nOur soft Marble Cake – vanilla and chocolate swirled together. The kind of cake that goes with every cup of tea.\n\n📍 Baked fresh in Nugegoda – Dehiwala, Kalubowila, Kohuwala & nearby\n📲 WhatsApp +94 77 648 0144 · bakeaway.lk\n\n#BakeAway #ColomboBakery #NugegodaCakes #HomeBakerySL #SriLankaCakes",
+   "n": 12
   },
   {
    "date": "2026-12-13",
-   "file": "12-weekend-donuts.jpg",
-   "theme": "Weekend donut treat box",
-   "caption": "🍩 It's the weekend – treat yourself! 🍩\n\nOur festive donut box is full of soft, glazed, sprinkle-topped goodness 💕 Perfect for movie nights, family visits and Christmas mornings 🎄\n\nMessage us to order your box today!\n\n📍 Freshly baked in Nugegoda – serving Dehiwala, Kalubowila, Kohuwala, Wellawatte, Maharagama & nearby Colombo areas\n\n📲 Order on WhatsApp: +94 77 648 0144\n🌐 bakeaway.lk\n\n#Donuts #DonutBox #WeekendTreats #BakeAway #ColomboBakery #NugegodaCakes #DehiwalaCakes #KalubowilaCakes #CakesInColombo #ChristmasInSriLanka #SriLankaCakes #HomeBakerySL",
-   "brief": "Theme: 'Weekend Christmas Donuts'. Hero: a pink box of glazed donuts decorated for Christmas – pink glaze, chocolate glaze, sprinkles, little snowflake decorations. Headline: 'Weekend Treat Box'. Subtext: 'Glazed, filled & sprinkled – perfect for sharing'. Instagram portrait post for Bake Away, a home bakery in Nugegoda, Sri Lanka. Footer: 'Order on WhatsApp: +94 77 648 0144', a website pill 'bakeaway.lk' (all lowercase, spelled b-a-k-e-a-w-a-y dot l-k) and tagline 'Baked fresh in Nugegoda'. Use the attached Bake Away logo exactly as provided at the top. Colour palette strictly: chocolate brown #3B2420, soft pink #E8798F, blush #F7C9D3, cream #FDF3EA, gold accents. Modern, clean, elegant style with light Christmas touches (snowflakes, fairy lights). No red/green-dominant traditional palette.",
-   "references": [
-    "MAHcYF1geNA"
-   ],
-   "image_ready": false,
-   "n": 13
-  },
-  {
-   "date": "2026-12-14",
    "file": "13-how-to-order.jpg",
    "theme": "How to order this Christmas",
    "caption": "🎄 How to order your Christmas treats 🎄\n\n1️⃣ Pre-order before 20th December\n2️⃣ Book with just a 50% advance\n3️⃣ Free delivery in nearby areas\n4️⃣ Extra discounts on bulk orders\n5️⃣ Christmas cake by the piece or in gift boxes 🎁\n\nSave this post so you don't forget! 📌\n\n📍 Freshly baked in Nugegoda – serving Dehiwala, Kalubowila, Kohuwala, Wellawatte, Maharagama & nearby Colombo areas\n\n📲 Order on WhatsApp: +94 77 648 0144\n🌐 bakeaway.lk\n\n#ChristmasCake #ChristmasOrders #PreOrder #BakeAway #ColomboBakery #NugegodaCakes #DehiwalaCakes #KalubowilaCakes #CakesInColombo #ChristmasInSriLanka #SriLankaCakes #HomeBakerySL",
    "image_ready": true,
    "canva_design_id": "DAHcYH3L4a0",
-   "n": 14
+   "n": 13,
+   "type": "poster"
   },
   {
-   "n": 15,
-   "date": "2026-12-15",
+   "n": 14,
+   "date": "2026-12-14",
    "file": "14-gift-boxes.jpg",
    "theme": "Christmas gift boxes",
    "caption": "🎁 The sweetest gift this Christmas 🎁\n\nSay Merry Christmas with a Bake Away gift box 💕 Rich Christmas cake pieces and festive treats, beautifully packed in pink and gold – ready to give to family, friends, teachers and colleagues ✨\n\n⏳ Pre-order before 20th December\n\n📍 Freshly baked in Nugegoda – delivering around Dehiwala, Kalubowila & nearby Colombo areas\n\n📲 WhatsApp: +94 77 648 0144\n🌐 bakeaway.lk\n\n#BakeAway #ChristmasGifts #GiftBox #ChristmasCake #ColomboGifts #ColomboBakery #NugegodaCakes #DehiwalaCakes #KalubowilaCakes #ChristmasInSriLanka #SriLankaCakes #HomeBakerySL",
@@ -175,22 +163,21 @@
    "references": [
     "MAHcYF1geNA"
    ],
-   "image_ready": false
+   "image_ready": false,
+   "type": "poster"
+  },
+  {
+   "type": "photo",
+   "date": "2026-12-15",
+   "theme": "Chocolate strawberry cake (photo)",
+   "file": "15-choc-strawberry.jpg",
+   "image_ready": false,
+   "photo_prompt": "Candid, unedited smartphone photo taken by a home baker in Sri Lanka. Natural daylight from a window, soft real shadows, slightly warm white balance, shallow depth of field, a little real-life mess (crumbs, a knife, a folded cloth), everyday plate and wooden or tiled kitchen counter. Not a studio shot, not glossy, no perfect symmetry, no text, no logos, no people's faces. Subject: a homemade two-layer chocolate cake with glossy chocolate ganache and fresh strawberries on top, on a cake stand on a kitchen table, one strawberry fallen beside it.",
+   "caption": "Chocolate + strawberries = always a good idea 🍓🍫\n\nOne of our most-loved celebration cakes – rich chocolate layers, glossy ganache and fresh strawberries on top 🎉\n\n📍 Baked fresh in Nugegoda – Dehiwala, Kalubowila, Kohuwala & nearby\n📲 WhatsApp +94 77 648 0144 · bakeaway.lk\n\n#BakeAway #ColomboBakery #NugegodaCakes #HomeBakerySL #SriLankaCakes",
+   "n": 15
   },
   {
    "date": "2026-12-16",
-   "file": "15-mocha-crumble.jpg",
-   "theme": "Chocolate mocha crumble cupcakes",
-   "caption": "☕🍫 Rich chocolate. Bold mocha. A crumble that melts in your mouth.\n\nOur Chocolate Mocha Crumble Cupcake is made for chocolate AND coffee lovers 🤎\n\n🎄 20% OFF all cupcakes this December\n\n📍 Freshly baked in Nugegoda – serving Dehiwala, Kalubowila, Kohuwala, Wellawatte, Maharagama & nearby Colombo areas\n\n📲 Order on WhatsApp: +94 77 648 0144\n🌐 bakeaway.lk\n\n#MochaCupcake #ChocolateCupcake #CupcakesColombo #ChristmasOffers #BakeAway #ColomboBakery #NugegodaCakes #DehiwalaCakes #KalubowilaCakes #CakesInColombo #ChristmasInSriLanka #SriLankaCakes #HomeBakerySL",
-   "brief": "Theme: 'Chocolate Mocha Crumble Cupcakes'. Hero: dark chocolate cupcakes topped with mocha buttercream and a crunchy chocolate crumble, a coffee cup beside them. Headline: 'Rich Chocolate, Bold Mocha'. Offer badge '20% OFF Cupcakes'. Instagram portrait post for Bake Away, a home bakery in Nugegoda, Sri Lanka. Footer: 'Order on WhatsApp: +94 77 648 0144', a website pill 'bakeaway.lk' (all lowercase, spelled b-a-k-e-a-w-a-y dot l-k) and tagline 'Baked fresh in Nugegoda'. Use the attached Bake Away logo exactly as provided at the top. Colour palette strictly: chocolate brown #3B2420, soft pink #E8798F, blush #F7C9D3, cream #FDF3EA, gold accents. Modern, clean, elegant style with light Christmas touches (snowflakes, fairy lights). No red/green-dominant traditional palette.",
-   "references": [
-    "MAHcYF1geNA"
-   ],
-   "image_ready": false,
-   "n": 16
-  },
-  {
-   "date": "2026-12-17",
    "file": "16-christmas-cupcakes.jpg",
    "theme": "Festive Christmas cupcakes",
    "caption": "🎅 Little bites of Christmas magic! 🎄\n\nSanta hats, Christmas trees and snowflakes – our festive cupcakes make every party brighter ✨ Kids love them, grown-ups love them, and they make the cutest gifts 🎁\n\n🧁 20% OFF all cupcakes\n\n📍 Freshly baked in Nugegoda – serving Dehiwala, Kalubowila, Kohuwala, Wellawatte, Maharagama & nearby Colombo areas\n\n📲 Order on WhatsApp: +94 77 648 0144\n🌐 bakeaway.lk\n\n#ChristmasCupcakes #CupcakesColombo #ChristmasParty #BakeAway #ColomboBakery #NugegodaCakes #DehiwalaCakes #KalubowilaCakes #CakesInColombo #ChristmasInSriLanka #SriLankaCakes #HomeBakerySL",
@@ -200,11 +187,12 @@
     "MAHcYHjJ9hM"
    ],
    "image_ready": false,
-   "n": 17
+   "n": 16,
+   "type": "poster"
   },
   {
-   "n": 18,
-   "date": "2026-12-18",
+   "n": 17,
+   "date": "2026-12-17",
    "file": "17-last-call.jpg",
    "theme": "Last call – pre-orders close 20 Dec",
    "caption": "⏰ LAST CALL for Christmas pre-orders! ⏰\n\nOrders close on 20th December – only 2 days left! 🎄\n\n🧁 Cupcakes 20% OFF\n🎂 Cakes 15% OFF\n🍰 Gâteaux 15% OFF\n🎁 Christmas cake by the piece or in gift boxes\n\nBook now with just a 50% advance 💕\n\n📍 Nugegoda · Dehiwala · Kalubowila · Kohuwala · Wellawatte · Maharagama\n\n📲 WhatsApp: +94 77 648 0144\n🌐 bakeaway.lk\n\n#BakeAway #LastCall #ChristmasOffers #ChristmasCake #ColomboBakery #NugegodaCakes #DehiwalaCakes #KalubowilaCakes #CakesInColombo #ChristmasInSriLanka #SriLankaCakes #HomeBakerySL",
@@ -213,23 +201,35 @@
     "MAHcYF1geNA",
     "MAHcYAp2ARo"
    ],
-   "image_ready": false
+   "image_ready": false,
+   "type": "poster"
+  },
+  {
+   "type": "photo",
+   "date": "2026-12-18",
+   "theme": "Swiss roll (photo)",
+   "file": "18-swiss-roll.jpg",
+   "image_ready": false,
+   "photo_prompt": "Candid, unedited smartphone photo taken by a home baker in Sri Lanka. Natural daylight from a window, soft real shadows, slightly warm white balance, shallow depth of field, a little real-life mess (crumbs, a knife, a folded cloth), everyday plate and wooden or tiled kitchen counter. Not a studio shot, not glossy, no perfect symmetry, no text, no logos, no people's faces. Subject: a homemade jam and cream Swiss roll, a few slices cut showing the spiral, dusted with icing sugar, on a plain plate next to a knife.",
+   "caption": "Swirls of happiness 🌀\n\nOur customised Swiss rolls – soft sponge rolled with jam or cream. Ask us about flavours for your Christmas table!\n\n📍 Baked fresh in Nugegoda – Dehiwala, Kalubowila, Kohuwala & nearby\n📲 WhatsApp +94 77 648 0144 · bakeaway.lk\n\n#BakeAway #ColomboBakery #NugegodaCakes #HomeBakerySL #SriLankaCakes",
+   "n": 18
   },
   {
    "date": "2026-12-19",
-   "file": "18-mango-gateau.jpg",
-   "theme": "Tropical mango gâteau",
-   "caption": "🥭 A taste of the tropics this Christmas! 🥭\n\nLight sponge, fresh cream and sweet mango – our Mango Gâteau is a refreshing twist for your Christmas table 🌴✨\n\n🎉 15% OFF all gâteaux\n\n📍 Freshly baked in Nugegoda – serving Dehiwala, Kalubowila, Kohuwala, Wellawatte, Maharagama & nearby Colombo areas\n\n📲 Order on WhatsApp: +94 77 648 0144\n🌐 bakeaway.lk\n\n#MangoCake #Gateau #ChristmasOffers #BakeAway #ColomboBakery #NugegodaCakes #DehiwalaCakes #KalubowilaCakes #CakesInColombo #ChristmasInSriLanka #SriLankaCakes #HomeBakerySL",
-   "brief": "Theme: 'A Taste of the Tropics – Mango Gateau'. Hero: a fresh mango gateau with whipped cream, glossy mango glaze and fresh mango pieces on top. Headline: 'Fresh, Fruity & Festive'. Offer badge '15% OFF Gateaux'. Instagram portrait post for Bake Away, a home bakery in Nugegoda, Sri Lanka. Footer: 'Order on WhatsApp: +94 77 648 0144', a website pill 'bakeaway.lk' (all lowercase, spelled b-a-k-e-a-w-a-y dot l-k) and tagline 'Baked fresh in Nugegoda'. Use the attached Bake Away logo exactly as provided at the top. Colour palette strictly: chocolate brown #3B2420, soft pink #E8798F, blush #F7C9D3, cream #FDF3EA, gold accents. Modern, clean, elegant style with light Christmas touches (snowflakes, fairy lights). No red/green-dominant traditional palette.",
+   "file": "19-oreo-cupcake.jpg",
+   "theme": "Oreo Cookies 'n' Cream cupcakes",
+   "caption": "🍪 Cookies 'n' cream lovers, this one's for you! 🍪\n\nRich chocolate cupcake + creamy cookie frosting + a crunchy cookie on top = pure happiness 🖤🤍\n\n🎄 20% OFF all cupcakes this December\n\n📍 Freshly baked in Nugegoda – serving Dehiwala, Kalubowila, Kohuwala, Wellawatte, Maharagama & nearby Colombo areas\n\n📲 Order on WhatsApp: +94 77 648 0144\n🌐 bakeaway.lk\n\n#OreoCupcake #CookiesAndCream #CupcakesColombo #ChristmasOffers #BakeAway #ColomboBakery #NugegodaCakes #DehiwalaCakes #KalubowilaCakes #CakesInColombo #ChristmasInSriLanka #SriLankaCakes #HomeBakerySL",
+   "brief": "Theme: 'Oreo Cookies 'n' Cream Cupcakes'. Hero: chocolate cupcakes with whipped cookies-and-cream frosting, crushed cookie crumbs and a whole chocolate sandwich cookie on top. Headline: 'Where Cookies Meet Cream'. Offer badge '20% OFF Cupcakes'. Instagram portrait post for Bake Away, a home bakery in Nugegoda, Sri Lanka. Footer: 'Order on WhatsApp: +94 77 648 0144', a website pill 'bakeaway.lk' (all lowercase, spelled b-a-k-e-a-w-a-y dot l-k) and tagline 'Baked fresh in Nugegoda'. Use the attached Bake Away logo exactly as provided at the top. Colour palette strictly: chocolate brown #3B2420, soft pink #E8798F, blush #F7C9D3, cream #FDF3EA, gold accents. Modern, clean, elegant style with light Christmas touches (snowflakes, fairy lights). No red/green-dominant traditional palette.",
    "references": [
     "MAHcYF1geNA"
    ],
    "image_ready": false,
-   "n": 19
+   "n": 19,
+   "type": "poster"
   },
   {
    "date": "2026-12-20",
-   "file": "19-last-day.jpg",
+   "file": "20-last-day.jpg",
    "theme": "Today is the last day to pre-order",
    "caption": "⏰ TODAY is the LAST DAY to pre-order! ⏰\n\nChristmas pre-orders close tonight 🎄 Don't miss out on your Christmas cake, cupcakes and gâteaux!\n\n🧁 Cupcakes 20% OFF\n🎂 Cakes 15% OFF\n🍰 Gâteaux 15% OFF\n\nBook now with a 50% advance 💕\n\n📍 Freshly baked in Nugegoda – serving Dehiwala, Kalubowila, Kohuwala, Wellawatte, Maharagama & nearby Colombo areas\n\n📲 Order on WhatsApp: +94 77 648 0144\n🌐 bakeaway.lk\n\n#LastChance #ChristmasCake #ChristmasOffers #BakeAway #ColomboBakery #NugegodaCakes #DehiwalaCakes #KalubowilaCakes #CakesInColombo #ChristmasInSriLanka #SriLankaCakes #HomeBakerySL",
    "brief": "Theme: 'TODAY is the last day to pre-order!' Big bold headline with a ticking-clock motif. Hero: Christmas cake slices, cupcakes and a gift box together. Subtext: 'Christmas pre-orders close tonight – message us now'. Offer row: 'Cupcakes 20% OFF · Cakes 15% OFF · Gateaux 15% OFF'. Instagram portrait post for Bake Away, a home bakery in Nugegoda, Sri Lanka. Footer: 'Order on WhatsApp: +94 77 648 0144', a website pill 'bakeaway.lk' (all lowercase, spelled b-a-k-e-a-w-a-y dot l-k) and tagline 'Baked fresh in Nugegoda'. Use the attached Bake Away logo exactly as provided at the top. Colour palette strictly: chocolate brown #3B2420, soft pink #E8798F, blush #F7C9D3, cream #FDF3EA, gold accents. Modern, clean, elegant style with light Christmas touches (snowflakes, fairy lights). No red/green-dominant traditional palette.",
@@ -238,21 +238,23 @@
     "MAHcYHjJ9hM"
    ],
    "image_ready": false,
-   "n": 20
+   "n": 20,
+   "type": "poster"
   },
   {
+   "type": "photo",
    "date": "2026-12-21",
-   "file": "20-offers-here.jpg",
-   "theme": "Christmas offers are here",
-   "caption": "✨ Our Christmas offers are still on! ✨\n\nMissed the pre-order date? Message us – we'll do our best to fit in your order for the big day 🎄💕\n\n🧁 Cupcakes 20% OFF\n🎂 Cakes 15% OFF\n🍰 Gâteaux 15% OFF\n\n📍 Freshly baked in Nugegoda – serving Dehiwala, Kalubowila, Kohuwala, Wellawatte, Maharagama & nearby Colombo areas\n\n📲 Order on WhatsApp: +94 77 648 0144\n🌐 bakeaway.lk\n\n#ChristmasOffers #ChristmasCake #BakeAway #ColomboBakery #NugegodaCakes #DehiwalaCakes #KalubowilaCakes #CakesInColombo #ChristmasInSriLanka #SriLankaCakes #HomeBakerySL",
-   "image_ready": true,
-   "canva_design_id": "DAHcYBjS_TQ",
+   "theme": "Christmas cake pieces (photo)",
+   "file": "21-fruit-cake-pieces.jpg",
+   "image_ready": false,
+   "photo_prompt": "Candid, unedited smartphone photo taken by a home baker in Sri Lanka. Natural daylight from a window, soft real shadows, slightly warm white balance, shallow depth of field, a little real-life mess (crumbs, a knife, a folded cloth), everyday plate and wooden or tiled kitchen counter. Not a studio shot, not glossy, no perfect symmetry, no text, no logos, no people's faces. Subject: pieces of dark Sri Lankan rich Christmas fruit cake, some wrapped in wax paper and tied with string, one unwrapped showing fruit and cashews, on a wooden tray.",
+   "caption": "Christmas cake season 🎄\n\nDark, moist and full of fruit, cashews and spice – wrapped piece by piece, ready to share with family and friends 🎁\n\n📍 Baked fresh in Nugegoda – Dehiwala, Kalubowila, Kohuwala & nearby\n📲 WhatsApp +94 77 648 0144 · bakeaway.lk\n\n#BakeAway #ColomboBakery #NugegodaCakes #HomeBakerySL #SriLankaCakes",
    "n": 21
   },
   {
    "n": 22,
    "date": "2026-12-22",
-   "file": "21-christmas-eve.jpg",
+   "file": "22-christmas-eve.jpg",
    "theme": "Christmas Eve showstopper",
    "caption": "✨ The showstopper for your Christmas Eve table ✨\n\nOur Red Velvet Gâteau with fresh berries ❤️🍓 – soft, rich and beautiful enough to be the star of your dessert table 🎄\n\nLimited slots left this week – message us today to check availability 📲\n\n📍 Freshly baked in Nugegoda – delivering to Dehiwala, Kalubowila & nearby Colombo areas\n\n📲 WhatsApp: +94 77 648 0144\n🌐 bakeaway.lk\n\n#BakeAway #RedVelvetCake #ChristmasEve #ChristmasDessert #ColomboBakery #NugegodaCakes #DehiwalaCakes #KalubowilaCakes #CakesInColombo #ChristmasInSriLanka #SriLankaCakes #HomeBakerySL",
    "brief": "Theme: 'Your Christmas Eve Dessert Table'. Hero: the attached red velvet raspberry gateau photo as the centrepiece of a festive dessert table. Headline: 'The Showstopper for Christmas Eve'. Subtext: 'Red velvet gateau with fresh berries - limited slots left this week'. Instagram portrait post for Bake Away, a home bakery in Nugegoda, Sri Lanka. Footer: 'Order on WhatsApp: +94 77 648 0144', a website pill 'bakeaway.lk' (all lowercase, spelled b-a-k-e-a-w-a-y dot l-k) and tagline 'Baked fresh in Nugegoda'. Use the attached Bake Away logo exactly as provided at the top. Colour palette strictly: chocolate brown #3B2420, soft pink #E8798F, blush #F7C9D3, cream #FDF3EA, gold accents. Modern, clean, elegant style with light Christmas touches (snowflakes, fairy lights). No red/green-dominant traditional palette.",
@@ -260,11 +262,12 @@
     "MAHcYF1geNA",
     "MAHcYAZoXRg"
    ],
-   "image_ready": false
+   "image_ready": false,
+   "type": "poster"
   },
   {
    "date": "2026-12-23",
-   "file": "22-last-minute-treats.jpg",
+   "file": "23-last-minute-treats.jpg",
    "theme": "Last-minute Christmas treats",
    "caption": "🎁 Forgot dessert? We've got you! 🎁\n\nLamingtons, cupcakes and Christmas cake pieces – message us to check what's available for pickup or delivery before Christmas 🎄✨\n\n📍 Freshly baked in Nugegoda – serving Dehiwala, Kalubowila, Kohuwala, Wellawatte, Maharagama & nearby Colombo areas\n\n📲 Order on WhatsApp: +94 77 648 0144\n🌐 bakeaway.lk\n\n#LastMinuteGifts #ChristmasTreats #Lamingtons #BakeAway #ColomboBakery #NugegodaCakes #DehiwalaCakes #KalubowilaCakes #CakesInColombo #ChristmasInSriLanka #SriLankaCakes #HomeBakerySL",
    "brief": "Theme: 'Last-Minute Christmas Treats'. Hero: a festive spread of lamingtons, cupcakes and wrapped Christmas cake pieces on a pink table with fairy lights. Headline: 'Forgot Dessert? We've Got You!' Subtext: 'Message us to check what's available today'. Instagram portrait post for Bake Away, a home bakery in Nugegoda, Sri Lanka. Footer: 'Order on WhatsApp: +94 77 648 0144', a website pill 'bakeaway.lk' (all lowercase, spelled b-a-k-e-a-w-a-y dot l-k) and tagline 'Baked fresh in Nugegoda'. Use the attached Bake Away logo exactly as provided at the top. Colour palette strictly: chocolate brown #3B2420, soft pink #E8798F, blush #F7C9D3, cream #FDF3EA, gold accents. Modern, clean, elegant style with light Christmas touches (snowflakes, fairy lights). No red/green-dominant traditional palette.",
@@ -272,24 +275,23 @@
     "MAHcYF1geNA"
    ],
    "image_ready": false,
-   "n": 23
+   "n": 23,
+   "type": "poster"
   },
   {
+   "type": "photo",
    "date": "2026-12-24",
-   "file": "23-christmas-eve.jpg",
-   "theme": "Happy Christmas Eve",
-   "caption": "✨🎄 Happy Christmas Eve! 🎄✨\n\nTonight is for family, love and something sweet 💕 Thank you to everyone who trusted us with their Christmas orders this year – we hope every bite brings a smile 🥰\n\n📍 Freshly baked in Nugegoda – serving Dehiwala, Kalubowila, Kohuwala, Wellawatte, Maharagama & nearby Colombo areas\n\n📲 Order on WhatsApp: +94 77 648 0144\n🌐 bakeaway.lk\n\n#ChristmasEve #MerryChristmas #BakeAway #ColomboBakery #NugegodaCakes #DehiwalaCakes #KalubowilaCakes #CakesInColombo #ChristmasInSriLanka #SriLankaCakes #HomeBakerySL",
-   "brief": "Theme: 'Happy Christmas Eve!' Warm cosy scene: a sliced rich Christmas cake, a cup of tea and fairy lights. Headline: 'Happy Christmas Eve from Bake Away'. Subtext: 'Tonight is for family, love & something sweet'. Instagram portrait post for Bake Away, a home bakery in Nugegoda, Sri Lanka. Footer: 'Order on WhatsApp: +94 77 648 0144', a website pill 'bakeaway.lk' (all lowercase, spelled b-a-k-e-a-w-a-y dot l-k) and tagline 'Baked fresh in Nugegoda'. Use the attached Bake Away logo exactly as provided at the top. Colour palette strictly: chocolate brown #3B2420, soft pink #E8798F, blush #F7C9D3, cream #FDF3EA, gold accents. Modern, clean, elegant style with light Christmas touches (snowflakes, fairy lights). No red/green-dominant traditional palette.",
-   "references": [
-    "MAHcYF1geNA"
-   ],
+   "theme": "Christmas Eve cake & tea (photo)",
+   "file": "24-christmas-eve-tea.jpg",
    "image_ready": false,
+   "photo_prompt": "Candid, unedited smartphone photo taken by a home baker in Sri Lanka. Natural daylight from a window, soft real shadows, slightly warm white balance, shallow depth of field, a little real-life mess (crumbs, a knife, a folded cloth), everyday plate and wooden or tiled kitchen counter. Not a studio shot, not glossy, no perfect symmetry, no text, no logos, no people's faces. Subject: a plate with two slices of rich Christmas fruit cake and a cup of plain tea on a table, warm fairy lights softly blurred in the background, evening light.",
+   "caption": "Happy Christmas Eve ✨🎄\n\nCake, tea and the people we love – that's what tonight is about. Thank you for being part of our year 💕\n\n📍 Baked fresh in Nugegoda – Dehiwala, Kalubowila, Kohuwala & nearby\n📲 WhatsApp +94 77 648 0144 · bakeaway.lk\n\n#BakeAway #ColomboBakery #NugegodaCakes #HomeBakerySL #SriLankaCakes",
    "n": 24
   },
   {
    "n": 25,
    "date": "2026-12-25",
-   "file": "24-merry-christmas.jpg",
+   "file": "25-merry-christmas.jpg",
    "theme": "Merry Christmas greeting",
    "caption": "🎄✨ Merry Christmas from Bake Away! ✨🎄\n\nThank you for letting us be a small, sweet part of your celebrations this year 💕 Every order, every message and every kind word means the world to us.\n\nWishing you and your loved ones a season full of love, joy and sweetness 🎁\n\n– Anisha & the Bake Away family 🧁\n\n🌐 bakeaway.lk\n\n#BakeAway #BakeAwayYourWorries #MerryChristmas #ChristmasInSriLanka #ColomboBakery #NugegodaCakes #SriLankaCakes #HomeBakerySL #ThankYou",
    "brief": "Theme: Christmas Day greeting. Headline: 'Merry Christmas from Bake Away!' Subtext: 'Thank you for letting us be part of your celebrations. Wishing you a season full of love, joy & sweetness.' Hero: the attached festive Christmas cupcakes photo with soft fairy lights. (For this one the footer can skip the WhatsApp line.) Instagram portrait post for Bake Away, a home bakery in Nugegoda, Sri Lanka. Footer: 'Order on WhatsApp: +94 77 648 0144', a website pill 'bakeaway.lk' (all lowercase, spelled b-a-k-e-a-w-a-y dot l-k) and tagline 'Baked fresh in Nugegoda'. Use the attached Bake Away logo exactly as provided at the top. Colour palette strictly: chocolate brown #3B2420, soft pink #E8798F, blush #F7C9D3, cream #FDF3EA, gold accents. Modern, clean, elegant style with light Christmas touches (snowflakes, fairy lights). No red/green-dominant traditional palette.",
@@ -297,12 +299,17 @@
     "MAHcYF1geNA",
     "MAHcYHjJ9hM"
    ],
-   "image_ready": false
+   "image_ready": false,
+   "type": "poster"
   }
  ],
  "canva": {
   "logo_asset_id": "MAHcYF1geNA",
   "logo_aspect_w_over_h": 1.467,
   "style": "Instagram portrait post for Bake Away, a home bakery in Nugegoda, Sri Lanka. Footer: 'Order on WhatsApp: +94 77 648 0144', a website pill 'bakeaway.lk' (all lowercase, spelled b-a-k-e-a-w-a-y dot l-k) and tagline 'Baked fresh in Nugegoda'. Use the attached Bake Away logo exactly as provided at the top. Colour palette strictly: chocolate brown #3B2420, soft pink #E8798F, blush #F7C9D3, cream #FDF3EA, gold accents. Modern, clean, elegant style with light Christmas touches (snowflakes, fairy lights). No red/green-dominant traditional palette."
+ },
+ "photo_style": {
+  "prompt_prefix": "Candid, unedited smartphone photo taken by a home baker in Sri Lanka. Natural daylight from a window, soft real shadows, slightly warm white balance, shallow depth of field, a little real-life mess (crumbs, a knife, a folded cloth), everyday plate and wooden or tiled kitchen counter. Not a studio shot, not glossy, no perfect symmetry, no text, no logos, no people's faces. Subject: ",
+  "post_process": "python3 -I demos/bake-away/social/camera_look.py <in> <out.jpg>"
  }
 }

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01 02:34",
+ "updated": "2026-12-01 02:39",
  "launch": {
   "date": "2026-11-30",
   "theme": "Christmas Offers Are Coming",
@@ -15,6 +15,7 @@
    "ig_permalink": "https://www.instagram.com/p/DgYU3skEYmW/",
    "fb_post_id": "102582758877183_1188855110493810",
    "posted_at": "2026-12-01 02:31 (posted early on request)",
+   "type": "poster",
    "status": "posted",
    "image": "img-01-lamingtons.jpg",
    "canva": "https://www.canva.com/design/DAHcbNiCWG8/edit"
@@ -27,6 +28,7 @@
    "ig_permalink": null,
    "fb_post_id": null,
    "posted_at": null,
+   "type": "poster",
    "status": "ready",
    "image": "img-02-offers-here-modern.jpg",
    "canva": "https://www.canva.com/design/DAHcYBgCwWk/edit"
@@ -34,11 +36,12 @@
   {
    "n": 3,
    "date": "2026-12-03",
-   "theme": "Red Velvet cupcakes – 20% off",
-   "caption": "❤️ Red Velvet season is here! ❤️\n\nSoft, velvety red sponge topped with a cloud of cream cheese frosting – our most-loved cupcake, now 20% OFF for Christmas 🧁✨\n\nPerfect for a sweet treat, a little gift, or the family table 🎄\n\n📍 Freshly baked in Nugegoda – serving Dehiwala, Kalubowila, Kohuwala, Wellawatte, Maharagama & nearby Colombo areas\n\n📲 Order on WhatsApp: +94 77 648 0144\n🌐 bakeaway.lk\n\n#RedVelvetCupcake #CupcakesColombo #ChristmasOffers #BakeAway #ColomboBakery #NugegodaCakes #DehiwalaCakes #KalubowilaCakes #CakesInColombo #ChristmasInSriLanka #SriLankaCakes #HomeBakerySL",
+   "theme": "Red velvet cake (photo)",
+   "caption": "Red velvet, the way we love it ❤️\n\nSoft, moist sponge layered with cream cheese frosting – a classic that never goes out of style.\n\n📍 Baked fresh in Nugegoda – Dehiwala, Kalubowila, Kohuwala & nearby\n📲 WhatsApp +94 77 648 0144 · bakeaway.lk\n\n#BakeAway #ColomboBakery #NugegodaCakes #HomeBakerySL #SriLankaCakes",
    "ig_permalink": null,
    "fb_post_id": null,
    "posted_at": null,
+   "type": "photo",
    "status": "planned",
    "image": null,
    "canva": null
@@ -51,33 +54,36 @@
    "ig_permalink": null,
    "fb_post_id": null,
    "posted_at": null,
+   "type": "poster",
    "status": "ready",
-   "image": "img-03-cupcakes-20off.jpg",
+   "image": "img-04-cupcakes-20off.jpg",
    "canva": "https://www.canva.com/design/DAHcbHil8Yc/edit"
   },
   {
    "n": 5,
    "date": "2026-12-05",
-   "theme": "Oreo Cookies 'n' Cream cupcakes",
-   "caption": "🍪 Cookies 'n' cream lovers, this one's for you! 🍪\n\nRich chocolate cupcake + creamy cookie frosting + a crunchy cookie on top = pure happiness 🖤🤍\n\n🎄 20% OFF all cupcakes this December\n\n📍 Freshly baked in Nugegoda – serving Dehiwala, Kalubowila, Kohuwala, Wellawatte, Maharagama & nearby Colombo areas\n\n📲 Order on WhatsApp: +94 77 648 0144\n🌐 bakeaway.lk\n\n#OreoCupcake #CookiesAndCream #CupcakesColombo #ChristmasOffers #BakeAway #ColomboBakery #NugegodaCakes #DehiwalaCakes #KalubowilaCakes #CakesInColombo #ChristmasInSriLanka #SriLankaCakes #HomeBakerySL",
-   "ig_permalink": null,
-   "fb_post_id": null,
-   "posted_at": null,
-   "status": "planned",
-   "image": null,
-   "canva": null
-  },
-  {
-   "n": 6,
-   "date": "2026-12-06",
    "theme": "Rich Christmas cake pre-orders",
    "caption": "🎄 Our Rich Christmas Cake is here! 🎄\n\nDark, moist and packed with fruit, cashews and festive spice – the way a Sri Lankan Christmas cake should be ✨\n\n🍰 Available by the piece or in pretty gift boxes 🎁\n⏳ Pre-order before 20th December\n\nOnly a limited number baked each week, so book yours early!\n\n📍 Nugegoda · Dehiwala · Kalubowila · Kohuwala · Wellawatte · Maharagama\n\n📲 WhatsApp: +94 77 648 0144\n🌐 bakeaway.lk\n\n#BakeAway #ChristmasCake #SriLankanChristmasCake #RichCake #ChristmasInSriLanka #ColomboBakery #NugegodaCakes #DehiwalaCakes #KalubowilaCakes #CakesInColombo #ChristmasGifts #HomeBakerySL",
    "ig_permalink": null,
    "fb_post_id": null,
    "posted_at": null,
+   "type": "poster",
    "status": "ready",
    "image": "img-05-christmas-cake.jpg",
    "canva": "https://www.canva.com/design/DAHcbLL5uAg/edit"
+  },
+  {
+   "n": 6,
+   "date": "2026-12-06",
+   "theme": "Ribbon cake (photo)",
+   "caption": "A Sri Lankan classic 🎀\n\nNothing says celebration like a good old ribbon cake – pink, green and buttery, just like the ones we all grew up with 💕\n\n📍 Baked fresh in Nugegoda – Dehiwala, Kalubowila, Kohuwala & nearby\n📲 WhatsApp +94 77 648 0144 · bakeaway.lk\n\n#BakeAway #ColomboBakery #NugegodaCakes #HomeBakerySL #SriLankaCakes",
+   "ig_permalink": null,
+   "fb_post_id": null,
+   "posted_at": null,
+   "type": "photo",
+   "status": "planned",
+   "image": null,
+   "canva": null
   },
   {
    "n": 7,
@@ -87,6 +93,7 @@
    "ig_permalink": null,
    "fb_post_id": null,
    "posted_at": null,
+   "type": "poster",
    "status": "planned",
    "image": null,
    "canva": null
@@ -99,6 +106,7 @@
    "ig_permalink": null,
    "fb_post_id": null,
    "posted_at": null,
+   "type": "poster",
    "status": "planned",
    "image": null,
    "canva": null
@@ -106,11 +114,12 @@
   {
    "n": 9,
    "date": "2026-12-09",
-   "theme": "Salted caramel cupcakes",
-   "caption": "🍯 Caramel swirls that melt your heart 🤍\n\nOur Salted Caramel Cupcakes – soft vanilla sponge, silky caramel buttercream and a little drizzle of golden caramel ✨\n\n🎄 20% OFF all cupcakes this Christmas\n\n📍 Freshly baked in Nugegoda – serving Dehiwala, Kalubowila, Kohuwala, Wellawatte, Maharagama & nearby Colombo areas\n\n📲 Order on WhatsApp: +94 77 648 0144\n🌐 bakeaway.lk\n\n#CaramelCupcake #SaltedCaramel #CupcakesColombo #ChristmasOffers #BakeAway #ColomboBakery #NugegodaCakes #DehiwalaCakes #KalubowilaCakes #CakesInColombo #ChristmasInSriLanka #SriLankaCakes #HomeBakerySL",
+   "theme": "Chocolate brownies (photo)",
+   "caption": "Fudgy, gooey, crackly-top brownies 🍫\n\nThe kind you can't stop at one. Perfect with a cup of tea (or two).\n\n📍 Baked fresh in Nugegoda – Dehiwala, Kalubowila, Kohuwala & nearby\n📲 WhatsApp +94 77 648 0144 · bakeaway.lk\n\n#BakeAway #ColomboBakery #NugegodaCakes #HomeBakerySL #SriLankaCakes",
    "ig_permalink": null,
    "fb_post_id": null,
    "posted_at": null,
+   "type": "photo",
    "status": "planned",
    "image": null,
    "canva": null
@@ -123,6 +132,7 @@
    "ig_permalink": null,
    "fb_post_id": null,
    "posted_at": null,
+   "type": "poster",
    "status": "planned",
    "image": null,
    "canva": null
@@ -130,11 +140,12 @@
   {
    "n": 11,
    "date": "2026-12-11",
-   "theme": "Coffee gâteau – 15% off",
-   "caption": "☕ Calling all coffee lovers! ☕\n\nSoft sponge layered with smooth coffee cream and finished with chocolate curls – our Coffee Gâteau is a grown-up Christmas treat 🤎✨\n\n🎉 15% OFF all gâteaux this December\n\n📍 Freshly baked in Nugegoda – serving Dehiwala, Kalubowila, Kohuwala, Wellawatte, Maharagama & nearby Colombo areas\n\n📲 Order on WhatsApp: +94 77 648 0144\n🌐 bakeaway.lk\n\n#CoffeeCake #Gateau #ChristmasOffers #BakeAway #ColomboBakery #NugegodaCakes #DehiwalaCakes #KalubowilaCakes #CakesInColombo #ChristmasInSriLanka #SriLankaCakes #HomeBakerySL",
+   "theme": "Office party bulk orders",
+   "caption": "🏢🎄 Planning the office Christmas party? 🎄🏢\n\nLeave the sweets to us! Boxes of cupcakes, lamingtons, cake slices and more – made fresh for your team 🧁🍰\n\n✅ Bulk orders for offices & events\n✅ Extra discounts on large orders\n✅ Free delivery in nearby areas\n\nDM or WhatsApp us with your headcount and date, and we'll put together a box that fits 💕\n\n📍 Nugegoda · Dehiwala · Kalubowila · Kohuwala · Colombo\n\n📲 WhatsApp: +94 77 648 0144\n🌐 bakeaway.lk\n\n#BakeAway #OfficeParty #ChristmasParty #CorporateOrders #BulkOrders #ColomboBakery #NugegodaCakes #DehiwalaCakes #KalubowilaCakes #ColomboEvents #SriLankaCakes #HomeBakerySL",
    "ig_permalink": null,
    "fb_post_id": null,
    "posted_at": null,
+   "type": "poster",
    "status": "planned",
    "image": null,
    "canva": null
@@ -142,11 +153,12 @@
   {
    "n": 12,
    "date": "2026-12-12",
-   "theme": "Office party bulk orders",
-   "caption": "🏢🎄 Planning the office Christmas party? 🎄🏢\n\nLeave the sweets to us! Boxes of cupcakes, lamingtons, cake slices and more – made fresh for your team 🧁🍰\n\n✅ Bulk orders for offices & events\n✅ Extra discounts on large orders\n✅ Free delivery in nearby areas\n\nDM or WhatsApp us with your headcount and date, and we'll put together a box that fits 💕\n\n📍 Nugegoda · Dehiwala · Kalubowila · Kohuwala · Colombo\n\n📲 WhatsApp: +94 77 648 0144\n🌐 bakeaway.lk\n\n#BakeAway #OfficeParty #ChristmasParty #CorporateOrders #BulkOrders #ColomboBakery #NugegodaCakes #DehiwalaCakes #KalubowilaCakes #ColomboEvents #SriLankaCakes #HomeBakerySL",
+   "theme": "Marble cake (photo)",
+   "caption": "Tea-time favourite ☕\n\nOur soft Marble Cake – vanilla and chocolate swirled together. The kind of cake that goes with every cup of tea.\n\n📍 Baked fresh in Nugegoda – Dehiwala, Kalubowila, Kohuwala & nearby\n📲 WhatsApp +94 77 648 0144 · bakeaway.lk\n\n#BakeAway #ColomboBakery #NugegodaCakes #HomeBakerySL #SriLankaCakes",
    "ig_permalink": null,
    "fb_post_id": null,
    "posted_at": null,
+   "type": "photo",
    "status": "planned",
    "image": null,
    "canva": null
@@ -154,35 +166,38 @@
   {
    "n": 13,
    "date": "2026-12-13",
-   "theme": "Weekend donut treat box",
-   "caption": "🍩 It's the weekend – treat yourself! 🍩\n\nOur festive donut box is full of soft, glazed, sprinkle-topped goodness 💕 Perfect for movie nights, family visits and Christmas mornings 🎄\n\nMessage us to order your box today!\n\n📍 Freshly baked in Nugegoda – serving Dehiwala, Kalubowila, Kohuwala, Wellawatte, Maharagama & nearby Colombo areas\n\n📲 Order on WhatsApp: +94 77 648 0144\n🌐 bakeaway.lk\n\n#Donuts #DonutBox #WeekendTreats #BakeAway #ColomboBakery #NugegodaCakes #DehiwalaCakes #KalubowilaCakes #CakesInColombo #ChristmasInSriLanka #SriLankaCakes #HomeBakerySL",
-   "ig_permalink": null,
-   "fb_post_id": null,
-   "posted_at": null,
-   "status": "planned",
-   "image": null,
-   "canva": null
-  },
-  {
-   "n": 14,
-   "date": "2026-12-14",
    "theme": "How to order this Christmas",
    "caption": "🎄 How to order your Christmas treats 🎄\n\n1️⃣ Pre-order before 20th December\n2️⃣ Book with just a 50% advance\n3️⃣ Free delivery in nearby areas\n4️⃣ Extra discounts on bulk orders\n5️⃣ Christmas cake by the piece or in gift boxes 🎁\n\nSave this post so you don't forget! 📌\n\n📍 Freshly baked in Nugegoda – serving Dehiwala, Kalubowila, Kohuwala, Wellawatte, Maharagama & nearby Colombo areas\n\n📲 Order on WhatsApp: +94 77 648 0144\n🌐 bakeaway.lk\n\n#ChristmasCake #ChristmasOrders #PreOrder #BakeAway #ColomboBakery #NugegodaCakes #DehiwalaCakes #KalubowilaCakes #CakesInColombo #ChristmasInSriLanka #SriLankaCakes #HomeBakerySL",
    "ig_permalink": null,
    "fb_post_id": null,
    "posted_at": null,
+   "type": "poster",
    "status": "ready",
    "image": "img-13-how-to-order.jpg",
    "canva": "https://www.canva.com/design/DAHcYH3L4a0/edit"
   },
   {
-   "n": 15,
-   "date": "2026-12-15",
+   "n": 14,
+   "date": "2026-12-14",
    "theme": "Christmas gift boxes",
    "caption": "🎁 The sweetest gift this Christmas 🎁\n\nSay Merry Christmas with a Bake Away gift box 💕 Rich Christmas cake pieces and festive treats, beautifully packed in pink and gold – ready to give to family, friends, teachers and colleagues ✨\n\n⏳ Pre-order before 20th December\n\n📍 Freshly baked in Nugegoda – delivering around Dehiwala, Kalubowila & nearby Colombo areas\n\n📲 WhatsApp: +94 77 648 0144\n🌐 bakeaway.lk\n\n#BakeAway #ChristmasGifts #GiftBox #ChristmasCake #ColomboGifts #ColomboBakery #NugegodaCakes #DehiwalaCakes #KalubowilaCakes #ChristmasInSriLanka #SriLankaCakes #HomeBakerySL",
    "ig_permalink": null,
    "fb_post_id": null,
    "posted_at": null,
+   "type": "poster",
+   "status": "planned",
+   "image": null,
+   "canva": null
+  },
+  {
+   "n": 15,
+   "date": "2026-12-15",
+   "theme": "Chocolate strawberry cake (photo)",
+   "caption": "Chocolate + strawberries = always a good idea 🍓🍫\n\nOne of our most-loved celebration cakes – rich chocolate layers, glossy ganache and fresh strawberries on top 🎉\n\n📍 Baked fresh in Nugegoda – Dehiwala, Kalubowila, Kohuwala & nearby\n📲 WhatsApp +94 77 648 0144 · bakeaway.lk\n\n#BakeAway #ColomboBakery #NugegodaCakes #HomeBakerySL #SriLankaCakes",
+   "ig_permalink": null,
+   "fb_post_id": null,
+   "posted_at": null,
+   "type": "photo",
    "status": "planned",
    "image": null,
    "canva": null
@@ -190,11 +205,12 @@
   {
    "n": 16,
    "date": "2026-12-16",
-   "theme": "Chocolate mocha crumble cupcakes",
-   "caption": "☕🍫 Rich chocolate. Bold mocha. A crumble that melts in your mouth.\n\nOur Chocolate Mocha Crumble Cupcake is made for chocolate AND coffee lovers 🤎\n\n🎄 20% OFF all cupcakes this December\n\n📍 Freshly baked in Nugegoda – serving Dehiwala, Kalubowila, Kohuwala, Wellawatte, Maharagama & nearby Colombo areas\n\n📲 Order on WhatsApp: +94 77 648 0144\n🌐 bakeaway.lk\n\n#MochaCupcake #ChocolateCupcake #CupcakesColombo #ChristmasOffers #BakeAway #ColomboBakery #NugegodaCakes #DehiwalaCakes #KalubowilaCakes #CakesInColombo #ChristmasInSriLanka #SriLankaCakes #HomeBakerySL",
+   "theme": "Festive Christmas cupcakes",
+   "caption": "🎅 Little bites of Christmas magic! 🎄\n\nSanta hats, Christmas trees and snowflakes – our festive cupcakes make every party brighter ✨ Kids love them, grown-ups love them, and they make the cutest gifts 🎁\n\n🧁 20% OFF all cupcakes\n\n📍 Freshly baked in Nugegoda – serving Dehiwala, Kalubowila, Kohuwala, Wellawatte, Maharagama & nearby Colombo areas\n\n📲 Order on WhatsApp: +94 77 648 0144\n🌐 bakeaway.lk\n\n#ChristmasCupcakes #CupcakesColombo #ChristmasParty #BakeAway #ColomboBakery #NugegodaCakes #DehiwalaCakes #KalubowilaCakes #CakesInColombo #ChristmasInSriLanka #SriLankaCakes #HomeBakerySL",
    "ig_permalink": null,
    "fb_post_id": null,
    "posted_at": null,
+   "type": "poster",
    "status": "planned",
    "image": null,
    "canva": null
@@ -202,11 +218,12 @@
   {
    "n": 17,
    "date": "2026-12-17",
-   "theme": "Festive Christmas cupcakes",
-   "caption": "🎅 Little bites of Christmas magic! 🎄\n\nSanta hats, Christmas trees and snowflakes – our festive cupcakes make every party brighter ✨ Kids love them, grown-ups love them, and they make the cutest gifts 🎁\n\n🧁 20% OFF all cupcakes\n\n📍 Freshly baked in Nugegoda – serving Dehiwala, Kalubowila, Kohuwala, Wellawatte, Maharagama & nearby Colombo areas\n\n📲 Order on WhatsApp: +94 77 648 0144\n🌐 bakeaway.lk\n\n#ChristmasCupcakes #CupcakesColombo #ChristmasParty #BakeAway #ColomboBakery #NugegodaCakes #DehiwalaCakes #KalubowilaCakes #CakesInColombo #ChristmasInSriLanka #SriLankaCakes #HomeBakerySL",
+   "theme": "Last call – pre-orders close 20 Dec",
+   "caption": "⏰ LAST CALL for Christmas pre-orders! ⏰\n\nOrders close on 20th December – only 2 days left! 🎄\n\n🧁 Cupcakes 20% OFF\n🎂 Cakes 15% OFF\n🍰 Gâteaux 15% OFF\n🎁 Christmas cake by the piece or in gift boxes\n\nBook now with just a 50% advance 💕\n\n📍 Nugegoda · Dehiwala · Kalubowila · Kohuwala · Wellawatte · Maharagama\n\n📲 WhatsApp: +94 77 648 0144\n🌐 bakeaway.lk\n\n#BakeAway #LastCall #ChristmasOffers #ChristmasCake #ColomboBakery #NugegodaCakes #DehiwalaCakes #KalubowilaCakes #CakesInColombo #ChristmasInSriLanka #SriLankaCakes #HomeBakerySL",
    "ig_permalink": null,
    "fb_post_id": null,
    "posted_at": null,
+   "type": "poster",
    "status": "planned",
    "image": null,
    "canva": null
@@ -214,11 +231,12 @@
   {
    "n": 18,
    "date": "2026-12-18",
-   "theme": "Last call – pre-orders close 20 Dec",
-   "caption": "⏰ LAST CALL for Christmas pre-orders! ⏰\n\nOrders close on 20th December – only 2 days left! 🎄\n\n🧁 Cupcakes 20% OFF\n🎂 Cakes 15% OFF\n🍰 Gâteaux 15% OFF\n🎁 Christmas cake by the piece or in gift boxes\n\nBook now with just a 50% advance 💕\n\n📍 Nugegoda · Dehiwala · Kalubowila · Kohuwala · Wellawatte · Maharagama\n\n📲 WhatsApp: +94 77 648 0144\n🌐 bakeaway.lk\n\n#BakeAway #LastCall #ChristmasOffers #ChristmasCake #ColomboBakery #NugegodaCakes #DehiwalaCakes #KalubowilaCakes #CakesInColombo #ChristmasInSriLanka #SriLankaCakes #HomeBakerySL",
+   "theme": "Swiss roll (photo)",
+   "caption": "Swirls of happiness 🌀\n\nOur customised Swiss rolls – soft sponge rolled with jam or cream. Ask us about flavours for your Christmas table!\n\n📍 Baked fresh in Nugegoda – Dehiwala, Kalubowila, Kohuwala & nearby\n📲 WhatsApp +94 77 648 0144 · bakeaway.lk\n\n#BakeAway #ColomboBakery #NugegodaCakes #HomeBakerySL #SriLankaCakes",
    "ig_permalink": null,
    "fb_post_id": null,
    "posted_at": null,
+   "type": "photo",
    "status": "planned",
    "image": null,
    "canva": null
@@ -226,11 +244,12 @@
   {
    "n": 19,
    "date": "2026-12-19",
-   "theme": "Tropical mango gâteau",
-   "caption": "🥭 A taste of the tropics this Christmas! 🥭\n\nLight sponge, fresh cream and sweet mango – our Mango Gâteau is a refreshing twist for your Christmas table 🌴✨\n\n🎉 15% OFF all gâteaux\n\n📍 Freshly baked in Nugegoda – serving Dehiwala, Kalubowila, Kohuwala, Wellawatte, Maharagama & nearby Colombo areas\n\n📲 Order on WhatsApp: +94 77 648 0144\n🌐 bakeaway.lk\n\n#MangoCake #Gateau #ChristmasOffers #BakeAway #ColomboBakery #NugegodaCakes #DehiwalaCakes #KalubowilaCakes #CakesInColombo #ChristmasInSriLanka #SriLankaCakes #HomeBakerySL",
+   "theme": "Oreo Cookies 'n' Cream cupcakes",
+   "caption": "🍪 Cookies 'n' cream lovers, this one's for you! 🍪\n\nRich chocolate cupcake + creamy cookie frosting + a crunchy cookie on top = pure happiness 🖤🤍\n\n🎄 20% OFF all cupcakes this December\n\n📍 Freshly baked in Nugegoda – serving Dehiwala, Kalubowila, Kohuwala, Wellawatte, Maharagama & nearby Colombo areas\n\n📲 Order on WhatsApp: +94 77 648 0144\n🌐 bakeaway.lk\n\n#OreoCupcake #CookiesAndCream #CupcakesColombo #ChristmasOffers #BakeAway #ColomboBakery #NugegodaCakes #DehiwalaCakes #KalubowilaCakes #CakesInColombo #ChristmasInSriLanka #SriLankaCakes #HomeBakerySL",
    "ig_permalink": null,
    "fb_post_id": null,
    "posted_at": null,
+   "type": "poster",
    "status": "planned",
    "image": null,
    "canva": null
@@ -243,6 +262,7 @@
    "ig_permalink": null,
    "fb_post_id": null,
    "posted_at": null,
+   "type": "poster",
    "status": "planned",
    "image": null,
    "canva": null
@@ -250,14 +270,15 @@
   {
    "n": 21,
    "date": "2026-12-21",
-   "theme": "Christmas offers are here",
-   "caption": "✨ Our Christmas offers are still on! ✨\n\nMissed the pre-order date? Message us – we'll do our best to fit in your order for the big day 🎄💕\n\n🧁 Cupcakes 20% OFF\n🎂 Cakes 15% OFF\n🍰 Gâteaux 15% OFF\n\n📍 Freshly baked in Nugegoda – serving Dehiwala, Kalubowila, Kohuwala, Wellawatte, Maharagama & nearby Colombo areas\n\n📲 Order on WhatsApp: +94 77 648 0144\n🌐 bakeaway.lk\n\n#ChristmasOffers #ChristmasCake #BakeAway #ColomboBakery #NugegodaCakes #DehiwalaCakes #KalubowilaCakes #CakesInColombo #ChristmasInSriLanka #SriLankaCakes #HomeBakerySL",
+   "theme": "Christmas cake pieces (photo)",
+   "caption": "Christmas cake season 🎄\n\nDark, moist and full of fruit, cashews and spice – wrapped piece by piece, ready to share with family and friends 🎁\n\n📍 Baked fresh in Nugegoda – Dehiwala, Kalubowila, Kohuwala & nearby\n📲 WhatsApp +94 77 648 0144 · bakeaway.lk\n\n#BakeAway #ColomboBakery #NugegodaCakes #HomeBakerySL #SriLankaCakes",
    "ig_permalink": null,
    "fb_post_id": null,
    "posted_at": null,
-   "status": "ready",
-   "image": "img-20-offers-here.jpg",
-   "canva": "https://www.canva.com/design/DAHcYBjS_TQ/edit"
+   "type": "photo",
+   "status": "planned",
+   "image": null,
+   "canva": null
   },
   {
    "n": 22,
@@ -267,6 +288,7 @@
    "ig_permalink": null,
    "fb_post_id": null,
    "posted_at": null,
+   "type": "poster",
    "status": "planned",
    "image": null,
    "canva": null
@@ -279,6 +301,7 @@
    "ig_permalink": null,
    "fb_post_id": null,
    "posted_at": null,
+   "type": "poster",
    "status": "planned",
    "image": null,
    "canva": null
@@ -286,11 +309,12 @@
   {
    "n": 24,
    "date": "2026-12-24",
-   "theme": "Happy Christmas Eve",
-   "caption": "✨🎄 Happy Christmas Eve! 🎄✨\n\nTonight is for family, love and something sweet 💕 Thank you to everyone who trusted us with their Christmas orders this year – we hope every bite brings a smile 🥰\n\n📍 Freshly baked in Nugegoda – serving Dehiwala, Kalubowila, Kohuwala, Wellawatte, Maharagama & nearby Colombo areas\n\n📲 Order on WhatsApp: +94 77 648 0144\n🌐 bakeaway.lk\n\n#ChristmasEve #MerryChristmas #BakeAway #ColomboBakery #NugegodaCakes #DehiwalaCakes #KalubowilaCakes #CakesInColombo #ChristmasInSriLanka #SriLankaCakes #HomeBakerySL",
+   "theme": "Christmas Eve cake & tea (photo)",
+   "caption": "Happy Christmas Eve ✨🎄\n\nCake, tea and the people we love – that's what tonight is about. Thank you for being part of our year 💕\n\n📍 Baked fresh in Nugegoda – Dehiwala, Kalubowila, Kohuwala & nearby\n📲 WhatsApp +94 77 648 0144 · bakeaway.lk\n\n#BakeAway #ColomboBakery #NugegodaCakes #HomeBakerySL #SriLankaCakes",
    "ig_permalink": null,
    "fb_post_id": null,
    "posted_at": null,
+   "type": "photo",
    "status": "planned",
    "image": null,
    "canva": null
@@ -303,6 +327,7 @@
    "ig_permalink": null,
    "fb_post_id": null,
    "posted_at": null,
+   "type": "poster",
    "status": "planned",
    "image": null,
    "canva": null

@@ -9,7 +9,7 @@ for p in plan['posts']:
     if has_img:
         shutil.copy(img, os.path.join(here, 'dashboard', 'img-' + p['file']))
     status = 'posted' if p.get('ig_permalink') else ('ready' if has_img else 'planned')
-    out.append({k: p.get(k) for k in ('n', 'date', 'theme', 'caption', 'ig_permalink', 'fb_post_id', 'posted_at')} |
+    out.append({k: p.get(k) for k in ('n', 'date', 'theme', 'caption', 'ig_permalink', 'fb_post_id', 'posted_at')} | {'type': p.get('type', 'poster')} |
                {'status': status, 'image': ('img-' + p['file']) if has_img else None,
                 'canva': ('https://www.canva.com/design/%s/edit' % p['canva_design_id']) if p.get('canva_design_id') else None})
 data = {'updated': __import__('datetime').datetime.now(__import__('zoneinfo').ZoneInfo('Asia/Colombo')).strftime('%Y-%m-%d %H:%M'),
