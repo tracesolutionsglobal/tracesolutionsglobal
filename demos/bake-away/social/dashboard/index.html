@@ -1,0 +1,214 @@
+<title>Bake Away Christmas Posts</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=DM+Sans:wght@400;500;700&display=swap">
+<style>
+/* Layout: a bakery's order board. Header with logo and progress, "next up" feature, then the 10-day calendar of post cards. */
+:root {
+  --bg: #FDF3EA;        /* cream */
+  --surface: #FFFFFF;
+  --ink: #3B2420;       /* chocolate */
+  --muted: #7A5D55;
+  --pink: #E8798F;
+  --blush: #F7C9D3;
+  --line: #EBD9CC;
+  --gold: #B8893A;
+  --ok: #2F7D57; --ok-bg: #DDF1E6;
+  --ready: #A4495C; --ready-bg: #FBE2E8;
+  --plan: #7A5D55; --plan-bg: #F2E6DC;
+  --display: "Fraunces", Georgia, "Times New Roman", serif;
+  --body: "DM Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #1E1311; --surface: #2B1C19; --ink: #F8E9DE; --muted: #C7A99E; --pink: #F08DA1; --blush: #5A2E37;
+  --line: #44302B; --gold: #D9AE62; --ok: #7FD3A6; --ok-bg: #1D3A2C; --ready: #F5A3B4; --ready-bg: #4A2530;
+  --plan: #C7A99E; --plan-bg: #382723; color-scheme: dark; } }
+:root[data-theme="dark"] {
+  --bg: #1E1311; --surface: #2B1C19; --ink: #F8E9DE; --muted: #C7A99E; --pink: #F08DA1; --blush: #5A2E37;
+  --line: #44302B; --gold: #D9AE62; --ok: #7FD3A6; --ok-bg: #1D3A2C; --ready: #F5A3B4; --ready-bg: #4A2530;
+  --plan: #C7A99E; --plan-bg: #382723; color-scheme: dark; }
+
+* { box-sizing: border-box; }
+body { background: var(--bg); color: var(--ink); font-family: var(--body); font-size: 15px; line-height: 1.5; }
+.wrap { max-width: 1180px; margin: 0 auto; padding-block: 28px 56px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 28px; }
+h1, h2, h3 { font-family: var(--display); text-wrap: balance; margin: 0; }
+.eyebrow { font-size: 12px; letter-spacing: .12em; text-transform: uppercase; color: var(--muted); font-weight: 700; }
+
+header { display: flex; flex-wrap: wrap; align-items: center; gap: 20px 28px; }
+.logo { width: 120px; height: auto; }
+.logo.dark { display: none; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .logo.light { display: none; } :root:not([data-theme="light"]) .logo.dark { display: block; } }
+:root[data-theme="dark"] .logo.light { display: none; } :root[data-theme="dark"] .logo.dark { display: block; }
+.head-text { flex: 1 1 320px; min-width: 0; display: grid; gap: 4px; }
+h1 { font-size: clamp(28px, 4vw, 40px); line-height: 1.1; }
+.sub { color: var(--muted); }
+
+.stats { display: flex; flex-wrap: wrap; gap: 10px; }
+.stat { background: var(--surface); border: 1px solid var(--line); border-radius: 14px; padding: 10px 16px; min-width: 110px; }
+.stat b { display: block; font-family: var(--display); font-size: 26px; font-variant-numeric: tabular-nums; line-height: 1.1; }
+.stat span { font-size: 12px; color: var(--muted); }
+.progress { height: 8px; background: var(--plan-bg); border-radius: 99px; overflow: hidden; }
+.progress i { display: block; height: 100%; background: linear-gradient(90deg, var(--pink), var(--gold)); border-radius: 99px; }
+
+.next { display: grid; grid-template-columns: minmax(0, 340px) minmax(0, 1fr); gap: 24px; background: var(--surface);
+  border: 1px solid var(--line); border-radius: 20px; padding: 20px; }
+.next .media { aspect-ratio: 4 / 5; max-width: 100%; border-radius: 14px; overflow: hidden; background: var(--blush); }
+.next .body { display: grid; gap: 12px; align-content: start; min-width: 0; }
+.next h2 { font-size: clamp(22px, 3vw, 30px); }
+@media (max-width: 700px) { .next { grid-template-columns: 1fr; } .next .media { max-width: 340px; } }
+
+.section-head { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 8px 16px; }
+.section-head h2 { font-size: 24px; }
+.filters { display: flex; flex-wrap: wrap; gap: 6px; }
+.filters button { font: inherit; font-size: 13px; border: 1px solid var(--line); background: var(--surface); color: var(--ink);
+  border-radius: 99px; padding: 6px 14px; cursor: pointer; }
+.filters button[aria-pressed="true"] { background: var(--ink); color: var(--bg); border-color: var(--ink); }
+.filters button:focus-visible, .card button:focus-visible, a:focus-visible { outline: 2px solid var(--pink); outline-offset: 2px; }
+
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 18px; }
+.card { background: var(--surface); border: 1px solid var(--line); border-radius: 16px; overflow: hidden; display: grid;
+  grid-template-rows: auto 1fr; min-width: 0; }
+.card.today { border-color: var(--pink); box-shadow: 0 0 0 2px var(--pink); }
+.media { position: relative; aspect-ratio: 4 / 5; max-width: 100%; background: var(--blush); }
+.media img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.placeholder { position: absolute; inset: 0; display: grid; place-content: center; text-align: center; gap: 8px; padding: 20px;
+  background: repeating-linear-gradient(135deg, var(--blush) 0 14px, var(--plan-bg) 14px 28px); color: var(--ink); }
+.placeholder .big { font-family: var(--display); font-size: 22px; }
+.placeholder small { color: var(--muted); }
+.datechip { position: absolute; top: 10px; left: 10px; background: var(--surface); color: var(--ink); border-radius: 10px;
+  padding: 4px 10px; text-align: center; line-height: 1.1; box-shadow: 0 2px 8px rgba(59,36,32,.15); }
+.datechip b { display: block; font-family: var(--display); font-size: 20px; font-variant-numeric: tabular-nums; }
+.datechip span { font-size: 11px; text-transform: uppercase; letter-spacing: .08em; color: var(--muted); }
+.card .body { padding: 14px 16px 16px; display: grid; gap: 10px; align-content: start; min-width: 0; }
+.row { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px; }
+.card h3 { font-size: 18px; line-height: 1.25; }
+.pill { font-size: 12px; font-weight: 700; border-radius: 99px; padding: 3px 10px; white-space: nowrap; }
+.pill.posted { background: var(--ok-bg); color: var(--ok); }
+.pill.ready { background: var(--ready-bg); color: var(--ready); }
+.pill.planned { background: var(--plan-bg); color: var(--plan); }
+.caption { white-space: pre-wrap; overflow-wrap: anywhere; font-size: 13.5px; color: var(--ink); max-height: 7.5em; overflow: hidden;
+  position: relative; }
+.caption.open { max-height: none; }
+.caption:not(.open)::after { content: ""; position: absolute; inset: auto 0 0; height: 2.2em; background: linear-gradient(transparent, var(--surface)); }
+.actions { display: flex; flex-wrap: wrap; gap: 8px; }
+.actions button, .actions a { font: inherit; font-size: 13px; font-weight: 500; border-radius: 10px; padding: 6px 12px; cursor: pointer;
+  border: 1px solid var(--line); background: transparent; color: var(--ink); text-decoration: none; }
+.actions a.primary { background: var(--pink); border-color: var(--pink); color: #fff; }
+.launch { display: flex; flex-wrap: wrap; align-items: center; gap: 16px; background: var(--surface); border: 1px dashed var(--line);
+  border-radius: 16px; padding: 12px; }
+.launch img { width: 72px; aspect-ratio: 4/5; object-fit: cover; border-radius: 8px; }
+.launch .t { flex: 1 1 220px; min-width: 0; }
+footer { color: var(--muted); font-size: 13px; display: grid; gap: 4px; }
+.empty { padding: 40px; text-align: center; color: var(--muted); }
+@media (prefers-reduced-motion: no-preference) { .card { transition: transform .15s ease; } .card:hover { transform: translateY(-2px); } }
+</style>
+
+<div class="wrap">
+  <header>
+    <img class="logo light" src="logo-chocolate.png" alt="Bake Away">
+    <img class="logo dark" src="logo-white.png" alt="Bake Away">
+    <div class="head-text">
+      <span class="eyebrow">@bake_away_sl · December 2026</span>
+      <h1>Christmas Post Calendar</h1>
+      <span class="sub">One post on each planned day, 2–25 December. Each design is made in Canva on its posting morning and goes live at 11:37 AM.</span>
+    </div>
+    <div class="stats" id="stats"></div>
+  </header>
+  <div class="progress" aria-hidden="true"><i id="bar" style="width:0%"></i></div>
+
+  <section class="next" id="next" aria-label="Next post"></section>
+
+  <section style="display:grid;gap:14px">
+    <div class="section-head">
+      <h2>All 10 posts</h2>
+      <div class="filters" role="group" aria-label="Filter posts">
+        <button type="button" id="f-all" data-f="all" aria-pressed="true">All</button>
+        <button type="button" id="f-posted" data-f="posted" aria-pressed="false">Posted</button>
+        <button type="button" id="f-ready" data-f="ready" aria-pressed="false">Ready</button>
+        <button type="button" id="f-planned" data-f="planned" aria-pressed="false">Coming up</button>
+      </div>
+    </div>
+    <div class="grid" id="grid"><div class="empty">Loading the post calendar…</div></div>
+  </section>
+
+  <section class="launch" id="launch" aria-label="Campaign launch post"></section>
+
+  <footer>
+    <span id="updated"></span>
+    <span>Captions target Nugegoda, Dehiwala, Kalubowila, Kohuwala, Wellawatte and Maharagama. Orders: WhatsApp +94 77 648 0144 · bakeaway.lk</span>
+  </footer>
+</div>
+
+<script>
+const LABEL = { posted: 'Posted', ready: 'Ready to post', planned: 'Designed on the day' };
+const fmt = (d, o) => new Date(d + 'T12:00:00+05:30').toLocaleDateString('en-GB', Object.assign({ timeZone: 'Asia/Colombo' }, o));
+const todayLK = new Intl.DateTimeFormat('en-CA', { timeZone: 'Asia/Colombo' }).format(new Date());
+const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+let DATA = null, filter = 'all';
+try { filter = localStorage.getItem('ba-filter') || 'all'; } catch (e) {}
+
+function media(p, big) {
+  const chip = `<div class="datechip"><b>${fmt(p.date, { day: 'numeric' })}</b><span>${fmt(p.date, { month: 'short' })} · ${fmt(p.date, { weekday: 'short' })}</span></div>`;
+  if (p.image) return `<div class="media"><img src="${esc(p.image)}" alt="${esc(p.theme)} post design" loading="${big ? 'eager' : 'lazy'}">${chip}</div>`;
+  return `<div class="media"><div class="placeholder"><span class="big">${esc(p.theme)}</span><small>Canva design is created on the morning of ${fmt(p.date, { day: 'numeric', month: 'long' })}</small></div>${chip}</div>`;
+}
+function actions(p) {
+  let a = `<button type="button" id="toggle-${p.n}" data-toggle="${p.n}">Show full caption</button><button type="button" id="copy-${p.n}" data-copy="${p.n}">Copy caption</button>`;
+  if (p.ig_permalink) a = `<a class="primary" href="${esc(p.ig_permalink)}" target="_blank" rel="noopener">View on Instagram</a>` + a;
+  if (p.canva) a += `<a href="${esc(p.canva)}" target="_blank" rel="noopener">Open in Canva</a>`;
+  return `<div class="actions">${a}</div>`;
+}
+function card(p) {
+  return `<article class="card${p.date === todayLK ? ' today' : ''}" data-status="${p.status}">
+    ${media(p)}
+    <div class="body">
+      <div class="row"><span class="eyebrow">Post ${p.n} of 10</span><span class="pill ${p.status}">${LABEL[p.status]}</span></div>
+      <h3>${esc(p.theme)}</h3>
+      <div class="caption" id="cap-${p.n}">${esc(p.caption)}</div>
+      ${actions(p)}
+    </div></article>`;
+}
+function render() {
+  const posts = DATA.posts;
+  const c = s => posts.filter(p => p.status === s).length;
+  document.getElementById('stats').innerHTML =
+    [['posted', 'Posted'], ['ready', 'Ready'], ['planned', 'Coming up']].map(([k, l]) => `<div class="stat"><b>${c(k)}</b><span>${l}</span></div>`).join('');
+  document.getElementById('bar').style.width = (c('posted') / posts.length * 100) + '%';
+
+  const next = posts.find(p => p.status !== 'posted' && p.date >= todayLK) || posts[posts.length - 1];
+  const when = next.date === todayLK ? 'Today at 11:37 AM' : fmt(next.date, { weekday: 'long', day: 'numeric', month: 'long' }) + ' at 11:37 AM';
+  document.getElementById('next').innerHTML = `${media(next, true)}<div class="body">
+    <span class="eyebrow">${next.status === 'posted' ? 'Latest post' : 'Next post'} · ${esc(when)}</span>
+    <h2>${esc(next.theme)}</h2>
+    <div class="row" style="justify-content:flex-start"><span class="pill ${next.status}">${LABEL[next.status]}</span><span class="sub">Post ${next.n} of 10 · Instagram${next.fb_post_id ? ' + Facebook' : ''}</span></div>
+    <div class="caption open" id="cap-next">${esc(next.caption)}</div>
+    ${next.ig_permalink ? `<div class="actions"><a class="primary" href="${esc(next.ig_permalink)}" target="_blank" rel="noopener">View on Instagram</a></div>` : ''}
+  </div>`;
+
+  const shown = posts.filter(p => filter === 'all' || p.status === filter);
+  document.getElementById('grid').innerHTML = shown.length ? shown.map(card).join('') : '<div class="empty">No posts in this group yet.</div>';
+  document.querySelectorAll('.filters button').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.f === filter)));
+
+  const L = DATA.launch;
+  document.getElementById('launch').innerHTML = `<img src="${esc(L.image)}" alt="Christmas offers launch poster">
+    <div class="t"><span class="eyebrow">Already live · ${fmt(L.date, { day: 'numeric', month: 'long' })}</span><div><b>${esc(L.theme)}</b> launch post and Story</div></div>
+    <div class="actions"><a class="primary" href="${esc(L.ig_permalink)}" target="_blank" rel="noopener">View on Instagram</a></div>`;
+  document.getElementById('updated').textContent = 'Last updated ' + DATA.updated + ' (Sri Lanka time)';
+}
+document.addEventListener('click', e => {
+  const f = e.target.closest('[data-f]');
+  if (f) { filter = f.dataset.f; try { localStorage.setItem('ba-filter', filter); } catch (er) {} render(); return; }
+  const t = e.target.closest('[data-toggle]');
+  if (t) { const el = document.getElementById('cap-' + t.dataset.toggle); el.classList.toggle('open');
+    t.textContent = el.classList.contains('open') ? 'Hide caption' : 'Show full caption'; return; }
+  const cp = e.target.closest('[data-copy]');
+  if (cp) { const p = DATA.posts.find(x => String(x.n) === cp.dataset.copy);
+    navigator.clipboard.writeText(p.caption).then(() => { cp.textContent = 'Copied'; setTimeout(() => cp.textContent = 'Copy caption', 1500); })
+      .catch(() => { const el = document.getElementById('cap-' + p.n); el.classList.add('open'); const r = document.createRange(); r.selectNodeContents(el);
+        const s = getSelection(); s.removeAllRanges(); s.addRange(r); cp.textContent = 'Selected – press copy'; }); }
+});
+fetch('posts.json', { cache: 'no-store' }).then(r => r.json()).then(d => { DATA = d; render(); })
+  .catch(() => { document.getElementById('grid').innerHTML = '<div class="empty">The post calendar could not load. Refresh the page to try again.</div>'; });
+</script>
