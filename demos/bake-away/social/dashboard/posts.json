@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01 02:39",
+ "updated": "2026-12-01 03:09",
  "launch": {
   "date": "2026-11-30",
   "theme": "Christmas Offers Are Coming",
@@ -42,8 +42,8 @@
    "fb_post_id": null,
    "posted_at": null,
    "type": "photo",
-   "status": "planned",
-   "image": null,
+   "status": "ready",
+   "image": "img-03-red-velvet-slice.jpg",
    "canva": null
   },
   {
