@@ -1,0 +1,66 @@
+<!doctype html><html><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--choc:#3B2420;--pink:#E8798F;--blush:#F7C9D3;--cream:#FDF3EA;--gold:#B8893A;--muted:#7A5D55}
+*{box-sizing:border-box;margin:0}
+body{width:1080px;height:1920px;overflow:hidden;font-family:"DM Sans",sans-serif;color:var(--choc);background:var(--cream)}
+.slide{position:relative;width:1080px;height:1920px;overflow:hidden;background:var(--cream)}
+/* safe zone: content kept between 260px and 1640px */
+.safe{position:absolute;left:80px;right:80px;top:250px;bottom:420px;display:flex;flex-direction:column;align-items:center;gap:28px;text-align:center}
+.blob{position:absolute;border-radius:50%;background:var(--blush);opacity:.55}
+.logo{width:230px}
+.tag{font-size:26px;letter-spacing:.2em;text-transform:uppercase;font-weight:700;color:var(--pink)}
+h1{font-family:Fraunces,serif;font-size:90px;line-height:1.02;font-weight:700}
+h2{font-family:Fraunces,serif;font-size:40px;font-weight:600}
+.sub{font-size:34px;color:var(--muted);line-height:1.35}
+.foot{position:absolute;left:0;right:0;bottom:300px;text-align:center;font-size:30px;font-weight:700}
+.foot span{display:inline-block;background:var(--choc);color:var(--cream);border-radius:999px;padding:16px 36px}
+.photo{width:600px;height:440px;object-fit:cover;border-radius:36px;box-shadow:0 20px 50px rgba(59,36,32,.18)}
+.offers{display:grid;grid-template-columns:1fr 1fr 1fr;gap:18px;width:100%}
+.offer{background:#fff;border-radius:28px;padding:26px 10px;border:3px solid var(--blush)}
+.offer b{display:block;font-family:Fraunces,serif;font-size:66px;color:var(--pink);line-height:1}
+.offer span{font-size:30px;font-weight:700}
+.pill{background:var(--pink);color:#fff;border-radius:999px;padding:18px 34px;font-size:32px;font-weight:700}
+.list{width:100%;display:flex;flex-direction:column;gap:9px;text-align:left}
+.row{display:flex;justify-content:space-between;align-items:baseline;gap:20px;font-size:30px;border-bottom:2px dotted #E4CFC2;padding-bottom:7px}
+.row b{font-weight:500}.row i{font-style:normal;font-weight:700;white-space:nowrap}
+.sec{font-family:Fraunces,serif;font-size:40px;font-weight:700;color:var(--pink);margin-top:10px;text-align:left}
+.steps{width:100%;display:flex;flex-direction:column;gap:22px}
+.step{display:flex;gap:26px;align-items:center;background:#fff;border-radius:28px;padding:22px 30px;text-align:left;font-size:36px;font-weight:500;border:3px solid var(--blush)}
+.step em{flex:none;width:76px;height:76px;border-radius:50%;background:var(--choc);color:var(--cream);font-style:normal;font-family:Fraunces,serif;font-size:40px;display:grid;place-items:center}
+.flav{display:grid;grid-template-columns:1fr 1fr;gap:16px;width:100%}
+.flav div{background:#fff;border:3px solid var(--blush);border-radius:24px;padding:22px 12px;font-size:32px;font-weight:700}
+.info{width:100%;display:flex;flex-direction:column;gap:20px}
+.info div{background:#fff;border-radius:28px;padding:26px 30px;font-size:36px;border:3px solid var(--blush);line-height:1.3}
+.info small{display:block;font-size:24px;letter-spacing:.15em;text-transform:uppercase;color:var(--pink);font-weight:700;margin-bottom:6px}
+/* covers */
+.cover{background:var(--blush);display:grid;place-items:center}
+.cover .disc{width:760px;height:760px;border-radius:50%;background:var(--cream);display:grid;place-items:center;border:14px solid var(--pink)}
+.cover .disc img{width:560px;height:auto}
+.cover svg{width:400px;height:400px;stroke:var(--choc);stroke-width:7;fill:none;stroke-linecap:round;stroke-linejoin:round}
+</style></head><body>
+<div class="slide" id="s"></div>
+<script>
+const q=new URLSearchParams(location.search).get('v');
+const S=document.getElementById('s');
+const logo='<img class="logo" src="logo-chocolate.png" alt="">';
+const blobs='<div class="blob" style="width:520px;height:520px;left:-200px;top:-160px"></div><div class="blob" style="width:460px;height:460px;right:-180px;bottom:-140px"></div>';
+const foot='<div class="foot"><span>📲 WhatsApp 077 648 0144 · bakeaway.lk</span></div>';
+const icons={
+ christmas:'<svg viewBox="0 0 100 100"><path d="M50 10 L70 40 H60 L76 62 H64 L82 84 H18 L36 62 H24 L40 40 H30 Z"/><path d="M50 84 V94"/><path d="M50 4 l2 4 4 .5 -3 3 1 4 -4 -2 -4 2 1 -4 -3 -3 4 -.5z" stroke-width="3"/></svg>',
+ cupcakes:'<svg viewBox="0 0 100 100"><path d="M24 50 H76 L68 90 H32 Z"/><path d="M38 50 L41 90 M50 50 V90 M62 50 L59 90"/><path d="M24 50 C16 50 16 36 28 36 C26 24 40 20 46 28 C50 16 66 20 64 32 C78 30 82 50 76 50"/><circle cx="52" cy="14" r="5"/></svg>',
+ cakes:'<svg viewBox="0 0 100 100"><path d="M16 88 H84 V58 H16 Z"/><path d="M24 58 V40 H76 V58"/><path d="M16 70 C26 76 34 64 42 70 C50 76 58 64 66 70 C74 76 80 66 84 70"/><path d="M50 40 V26"/><path d="M50 14 C46 20 46 24 50 26 C54 24 54 20 50 14 Z"/></svg>',
+ order:'<svg viewBox="0 0 100 100"><rect x="22" y="14" width="56" height="76" rx="8"/><path d="M38 14 V8 H62 V14"/><path d="M34 38 l5 5 9 -10 M56 38 H68 M34 58 l5 5 9 -10 M56 58 H68 M34 76 H68"/></svg>',
+ findus:'<svg viewBox="0 0 100 100"><path d="M50 92 C50 92 20 60 20 38 A30 30 0 0 1 80 38 C80 60 50 92 50 92 Z"/><circle cx="50" cy="38" r="11"/></svg>'
+};
+if(q==='cover-logo'){S.className='slide cover';S.style.height='1080px';S.innerHTML='<div class="disc" style="width:1000px;height:1000px;border-width:18px"><img src="logo-chocolate.png" alt="" style="width:720px"></div>';}
+else if(q&&q.startsWith('cover-')){S.className='slide cover';S.innerHTML='<div class="disc">'+icons[q.slice(6)]+'</div>';}
+else if(q==='christmas') S.innerHTML=blobs+'<div class="safe">'+logo+'<span class="tag">Christmas 2026</span><h1>Christmas<br>Offers</h1><img class="photo" src="cupcakes-christmas.jpg" alt=""><div class="offers"><div class="offer"><b>20%</b><span>off cupcakes</span></div><div class="offer"><b>15%</b><span>off cakes</span></div><div class="offer"><b>15%</b><span>off gâteaux</span></div></div><span class="pill">🎄 Christmas cake pre-orders open</span></div>'+foot;
+else if(q==='cupcakes') S.innerHTML=blobs+'<div class="safe">'+logo+'<span class="tag">Fresh cupcakes</span><h1>Our<br>Cupcakes</h1><img class="photo" src="cupcake-red-velvet.jpg" alt="" style="height:380px"><div class="flav"><div>❤️ Red Velvet</div><div>🍪 Oreo Cookies ’n’ Cream</div><div>🍯 Caramel</div><div>🍫 Chocolate Chip</div><div>☕ Mocha Crumble</div><div>🎄 Christmas Cupcakes</div></div><p class="sub">Custom toppers for birthdays & weddings · 20% off this December</p></div>'+foot;
+else if(q==='cakes'){const r=a=>a.map(([n,p])=>'<div class="row"><b>'+n+'</b><i>'+p+'</i></div>').join('');
+ S.innerHTML=blobs+'<div class="safe" style="gap:14px"><img class="logo" src="logo-chocolate.png" alt="" style="width:180px"><h1 style="font-size:70px">Cakes Menu</h1><div class="list">'
+ +r([['Butter Cake','Rs 1,500'],['Chocolate Cake','Rs 1,800'],['Ribbon Cake','Rs 1,800'],['Marble Cake','Rs 1,800'],['Fruit Cake','Rs 2,000'],['Date Cake','Rs 2,500'],['Icing Butter Cake','from Rs 3,500'],['Icing Chocolate Cake','from Rs 4,500'],['Fondant Icing Cake','from Rs 4,500'],['Coffee Cake','Rs 5,000'],['Gâteaux of any kind','from Rs 5,000'],['Red Velvet Cake','Rs 6,000'],['Customised Swiss Roll','from Rs 1,800'],['Lamingtons','Rs 180 each'],['Chocolate Brownies','Rs 200 each']])
+ +'</div><p class="sub" style="font-size:28px">🎄 15% off cakes & gâteaux this December</p></div>'+foot;}
+else if(q==='order') S.innerHTML=blobs+'<div class="safe">'+logo+'<span class="tag">Christmas orders</span><h1>How to<br>Order</h1><div class="steps"><div class="step"><em>1</em>Pre-order before 20th December</div><div class="step"><em>2</em>Book with just a 50% advance</div><div class="step"><em>3</em>Free delivery in nearby areas</div><div class="step"><em>4</em>Extra discounts on bulk orders</div><div class="step"><em>5</em>Christmas cake by the piece or in gift boxes</div></div></div>'+foot;
+else if(q==='findus') S.innerHTML=blobs+'<div class="safe">'+logo+'<span class="tag">Visit · Call · Order</span><h1>Find Us</h1><div class="info"><div><small>Bakery</small>22/5A Sharamadhana Road,<br>Pagoda Road, Nugegoda</div><div><small>Open</small>Daily, 8.00 am – 10.00 pm</div><div><small>WhatsApp & call</small>077 648 0144</div><div><small>Online</small>bakeaway.lk · @bake_away_sl</div><div><small>We deliver to</small>Nugegoda · Dehiwala · Kalubowila · Kohuwala · Wellawatte · Maharagama</div></div></div>';
+</script></body></html>

@@ -1,0 +1,116 @@
+{
+  "account": "102582758877183",
+  "account_name": "Bake Away (Facebook)",
+  "note": "Afternoon/evening second Facebook post for each day, deliberately different content from the morning IG+FB post for that date. Reuses already-published campaign images with new captions (no new Canva generation needed).",
+  "image_base": "https://raw.githubusercontent.com/tracesolutionsglobal/tracesolutionsglobal/claude/determined-pascal-n4tiw5/demos/bake-away/social/december/",
+  "posts": [
+    {
+      "date": "2026-12-08",
+      "file": "01-lamingtons.jpg",
+      "caption": "☕ Afternoon tea break idea 🍰\n\nNothing beats a slice of something sweet when the 5 o'clock slump hits. What's your go-to Bake Away treat?\n\n📲 Order on WhatsApp: +94 77 648 0144\n🌐 bakeaway.lk\n#BakeAway #ColomboBakery #NugegodaCakes #HomeBakerySL #SriLankaCakes",
+      "slot": "pm"
+    },
+    {
+      "date": "2026-12-09",
+      "file": "02-offers-here-modern.jpg",
+      "caption": "⏳ Only a few weeks left to pre-order your Christmas cake! Book early so you don't miss out this year.\n\n📲 Order on WhatsApp: +94 77 648 0144\n🌐 bakeaway.lk\n#BakeAway #ColomboBakery #NugegodaCakes #HomeBakerySL #SriLankaCakes",
+      "slot": "pm"
+    },
+    {
+      "date": "2026-12-10",
+      "file": "03-red-velvet-slice.jpg",
+      "caption": "💬 \"Best cakes in Nugegoda, hands down!\" — that's what our customers keep telling us. Thank you for the love this December 💕\n\n📲 Order on WhatsApp: +94 77 648 0144\n🌐 bakeaway.lk\n#BakeAway #ColomboBakery #NugegodaCakes #HomeBakerySL #SriLankaCakes",
+      "slot": "pm"
+    },
+    {
+      "date": "2026-12-11",
+      "file": "04-cupcakes-20off.jpg",
+      "caption": "🍫 Real Belgian chocolate, fresh cream, no shortcuts. That's the Bake Away promise in every bite.\n\n📲 Order on WhatsApp: +94 77 648 0144\n🌐 bakeaway.lk\n#BakeAway #ColomboBakery #NugegodaCakes #HomeBakerySL #SriLankaCakes",
+      "slot": "pm"
+    },
+    {
+      "date": "2026-12-12",
+      "file": "06-ribbon-cake.jpg",
+      "caption": "🎁 Need a last-minute gift idea? A box of our treats always lands better than you'd expect. DM us your budget and we'll suggest a box.\n\n📲 Order on WhatsApp: +94 77 648 0144\n🌐 bakeaway.lk\n#BakeAway #ColomboBakery #NugegodaCakes #HomeBakerySL #SriLankaCakes",
+      "slot": "pm"
+    },
+    {
+      "date": "2026-12-13",
+      "file": "07-choc-strawberry-cake.jpg",
+      "caption": "🚚 Delivering fresh to Nugegoda, Dehiwala, Kalubowila, Kohuwala, Wellawatte, Maharagama & nearby. Tell your friends in these areas!\n\n📲 Order on WhatsApp: +94 77 648 0144\n🌐 bakeaway.lk\n#BakeAway #ColomboBakery #NugegodaCakes #HomeBakerySL #SriLankaCakes",
+      "slot": "pm"
+    },
+    {
+      "date": "2026-12-14",
+      "file": "08-black-forest.jpg",
+      "caption": "🎄 12 days to Christmas! Have you placed your cake order yet? Slots are filling up fast this week.\n\n📲 Order on WhatsApp: +94 77 648 0144\n🌐 bakeaway.lk\n#BakeAway #ColomboBakery #NugegodaCakes #HomeBakerySL #SriLankaCakes",
+      "slot": "pm"
+    },
+    {
+      "date": "2026-12-15",
+      "file": "13-how-to-order.jpg",
+      "caption": "👩‍🍳 Every order is baked fresh in our Nugegoda home kitchen — no factories, no shortcuts, just real baking.\n\n📲 Order on WhatsApp: +94 77 648 0144\n🌐 bakeaway.lk\n#BakeAway #ColomboBakery #NugegodaCakes #HomeBakerySL #SriLankaCakes",
+      "slot": "pm"
+    },
+    {
+      "date": "2026-12-16",
+      "file": "01-lamingtons.jpg",
+      "caption": "🥳 Office party this weekend? Reply here or WhatsApp us your headcount and we'll sort the whole dessert table.\n\n📲 Order on WhatsApp: +94 77 648 0144\n🌐 bakeaway.lk\n#BakeAway #ColomboBakery #NugegodaCakes #HomeBakerySL #SriLankaCakes",
+      "slot": "pm"
+    },
+    {
+      "date": "2026-12-17",
+      "file": "02-offers-here-modern.jpg",
+      "caption": "⏰ Reminder: pre-orders close on the 20th! If Christmas cake is on your list, now's the time.\n\n📲 Order on WhatsApp: +94 77 648 0144\n🌐 bakeaway.lk\n#BakeAway #ColomboBakery #NugegodaCakes #HomeBakerySL #SriLankaCakes",
+      "slot": "pm"
+    },
+    {
+      "date": "2026-12-18",
+      "file": "03-red-velvet-slice.jpg",
+      "caption": "🍪 Trying something new this week in the kitchen — stay tuned for a sneak peek tomorrow morning 👀\n\n📲 Order on WhatsApp: +94 77 648 0144\n🌐 bakeaway.lk\n#BakeAway #ColomboBakery #NugegodaCakes #HomeBakerySL #SriLankaCakes",
+      "slot": "pm"
+    },
+    {
+      "date": "2026-12-19",
+      "file": "04-cupcakes-20off.jpg",
+      "caption": "💕 Every cake box is packed by hand with care — because it's not just dessert, it's part of your celebration.\n\n📲 Order on WhatsApp: +94 77 648 0144\n🌐 bakeaway.lk\n#BakeAway #ColomboBakery #NugegodaCakes #HomeBakerySL #SriLankaCakes",
+      "slot": "pm"
+    },
+    {
+      "date": "2026-12-20",
+      "file": "06-ribbon-cake.jpg",
+      "caption": "🚨 Last day for Christmas cake pre-orders! WhatsApp us now before the slots close tonight.\n\n📲 Order on WhatsApp: +94 77 648 0144\n🌐 bakeaway.lk\n#BakeAway #ColomboBakery #NugegodaCakes #HomeBakerySL #SriLankaCakes",
+      "slot": "pm"
+    },
+    {
+      "date": "2026-12-21",
+      "file": "07-choc-strawberry-cake.jpg",
+      "caption": "🎅 4 sleeps to Christmas! Final treats and gift boxes still available — grab yours this week.\n\n📲 Order on WhatsApp: +94 77 648 0144\n🌐 bakeaway.lk\n#BakeAway #ColomboBakery #NugegodaCakes #HomeBakerySL #SriLankaCakes",
+      "slot": "pm"
+    },
+    {
+      "date": "2026-12-22",
+      "file": "08-black-forest.jpg",
+      "caption": "🍰 Planning Christmas Eve dessert? We've still got a few slots open for pickup on the 24th.\n\n📲 Order on WhatsApp: +94 77 648 0144\n🌐 bakeaway.lk\n#BakeAway #ColomboBakery #NugegodaCakes #HomeBakerySL #SriLankaCakes",
+      "slot": "pm"
+    },
+    {
+      "date": "2026-12-23",
+      "file": "13-how-to-order.jpg",
+      "caption": "🕯️ Last call for Christmas Eve and Christmas Day orders — get in touch today so we can fit you in.\n\n📲 Order on WhatsApp: +94 77 648 0144\n🌐 bakeaway.lk\n#BakeAway #ColomboBakery #NugegodaCakes #HomeBakerySL #SriLankaCakes",
+      "slot": "pm"
+    },
+    {
+      "date": "2026-12-24",
+      "file": "01-lamingtons.jpg",
+      "caption": "✨ Christmas Eve baking is in full swing in our kitchen! Wishing all our Bake Away family a warm and sweet evening 🎄\n\n📲 Order on WhatsApp: +94 77 648 0144\n🌐 bakeaway.lk\n#BakeAway #ColomboBakery #NugegodaCakes #HomeBakerySL #SriLankaCakes",
+      "slot": "pm"
+    },
+    {
+      "date": "2026-12-25",
+      "file": "05-christmas-cake.jpg",
+      "caption": "🎄 Merry Christmas from all of us at Bake Away! Thank you for a sweet December — here's to a joyful day with the people you love 💕\n\n📲 Order on WhatsApp: +94 77 648 0144\n🌐 bakeaway.lk\n#BakeAway #ColomboBakery #NugegodaCakes #HomeBakerySL #SriLankaCakes",
+      "slot": "pm"
+    }
+  ]
+}

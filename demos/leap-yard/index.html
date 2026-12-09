@@ -1,0 +1,490 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Leap Yard | Gym &amp; Personal Training, Wellawatta</title>
+<meta name="description" content="Leap Yard — gymnasium, personal training, weight loss and rehab in Wellawatta, Colombo. Home of Beach Yard, our outdoor functional training event. Take the leap.">
+<meta name="theme-color" content="#021D38">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Inter:wght@400;500;600;700;800&display=swap">
+<style>
+:root{
+  --navy:#021D38;         /* deep navy — from Beach Yard flyer's bottom banner */
+  --navy-2:#06294c;
+  --royal:#023E96;        /* bright royal blue — "TRAIN. CONNECT. GROW" pill */
+  --gold:#FDC412;         /* vivid gold — from the flyer's brush swirls */
+  --gold-deep:#D9A400;
+  --black:#0d0d0d;
+  --cream:#F6F1E6;
+  --ink:#0d0d0d;
+  --muted:#8a8578;
+  --line:rgba(255,255,255,0.12);
+  --r:16px;
+  --max:1180px;
+  --gutter:clamp(18px,4vw,48px);
+  --f-head:"Archivo Black","Inter",system-ui,sans-serif;
+  --f-body:"Inter",system-ui,-apple-system,sans-serif;
+  --ease:cubic-bezier(.22,1,.36,1);
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--cream);color:var(--black);font-family:var(--f-body);line-height:1.6;overflow-x:hidden;-webkit-font-smoothing:antialiased}
+img,svg,video{max-width:100%}
+h1,h2,h3{font-family:var(--f-head);line-height:1.02;letter-spacing:-0.01em;margin:0;text-transform:uppercase}
+p{margin:0}
+a{color:inherit}
+.container{max-width:var(--max);margin-inline:auto;padding-inline:var(--gutter)}
+.section{padding-block:clamp(3.5rem,8vw,6.5rem)}
+.eyebrow{display:inline-flex;align-items:center;gap:.6rem;font-weight:800;font-size:.78rem;letter-spacing:.18em;text-transform:uppercase;color:var(--royal)}
+.eyebrow::before{content:"";width:22px;height:3px;background:var(--gold);border-radius:2px}
+.on-dark .eyebrow{color:var(--gold)}
+.h2{font-size:clamp(2rem,5vw,3.1rem);margin-top:.7rem}
+.lede{font-size:1.1rem;color:#4a473e;max-width:52ch;margin-top:1rem}
+.on-dark .lede{color:rgba(255,255,255,.7)}
+
+/* buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.55rem;padding:1rem 1.6rem;border-radius:999px;border:0;cursor:pointer;font-family:var(--f-body);font-weight:800;font-size:.98rem;text-decoration:none;white-space:nowrap;transition:transform .25s var(--ease),box-shadow .25s var(--ease)}
+.btn--gold{background:var(--gold);color:#1a1200;box-shadow:0 10px 26px -10px rgba(253,196,18,.6)}
+.btn--gold:hover{transform:translateY(-2px);box-shadow:0 16px 34px -10px rgba(253,196,18,.7)}
+.btn--royal{background:var(--royal);color:#fff}
+.btn--royal:hover{transform:translateY(-2px)}
+.btn--outline{background:transparent;color:#fff;box-shadow:inset 0 0 0 2px rgba(255,255,255,.4)}
+.btn--outline:hover{box-shadow:inset 0 0 0 2px #fff}
+.btn--sm{padding:.75rem 1.2rem;font-size:.88rem}
+
+/* header */
+.site-header{position:sticky;top:0;z-index:50;background:rgba(2,29,56,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);transition:box-shadow .3s}
+.site-header .container{display:flex;align-items:center;justify-content:space-between;gap:1.5rem;padding-block:.8rem}
+.logo{display:flex;align-items:center;gap:.65rem;text-decoration:none;color:#fff}
+.logo svg{width:38px;height:38px;flex:none}
+.logo b{font-family:var(--f-head);font-size:1.1rem;letter-spacing:.02em;white-space:nowrap}
+@media (max-width:420px){.logo b{font-size:1rem}.site-header .btn--sm{padding:.7rem 1rem;font-size:.82rem}.hero-mark{max-width:190px}}
+.nav-links{display:flex;align-items:center;gap:1.8rem;list-style:none;margin:0;padding:0;font-weight:700;font-size:.92rem;color:#fff}
+.nav-links a{text-decoration:none;opacity:.8;transition:opacity .2s}
+.nav-links a:hover{opacity:1}
+@media (max-width:860px){.nav-links{display:none}}
+
+/* hero */
+.hero{position:relative;color:#fff;overflow:hidden;min-height:92vh;display:flex;align-items:center}
+.hero-bg{position:absolute;inset:0;z-index:0}
+.hero-bg video{width:100%;height:100%;object-fit:cover;display:block}
+.hero-bg::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(2,29,56,.55),rgba(2,29,56,.88) 60%,var(--navy) 100%)}
+.hero-grid{position:relative;z-index:1;display:grid;grid-template-columns:1.1fr .9fr;gap:3rem;align-items:center;padding-block:clamp(3rem,9vw,5rem)}
+@media (max-width:960px){.hero-grid{grid-template-columns:1fr}}
+.hero h1{font-size:clamp(2.6rem,7vw,4.6rem);margin-top:1rem}
+.hero h1 .gold{color:var(--gold)}
+.hero .lede{color:rgba(255,255,255,.78);font-size:1.15rem}
+.hero-ctas{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:2rem}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.6rem;margin-top:2.4rem;padding-top:1.6rem;border-top:1px solid var(--line)}
+.hero-stats div{display:grid;gap:.1rem}
+.hero-stats b{font-family:var(--f-head);font-size:1.5rem;color:var(--gold)}
+.hero-stats span{font-size:.82rem;color:rgba(255,255,255,.6);font-weight:600}
+.hero-side{position:relative;display:grid;gap:1rem}
+.hero-mark{display:grid;place-items:center;aspect-ratio:1;max-width:260px;margin-inline:auto;position:relative}
+.hero-mark svg{position:relative;width:78%;height:78%;filter:drop-shadow(0 18px 30px rgba(0,0,0,.35))}
+.hero-mark{width:100%}
+.hero-mark .ring{position:absolute;inset:0;border-radius:50%;border:2px dashed rgba(253,196,18,.4);animation:spin 40s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.hero-badge{background:#fff;color:var(--navy);border-radius:16px;padding:.8rem 1.1rem;box-shadow:0 20px 40px rgba(0,0,0,.35);display:flex;align-items:center;gap:.7rem;font-weight:800;font-size:.85rem;justify-self:center}
+.hero-badge.closed .dot{background:#e74c3c;animation:none}
+.hero-badge .dot{width:10px;height:10px;border-radius:50%;background:#2ecc71;box-shadow:0 0 0 0 rgba(46,204,113,.6);animation:pulse 1.8s infinite}
+@keyframes pulse{70%{box-shadow:0 0 0 9px rgba(46,204,113,0)}100%{box-shadow:0 0 0 0 rgba(46,204,113,0)}}
+
+/* services */
+.services{background:var(--cream)}
+.svc-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem;margin-top:3rem}
+@media (max-width:900px){.svc-grid{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:560px){.svc-grid{grid-template-columns:1fr}}
+.svc{background:#fff;border:1px solid rgba(13,13,13,.08);border-radius:var(--r);padding:1.7rem;display:grid;gap:.8rem;align-content:start;transition:transform .3s var(--ease),box-shadow .3s var(--ease)}
+.svc:hover{transform:translateY(-5px);box-shadow:0 20px 40px -20px rgba(2,29,56,.35)}
+.svc .ic{width:50px;height:50px;border-radius:14px;background:var(--navy);color:var(--gold);display:grid;place-items:center}
+.svc .ic svg{width:24px;height:24px}
+.svc h3{font-family:var(--f-body);font-weight:800;text-transform:none;font-size:1.08rem;letter-spacing:0}
+.svc p{color:#5a5748;font-size:.93rem}
+
+/* caution banner */
+.caution{background:var(--cream);padding-block:0 1rem}
+.caution-strip{display:flex;align-items:center;gap:2rem;flex-wrap:wrap;justify-content:center;background:var(--black);border-radius:20px;padding:1.6rem 2rem}
+.caution-strip img{max-height:170px;border-radius:12px}
+.caution-strip p{color:#fff;font-family:var(--f-head);font-size:clamp(1.1rem,2.6vw,1.6rem);max-width:28ch;text-transform:none;line-height:1.15}
+.caution-strip p b{color:var(--gold)}
+
+/* transformation / testimonials */
+.results{background:#fff}
+.results-grid{display:grid;grid-template-columns:1fr 1fr;gap:3rem;align-items:center}
+@media (max-width:900px){.results-grid{grid-template-columns:1fr}}
+.results-grid img{border-radius:var(--r);box-shadow:0 30px 60px -30px rgba(2,29,56,.4);display:block;width:100%}
+.testimonials{display:grid;gap:1rem;margin-top:1.6rem}
+.testi{background:var(--navy);color:#fff;border-radius:var(--r);padding:1.4rem 1.6rem;position:relative}
+.testi::before{content:"\201C";position:absolute;top:.2rem;left:1rem;font-family:Georgia,serif;font-size:3rem;color:var(--gold);opacity:.5;line-height:1}
+.testi p{font-size:.95rem;color:rgba(255,255,255,.88);position:relative;z-index:1}
+.testi footer{margin-top:.8rem;font-size:.82rem;font-weight:700;color:var(--gold)}
+
+/* coach */
+.coach{position:relative;background:var(--navy);color:#fff;overflow:hidden}
+.coach::before{content:"";position:absolute;width:480px;height:480px;border-radius:50%;background:var(--royal);opacity:.3;left:-180px;bottom:-200px}
+.coach-grid{position:relative;z-index:1;display:grid;grid-template-columns:.85fr 1.15fr;gap:3rem;align-items:center}
+@media (max-width:960px){.coach-grid{grid-template-columns:1fr}}
+.coach-video{position:relative;border-radius:22px;overflow:hidden;box-shadow:0 30px 70px -20px rgba(0,0,0,.6);aspect-ratio:9/16;max-width:320px;margin-inline:auto;border:3px solid rgba(253,196,18,.4)}
+.coach-video video{width:100%;height:100%;object-fit:cover;display:block}
+.coach h2{color:#fff}
+.coach .lede{color:rgba(255,255,255,.75)}
+.coach-quote{margin-top:1.4rem;border-left:3px solid var(--gold);padding-left:1.1rem;font-style:italic;color:rgba(255,255,255,.88);max-width:52ch}
+.coach-name{margin-top:1.6rem;display:flex;align-items:center;gap:.8rem}
+.coach-name b{font-family:var(--f-head);font-size:1.2rem;color:var(--gold)}
+.coach-name span{font-size:.82rem;color:rgba(255,255,255,.6);text-transform:uppercase;letter-spacing:.08em;font-weight:700}
+
+/* spotlight */
+.spotlight{background:var(--cream)}
+.spot-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:3rem;align-items:center}
+@media (max-width:960px){.spot-grid{grid-template-columns:1fr}}
+.spot-video{position:relative;border-radius:22px;overflow:hidden;box-shadow:0 30px 60px -30px rgba(2,29,56,.45);aspect-ratio:9/16;max-width:300px;margin-inline:auto}
+.spot-video video{width:100%;height:100%;object-fit:cover;display:block}
+.start-today{border-radius:var(--r);overflow:hidden;margin-top:1.6rem;box-shadow:0 20px 40px -24px rgba(2,29,56,.4)}
+.start-today img{display:block;width:100%}
+
+/* beach yard */
+.beach{border-top:1px solid rgba(253,196,18,.22);position:relative;background:linear-gradient(135deg,var(--navy) 0%,#01111f 100%);color:#fff;overflow:hidden}
+.beach::before{content:"";position:absolute;width:520px;height:520px;border-radius:50%;background:var(--gold);opacity:.16;right:-180px;top:-200px}
+.beach-grid{position:relative;z-index:1;display:grid;grid-template-columns:1fr 1fr;gap:3rem;align-items:center}
+@media (max-width:960px){.beach-grid{grid-template-columns:1fr}}
+.beach h2{color:#fff}
+.beach .lede{color:rgba(255,255,255,.78)}
+.beach-tags{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:1.4rem}
+.beach-tags span{font-size:.82rem;font-weight:700;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.2);padding:.4rem .85rem;border-radius:999px}
+.beach-quote{margin-top:1.8rem;border-left:3px solid var(--gold);padding-left:1.1rem;font-style:italic;color:rgba(255,255,255,.88);max-width:46ch}
+.beach-ctas{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.8rem}
+.beach-media{display:grid;gap:1rem}
+.beach-flyer{border-radius:18px;overflow:hidden;box-shadow:0 30px 70px -25px rgba(0,0,0,.6)}
+.beach-flyer img{display:block;width:100%}
+.beach-video{border-radius:18px;overflow:hidden;box-shadow:0 30px 70px -25px rgba(0,0,0,.6)}
+.beach-video video{width:100%;display:block;max-height:420px;object-fit:cover}
+
+/* trust */
+.trust{background:#fff;border-block:1px solid rgba(2,29,56,.08)}
+.trust-row{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:2rem}
+.rating{display:flex;align-items:center;gap:1rem}
+.rating b{font-family:var(--f-head);font-size:2.4rem;color:var(--navy)}
+.stars{color:var(--gold-deep);letter-spacing:2px;font-size:1.2rem}
+.rating-sub{color:#5a5748;font-size:.9rem;font-weight:600}
+.trust-points{display:flex;flex-wrap:wrap;gap:2.2rem}
+.trust-points div{display:grid;gap:.1rem}
+.trust-points b{font-family:var(--f-head);font-size:1.4rem;color:var(--navy)}
+.trust-points span{font-size:.8rem;color:#5a5748;font-weight:700;text-transform:uppercase;letter-spacing:.06em}
+
+/* contact */
+.contact{background:var(--navy);color:#fff}
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:3rem}
+@media (max-width:860px){.contact-grid{grid-template-columns:1fr}}
+.c-way{display:flex;align-items:center;gap:1rem;padding:1rem 1.1rem;border-radius:14px;background:rgba(255,255,255,.06);border:1px solid var(--line);text-decoration:none;color:#fff;margin-bottom:.8rem;transition:background .2s}
+.c-way:hover{background:rgba(255,255,255,.12)}
+.c-way .ic{width:42px;height:42px;border-radius:12px;background:var(--gold);color:#1a1200;display:grid;place-items:center;flex:none}
+.c-way .ic svg{width:20px;height:20px}
+.c-way b{display:block;font-size:.98rem}
+.c-way small{color:rgba(255,255,255,.55);font-size:.8rem}
+.hours{background:rgba(255,255,255,.06);border:1px solid var(--line);border-radius:16px;padding:1.5rem}
+.hours h3{font-family:var(--f-body);text-transform:none;font-weight:800;font-size:1.05rem;margin-bottom:.9rem}
+.hours table{width:100%;border-collapse:collapse;font-size:.92rem}
+.hours td{padding:.5rem 0;border-bottom:1px dashed var(--line);color:rgba(255,255,255,.8)}
+.hours td:last-child{text-align:right;font-weight:700;color:#fff}
+
+/* footer */
+.site-footer{background:#010e1c;color:rgba(255,255,255,.55);padding-block:2.2rem;font-size:.85rem}
+.site-footer .container{display:flex;flex-wrap:wrap;justify-content:space-between;gap:1rem}
+.site-footer b{color:#fff}
+
+.wa-float{position:fixed;right:18px;bottom:18px;z-index:60;display:inline-flex;align-items:center;gap:.5rem;background:#25D366;color:#06331A;text-decoration:none;font-weight:800;font-size:.9rem;padding:.75rem 1.05rem;border-radius:999px;box-shadow:0 14px 28px -10px rgba(0,0,0,.5)}
+.wa-float svg{width:22px;height:22px}
+</style>
+</head>
+<body>
+
+<header class="site-header" id="siteHeader">
+  <div class="container">
+    <a class="logo" href="#top">
+      <svg viewBox="0 0 100 100" aria-hidden="true">
+        <circle cx="50" cy="50" r="48" fill="#fff"/>
+        <path d="M46 20c-1 0-2 .6-2.4 1.6l-9 20c-.7 1.6.5 3.4 2.3 3.4h7.4l-5 20.6c-.6 2.4 2.4 3.9 3.9 1.9L62 42.6c1.2-1.6 0-3.9-2-3.9h-8l4.6-15.8c.5-1.7-.8-3-2.6-3z" fill="#0d0d0d"/>
+        <path d="M46 20c-1 0-2 .6-2.4 1.6l-9 20c-.7 1.6.5 3.4 2.3 3.4h7.4l-5 20.6c-.6 2.4 2.4 3.9 3.9 1.9L62 42.6c1.2-1.6 0-3.9-2-3.9h-8l4.6-15.8c.5-1.7-.8-3-2.6-3z" fill="none" stroke="#FDC412" stroke-width="1.5"/>
+      </svg>
+      <b>LEAP YARD</b>
+    </a>
+    <nav aria-label="Main">
+      <ul class="nav-links">
+        <li><a href="#services">Programs</a></li>
+        <li><a href="#coach">Our Coach</a></li>
+        <li><a href="#beach">Beach Yard</a></li>
+        <li><a href="#contact">Visit Us</a></li>
+      </ul>
+    </nav>
+    <a class="btn btn--gold btn--sm" href="https://wa.me/94775356277" target="_blank" rel="noopener">Book a Free Trial</a>
+  </div>
+</header>
+
+<main id="top">
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-bg">
+      <video autoplay muted loop playsinline poster="assets/img/poster-promo.jpg">
+        <source src="assets/video/promo.mp4" type="video/mp4">
+      </video>
+    </div>
+    <div class="container hero-grid">
+      <div>
+        <span class="eyebrow" style="color:var(--gold)">Wellawatta, Colombo</span>
+        <h1>Take <span class="gold">The</span><br>Leap.</h1>
+        <p class="lede">Leap into your fitness journey. Gymnasium, personal training, strength &amp; conditioning, weight loss and injury rehab — for the whole family, six days a week.</p>
+        <div class="hero-ctas">
+          <a class="btn btn--gold" href="https://wa.me/94775356277?text=Hi%20Leap%20Yard%2C%20I%27d%20like%20to%20book%20a%20free%20trial." target="_blank" rel="noopener">Book a Free Trial →</a>
+          <a class="btn btn--outline" href="#beach">See Beach Yard</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>4.9★</b><span>145 Google Reviews</span></div>
+          <div><b>Mon–Sat</b><span>Morning &amp; Evening</span></div>
+          <div><b>940+</b><span>Instagram Community</span></div>
+        </div>
+      </div>
+      <div class="hero-side">
+        <div class="hero-mark">
+          <div class="ring" aria-hidden="true"></div>
+          <svg viewBox="0 0 100 100" aria-hidden="true">
+            <circle cx="50" cy="50" r="48" fill="#fff"/>
+            <path d="M46 20c-1 0-2 .6-2.4 1.6l-9 20c-.7 1.6.5 3.4 2.3 3.4h7.4l-5 20.6c-.6 2.4 2.4 3.9 3.9 1.9L62 42.6c1.2-1.6 0-3.9-2-3.9h-8l4.6-15.8c.5-1.7-.8-3-2.6-3z" fill="#0d0d0d"/>
+            <circle cx="50" cy="50" r="48" fill="none" stroke="#FDC412" stroke-width="2"/>
+          </svg>
+        </div>
+        <div class="hero-badge" id="openBadge"><span class="dot"></span> <span id="openText">Mon–Sat · Wellawatta</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CAUTION STRIP -->
+  <section class="section caution">
+    <div class="container">
+      <div class="caution-strip">
+        <img src="assets/img/caution.jpg" alt="Caution sign: Enter the Yard and emerge stronger, fitter, and unstoppable">
+        <p>Enter the Yard and emerge <b>stronger, fitter, and unstoppable.</b></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section class="section services" id="services">
+    <div class="container">
+      <span class="eyebrow">What we offer</span>
+      <h2 class="h2">Every program under one roof.</h2>
+      <p class="lede">Whatever brought you through the door — weight loss, strength, recovery, or just getting your kids moving — there's a program built for it.</p>
+      <div class="svc-grid">
+        <div class="svc">
+          <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 12h2m2-5v10M8 9v6m8-6v6m2-3h2M9 9h6M9 15h6"/></svg></span>
+          <h3>Strength &amp; Conditioning</h3>
+          <p>A full gymnasium floor built for progressive strength — beginner to advanced.</p>
+        </div>
+        <div class="svc">
+          <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="7" r="3"/><path d="M5 21v-3a7 7 0 0 1 14 0v3"/></svg></span>
+          <h3>Personal Training</h3>
+          <p>One-to-one coaching with a plan built around your goals, your schedule, and your starting point.</p>
+        </div>
+        <div class="svc">
+          <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/></svg></span>
+          <h3>Weight Loss Program</h3>
+          <p>Structured, realistic programs that build habits that stick — not just a number on the scale.</p>
+        </div>
+        <div class="svc">
+          <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/></svg></span>
+          <h3>Injury Rehabilitation</h3>
+          <p>Get back to full strength safely, with guided rehab sessions built around your recovery.</p>
+        </div>
+        <div class="svc">
+          <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 20h5v-2a4 4 0 0 0-3-3.87M9 20H4v-2a4 4 0 0 1 3-3.87m5-2.13a4 4 0 1 0 0-8 4 4 0 0 0 0 8z"/><path d="M17 10.13a4 4 0 1 1 0-7.87"/></svg></span>
+          <h3>Ladies &amp; Kids Fitness</h3>
+          <p>Dedicated sessions built for women and younger members, at times that work for the family.</p>
+        </div>
+        <div class="svc" style="background:var(--navy);color:#fff">
+          <span class="ic" style="background:var(--gold);color:#1a1200"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 18h-5l-1.4-1.4a2 2 0 0 0-2.8 0L10 20l-2.8-2.8A2 2 0 0 0 5.8 17H2M3 11l4-7h10l4 7"/></svg></span>
+          <h3 style="color:#fff">Beach Yard</h3>
+          <p style="color:rgba(255,255,255,.7)">Our outdoor functional-training event on the sand. <a href="#beach" style="color:var(--gold);font-weight:700;text-decoration:none">Learn more ↓</a></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- RESULTS / TESTIMONIALS -->
+  <section class="section results" id="results">
+    <div class="container results-grid">
+      <div>
+        <span class="eyebrow">Real members, real results</span>
+        <h2 class="h2">29kg down. Life changed.</h2>
+        <img src="assets/img/transformation.jpg" alt="Leap Yard member body transformation, before and after" style="margin-top:1.6rem">
+      </div>
+      <div>
+        <p class="lede" style="color:#4a473e">This is one member's actual story from our own feed — not a brochure promise.</p>
+        <div class="testimonials">
+          <blockquote class="testi">
+            <p>In 30 days alone, I dropped 13kg (123 → 110). Today, I'm down to 94kg — a total loss of 29kg. This isn't just weight loss. It's a complete lifestyle shift that I couldn't have achieved without his guidance, discipline, and consistency.</p>
+            <footer>— Leap Yard member</footer>
+          </blockquote>
+          <blockquote class="testi">
+            <p>Training with Thimira at Leap Yard has completely transformed my life. I started at 123kg after a year of a desk job, knowing I needed serious help to change. From day one, Thimira has been incredibly supportive, knowledgeable, and precise in how he trains me.</p>
+            <footer>— Leap Yard member</footer>
+          </blockquote>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SPOTLIGHT -->
+  <section class="section spotlight">
+    <div class="container spot-grid">
+      <div class="spot-video">
+        <video controls playsinline preload="metadata" poster="assets/img/poster-shine.jpg">
+          <source src="assets/video/shine.mp4" type="video/mp4">
+        </video>
+      </div>
+      <div>
+        <span class="eyebrow">Your move</span>
+        <h2 class="h2">Shine at the gym.<br>Dance on stage.</h2>
+        <p class="lede">The choice is yours — take the leap. Our members train for the gym floor and for life outside it.</p>
+        <div class="start-today">
+          <img src="assets/img/start-today.jpg" alt="I'll start fresh next year — start TODAY! motivational graphic">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- COACH -->
+  <section class="section coach" id="coach">
+    <div class="container coach-grid on-dark">
+      <div class="coach-video">
+        <video controls playsinline preload="metadata" poster="assets/img/poster-story.jpg">
+          <source src="assets/video/story.mp4" type="video/mp4">
+        </video>
+      </div>
+      <div>
+        <span class="eyebrow">Meet your coach</span>
+        <h2 class="h2">Thimira.</h2>
+        <p class="lede">The coach behind the Yard, and the member transformations above. Hands-on, in every session, with every member.</p>
+        <p class="coach-quote">"I was always the fat kid trying to become fit. Today, I'm building a community that inspires people."</p>
+        <div class="coach-name">
+          <b>Thimira</b>
+          <span>Head Coach · Leap Yard</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- BEACH YARD -->
+  <section class="section beach" id="beach">
+    <div class="container beach-grid on-dark">
+      <div>
+        <span class="eyebrow">The Leap Yard signature</span>
+        <h2 class="h2">Beach Yard.</h2>
+        <p class="lede">Sand sprints. Strength circuits. Teamwork. Endurance challenges. Every Saturday morning we take the whole community out of the gym and onto the beach — breakfast included.</p>
+        <div class="beach-tags">
+          <span>Every Saturday Morning</span><span>Only Rs. 6,000/mo</span><span>Breakfast Included</span>
+        </div>
+        <p class="beach-quote">"Last week, we owned the beach. This week, we're doing it again."</p>
+        <div class="beach-ctas">
+          <a class="btn btn--gold" href="https://wa.me/94775356277?text=Hi%20Leap%20Yard%2C%20I%27d%20like%20to%20join%20Beach%20Yard." target="_blank" rel="noopener">Join Beach Yard →</a>
+          <a class="btn btn--outline" href="https://www.instagram.com/inleapyard/" target="_blank" rel="noopener">See it on Instagram</a>
+        </div>
+      </div>
+      <div class="beach-media">
+        <div class="beach-video">
+          <video controls playsinline preload="metadata" poster="assets/img/poster-beachday.jpg">
+            <source src="assets/video/beachday.mp4" type="video/mp4">
+          </video>
+        </div>
+        <div class="beach-flyer">
+          <img src="assets/img/beachyard-flyer.jpg" alt="Beach Yard flyer: every Saturday morning, only 6k a month, breakfast included">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TRUST -->
+  <section class="section trust">
+    <div class="container trust-row">
+      <div class="rating">
+        <b>4.9</b>
+        <div>
+          <div class="stars">★★★★★</div>
+          <div class="rating-sub">145 Google reviews</div>
+        </div>
+      </div>
+      <div class="trust-points">
+        <div><b>5.0★</b><span>ReviewGuru</span></div>
+        <div><b>940+</b><span>Instagram Followers</span></div>
+        <div><b>Rs. 6,000</b><span>Beach Yard / month</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="section contact" id="contact">
+    <div class="container contact-grid">
+      <div>
+        <span class="eyebrow" style="color:var(--gold)">Visit us</span>
+        <h2 class="h2" style="color:#fff">Come take the leap.</h2>
+        <p class="lede" style="color:rgba(255,255,255,.72)">513-A Galle Rd, Wellawatta — on the Colombo 6 stretch of Galle Road. Walk in, call ahead, or message us on WhatsApp.</p>
+        <div style="margin-top:2rem">
+          <a class="c-way" href="https://wa.me/94775356277" target="_blank" rel="noopener">
+            <span class="ic"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm4.5 12.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.6.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.2 2.2 2.2 0 0 0 .1-1.3c0-.1-.2-.2-.4-.3z"/></svg></span>
+            <span><b>077 535 6277</b><small>WhatsApp &amp; calls</small></span>
+          </a>
+          <a class="c-way" href="mailto:theleapyard@gmail.com">
+            <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 6h18v12H3zM3 7l9 6 9-6"/></svg></span>
+            <span><b>theleapyard@gmail.com</b><small>Email us</small></span>
+          </a>
+          <a class="c-way" href="https://www.instagram.com/inleapyard/" target="_blank" rel="noopener">
+            <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1"/></svg></span>
+            <span><b>@inleapyard</b><small>940+ followers on Instagram</small></span>
+          </a>
+        </div>
+      </div>
+      <div class="hours">
+        <h3>Opening Hours</h3>
+        <table>
+          <tr><td>Monday – Saturday (morning)</td><td>7:00 AM – 12:00 PM</td></tr>
+          <tr><td>Monday – Saturday (evening)</td><td>4:30 PM – 10:00 PM</td></tr>
+          <tr><td>Sunday</td><td>Closed</td></tr>
+        </table>
+        <p style="margin-top:1rem;font-size:.82rem;color:rgba(255,255,255,.5)">Beach Yard runs on Saturday mornings. Call ahead to confirm public-holiday hours.</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <span><b>LEAP YARD</b> · 513-A Galle Rd, Wellawatta, Colombo</span>
+    <span>Website concept by Trace Solutions Global</span>
+  </div>
+</footer>
+
+<a class="wa-float" href="https://wa.me/94775356277" target="_blank" rel="noopener" aria-label="Chat with Leap Yard on WhatsApp">
+  <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm4.5 12.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.6.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.2 2.2 2.2 0 0 0 .1-1.3c0-.1-.2-.2-.4-.3z"/></svg>
+  <span>Chat</span>
+</a>
+
+<script>
+document.addEventListener('scroll',()=>{
+  document.getElementById('siteHeader').style.boxShadow = window.scrollY>10 ? '0 10px 30px rgba(0,0,0,.3)':'none';
+},{passive:true});
+(function(){
+  // Leap Yard hours, Colombo time: Mon-Sat 07:00-12:00 and 16:30-22:00, Sunday closed
+  try{
+    var p=new Intl.DateTimeFormat('en-GB',{timeZone:'Asia/Colombo',weekday:'short',hour:'2-digit',minute:'2-digit',hour12:false}).formatToParts(new Date());
+    var g=function(t){return (p.find(function(x){return x.type===t})||{}).value};
+    var day=g('weekday'), m=(+g('hour')%24)*60+(+g('minute'));
+    var open=day!=='Sun' && ((m>=420&&m<720)||(m>=990&&m<1320));
+    var b=document.getElementById('openBadge'), t=document.getElementById('openText');
+    if(open){t.textContent='Open now · Wellawatta'}
+    else{b.classList.add('closed');t.textContent=(day!=='Sun'&&m>=720&&m<990)?'Closed now · Opens 4:30 PM':((day==='Sat'&&m>=1320)||day==='Sun'?'Closed now · Opens Mon 7:00 AM':'Closed now · Opens 7:00 AM')}
+  }catch(e){}
+})();
+</script>
+</body>
+</html>
