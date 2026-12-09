@@ -1,10 +1,17 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" class="no-js">
 <head>
 <meta charset="utf-8">
+<script>document.documentElement.className="js";</script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Azaam Dilshan | Portfolio</title>
 <meta name="description" content="Thuwan Azaam Dilshan: customer success, sales and client relations professional with 6+ years of experience. Colombo, Sri Lanka.">
+<link rel="canonical" href="https://tracesolutionsglobal.com/portfolio/">
+<meta property="og:type" content="profile">
+<meta property="og:title" content="Thuwan Azaam Dilshan | Director of Sales &amp; Marketing">
+<meta property="og:description" content="6+ years in customer success, sales and marketing. 5,000+ leads generated. Colombo, Sri Lanka.">
+<meta property="og:url" content="https://tracesolutionsglobal.com/portfolio/">
+<meta name="twitter:card" content="summary">
 <meta property="og:image" content="https://tracesolutionsglobal.com/assets/profile/azaam.jpg">
 <link rel="icon" href="../favicon.svg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -14,7 +21,7 @@
 :root{
   --bg:#03060f; --bg2:#070d1f; --card:rgba(15,23,42,.62); --card-solid:#0d1426;
   --line:rgba(148,163,184,.16); --line2:rgba(148,163,184,.32);
-  --text:#f1f5f9; --muted:#94a3b8; --dim:#64748b;
+  --text:#f1f5f9; --muted:#94a3b8; --dim:#8391a7;
   --blue:#2563eb; --blue2:#3b82f6; --blue3:#60a5fa; --green:#1fa45a;
   --radius:18px;
 }
@@ -33,8 +40,10 @@ button{font:inherit;cursor:pointer;border:0;background:none;color:inherit}
 main,footer{position:relative;z-index:1}
 
 /* ---------- loader ---------- */
-#loader{position:fixed;inset:0;z-index:100;background:#02040a;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px;transition:opacity .7s ease,visibility .7s}
+.no-js #loader{display:none}
+#loader{animation:loaderFailsafe 0s linear 8s forwards;position:fixed;inset:0;z-index:100;background:#02040a;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px;transition:opacity .7s ease,visibility .7s}
 #loader.done{opacity:0;visibility:hidden}
+@keyframes loaderFailsafe{to{opacity:0;visibility:hidden}}
 .pct{font-size:clamp(72px,12vw,128px);font-weight:800;letter-spacing:-4px;line-height:1}
 .pct span{color:var(--blue2);font-size:.42em;letter-spacing:0;margin-left:4px}
 .bar{width:220px;height:3px;background:rgba(255,255,255,.08);border-radius:3px;overflow:hidden}
@@ -57,8 +66,6 @@ main{overflow-x:clip}
 #home{min-height:100vh;display:grid;grid-template-columns:1.15fr .85fr;align-items:center;gap:40px;padding-top:110px}
 .grad{background:linear-gradient(100deg,#2563eb 0%,#60a5fa 55%,#93c5fd 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
 .h1{font-size:clamp(44px,6.4vw,78px);font-weight:800;line-height:1.04;letter-spacing:-2px}
-.typer{margin-top:18px;font-size:clamp(17px,2vw,21px);font-weight:600;color:var(--blue3);min-height:32px}
-.typer::after{content:"";display:inline-block;width:2px;height:1.05em;background:var(--blue3);margin-left:3px;vertical-align:-3px;animation:blink 1s steps(1) infinite}
 @keyframes blink{50%{opacity:0}}
 .lead{margin-top:20px;max-width:540px;color:var(--muted);font-size:15.5px;line-height:1.8}
 .btns{display:flex;gap:12px;margin-top:30px;flex-wrap:wrap}
@@ -75,7 +82,7 @@ svg.i{width:17px;height:17px;fill:none;stroke:currentColor;stroke-width:2;stroke
 
 /* ---------- hanging badge ---------- */
 .badge-wrap{position:relative;height:680px;align-self:start;margin-top:-110px}
-#badge{position:absolute;left:50%;top:0;width:0;height:0;transform-origin:0 0;cursor:grab;touch-action:none}
+#badge{position:absolute;left:50%;top:0;width:0;height:0;transform-origin:0 0;cursor:grab;touch-action:pan-y}
 #badge:active{cursor:grabbing}
 .strap{position:absolute;left:-14px;top:0;width:28px;height:250px;background:linear-gradient(90deg,#0b0b0d,#1c1c22 50%,#0b0b0d);border-radius:2px;box-shadow:0 0 18px rgba(0,0,0,.6)}
 .strap::before{content:"THUWAN AZAAM DILSHAN · PORTFOLIO ·";position:absolute;left:50%;top:40px;transform:translateX(-50%) rotate(90deg);transform-origin:center;white-space:nowrap;font-size:9px;font-weight:800;letter-spacing:3px;color:#e2e8f0;width:220px;text-align:center;top:110px}
@@ -100,8 +107,8 @@ svg.i{width:17px;height:17px;fill:none;stroke:currentColor;stroke-width:2;stroke
 
 /* ---------- headings / reveal ---------- */
 .sec-title{text-align:center;font-size:clamp(36px,5vw,56px);font-weight:800;letter-spacing:-1.5px;margin-bottom:56px}
-.reveal{opacity:0;transform:translateY(30px);transition:opacity .8s ease,transform .8s ease}
-.reveal.in{opacity:1;transform:none}
+.js .reveal{opacity:0;transform:translateY(30px);transition:opacity .8s ease,transform .8s ease}
+.js .reveal.in{opacity:1;transform:none}
 
 /* ---------- about ---------- */
 .about{display:grid;grid-template-columns:1fr .9fr 1fr;gap:36px;align-items:center}
@@ -196,6 +203,8 @@ label{display:block;font-size:13px;font-weight:600;color:#cbd5e1;margin:14px 0 6
 .field input,.field textarea,.field select{all:unset;flex:1;font-size:14px;color:var(--text);width:100%}
 .field textarea{min-height:110px;white-space:pre-wrap}
 .field select option{background:#0a0f1d}
+.wa-fallback{display:block;margin-top:12px;text-align:center;font-size:13.5px;font-weight:600;color:var(--blue3);text-decoration:underline}
+.wa-fallback[hidden]{display:none}
 .send{width:100%;justify-content:center;margin-top:18px}
 .links{display:grid;gap:12px}
 .lk{display:flex;align-items:center;gap:14px;padding:16px 18px;border-radius:14px;background:#0a0f1d;border:1px solid var(--line);transition:.2s}
@@ -240,7 +249,7 @@ footer ul a:hover{color:#fff}
   footer{grid-template-columns:1fr}
   .badge-wrap{transform:scale(.85);transform-origin:top center}
 }
-@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.js .reveal{opacity:1;transform:none}}
 
 /* ---------- CV additions ---------- */
 .card3d .logo.photo{padding:0;overflow:hidden;border:4px solid #fff}
@@ -298,7 +307,7 @@ footer ul a:hover{color:#fff}
   <a href="#portfolio">Portfolio</a>
   <a href="#contact">Contact</a>
   <span class="sep"></span>
-  <a class="ico" href="https://wa.me/94768310321" target="_blank" rel="noopener" aria-label="WhatsApp">
+  <a class="ico" href="https://wa.me/94768860321" target="_blank" rel="noopener" aria-label="WhatsApp">
     <svg class="i" viewBox="0 0 24 24"><path d="M21 11.5a8.4 8.4 0 0 1-12.4 7.4L3 20.5l1.7-5.3A8.4 8.4 0 1 1 21 11.5z"/></svg>
   </a>
 </nav>
@@ -321,8 +330,8 @@ footer ul a:hover{color:#fff}
     </div>
     <div class="findme">
       <b>FIND ME</b>
-      <a class="soc" href="mailto:azaamdilshan@gmail.com" aria-label="Email"><svg class="i" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></a>
-      <a class="soc" href="https://wa.me/94768310321" target="_blank" rel="noopener" aria-label="WhatsApp"><svg class="i" viewBox="0 0 24 24"><path d="M21 11.5a8.4 8.4 0 0 1-12.4 7.4L3 20.5l1.7-5.3A8.4 8.4 0 1 1 21 11.5z"/></svg></a>
+      <a class="soc" href="#contact" data-mail="azaamdilshan|gmail.com" aria-label="Email"><svg class="i" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></a>
+      <a class="soc" href="https://wa.me/94768860321" target="_blank" rel="noopener" aria-label="WhatsApp"><svg class="i" viewBox="0 0 24 24"><path d="M21 11.5a8.4 8.4 0 0 1-12.4 7.4L3 20.5l1.7-5.3A8.4 8.4 0 1 1 21 11.5z"/></svg></a>
       <a class="soc" href="https://www.instagram.com/tracesolutionsglobal/" target="_blank" rel="noopener" aria-label="Instagram"><svg class="i" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".6" fill="currentColor"/></svg></a>
       <a class="soc" href="https://tracesolutionsglobal.com" target="_blank" rel="noopener" aria-label="Website"><svg class="i" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg></a>
     </div>
@@ -409,15 +418,15 @@ footer ul a:hover{color:#fff}
 <section id="portfolio">
   <h2 class="sec-title reveal">Portfolio</h2>
   <div class="tabs" role="tablist">
-    <button class="on" data-tab="experience"><svg class="i" viewBox="0 0 24 24"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/></svg> Experience</button>
-    <button data-tab="certs"><svg class="i" viewBox="0 0 24 24"><circle cx="12" cy="8" r="5"/><path d="m8.5 12-1.5 9 5-3 5 3-1.5-9"/></svg> Certificates</button>
-    <button data-tab="projects"><svg class="i" viewBox="0 0 24 24"><path d="m8 6-6 6 6 6M16 6l6 6-6 6"/></svg> Projects</button>
-    <button data-tab="stack"><svg class="i" viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="2"/><rect x="9" y="9" width="6" height="6"/><path d="M9 1v3M15 1v3M9 20v3M15 20v3M20 9h3M20 14h3M1 9h3M1 14h3"/></svg> Skills &amp; Tools</button>
+    <button class="on" data-tab="experience" role="tab" id="t-experience" aria-controls="tab-experience" aria-selected="true" tabindex="0"><svg class="i" viewBox="0 0 24 24"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/></svg> Experience</button>
+    <button data-tab="certs" role="tab" id="t-certs" aria-controls="tab-certs" aria-selected="false" tabindex="-1"><svg class="i" viewBox="0 0 24 24"><circle cx="12" cy="8" r="5"/><path d="m8.5 12-1.5 9 5-3 5 3-1.5-9"/></svg> Certificates</button>
+    <button data-tab="projects" role="tab" id="t-projects" aria-controls="tab-projects" aria-selected="false" tabindex="-1"><svg class="i" viewBox="0 0 24 24"><path d="m8 6-6 6 6 6M16 6l6 6-6 6"/></svg> Projects</button>
+    <button data-tab="stack" role="tab" id="t-stack" aria-controls="tab-stack" aria-selected="false" tabindex="-1"><svg class="i" viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="2"/><rect x="9" y="9" width="6" height="6"/><path d="M9 1v3M15 1v3M9 20v3M15 20v3M20 9h3M20 14h3M1 9h3M1 14h3"/></svg> Skills &amp; Tools</button>
   </div>
 
-  <div class="pane on" id="tab-experience"><div class="grid" id="expGrid"></div></div>
+  <div class="pane on" id="tab-experience" role="tabpanel" aria-labelledby="t-experience" tabindex="0"><div class="grid" id="expGrid"></div></div>
 
-  <div class="pane" id="tab-certs"><div class="grid">
+  <div class="pane" id="tab-certs" role="tabpanel" aria-labelledby="t-certs" tabindex="0"><div class="grid">
     <div class="cert"><div class="shot"><img loading="lazy" src="../assets/profile/cert-ec-council-devsecops.jpg" alt="EC-Council Certificate of Achievement, DevSecOps in Security"></div><div class="ty">EC-COUNCIL · CODERED · DEC 2022</div><h4>DevSecOps in Security</h4><p>Certificate of Achievement for completing the course.</p></div>
     <div class="svc"><div class="em">🏆</div><h4>Best Performer</h4><p>Superloop Sri Lanka, 2024.</p></div>
     <div class="svc"><div class="em">🌐</div><h4>Cisco CCNA</h4><p>Course completed.</p></div>
@@ -425,12 +434,12 @@ footer ul a:hover{color:#fff}
     <div class="svc"><div class="em">⭐</div><h4>Leadership Camp</h4><p>"You Are a Leader", NETH FM.</p></div>
   </div></div>
 
-  <div class="pane" id="tab-projects">
+  <div class="pane" id="tab-projects" role="tabpanel" aria-labelledby="t-projects" tabindex="0">
     <p class="pane-note">As Director of Sales &amp; Marketing at <b>Trace Solutions Global</b>, I sell and deliver websites for local businesses. A few of the sites we've built:</p>
     <div class="grid" id="projGrid"></div>
   </div>
 
-  <div class="pane" id="tab-stack">
+  <div class="pane" id="tab-stack" role="tabpanel" aria-labelledby="t-stack" tabindex="0">
     <div class="skills">
       <div class="svc"><div class="em">🤝</div><h4>Customer Success &amp; Sales</h4><p>Retention and account growth, consultative selling, escalation handling, onboarding.</p></div>
       <div class="svc"><div class="em">🗂️</div><h4>Administrative</h4><p>Calendar and inbox management, multitasking, KPI tracking, documentation.</p></div>
@@ -455,14 +464,15 @@ footer ul a:hover{color:#fff}
         <label for="cm">Message</label>
         <div class="field"><svg class="i" viewBox="0 0 24 24"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg><textarea id="cm" required placeholder="Tell me about the role or project"></textarea></div>
         <button class="btn pri send" type="submit"><svg class="i" viewBox="0 0 24 24"><path d="M22 2 11 13M22 2l-7 20-4-9-9-4z"/></svg> Send on WhatsApp</button>
+        <a id="waFallback" class="wa-fallback" href="https://wa.me/94768860321" target="_blank" rel="noopener" hidden>WhatsApp didn't open? Tap here to send your message ↗</a>
       </form>
     </div>
     <div class="panel reveal">
       <h3>Find me</h3>
       <p>Based in Colombo, Sri Lanka. Open to remote work with UK, Australian and international teams.</p>
       <div class="links">
-        <a class="lk" href="mailto:azaamdilshan@gmail.com"><span class="lg" style="background:var(--blue)">✉️</span><span><b>Email</b><small>azaamdilshan@gmail.com</small></span><span class="ar">↗</span></a>
-        <a class="lk" href="https://wa.me/94768310321" target="_blank" rel="noopener"><span class="lg" style="background:#25d366">💬</span><span><b>WhatsApp / Phone</b><small>+94 76 831 0321</small></span><span class="ar">↗</span></a>
+        <a class="lk" href="#contact" data-mail="azaamdilshan|gmail.com"><span class="lg" style="background:var(--blue)">✉️</span><span><b>Email</b><small data-mail-text>azaamdilshan [at] gmail.com</small></span><span class="ar">↗</span></a>
+        <a class="lk" href="https://wa.me/94768860321" target="_blank" rel="noopener"><span class="lg" style="background:#25d366">💬</span><span><b>WhatsApp / Phone</b><small>+94 76 886 0321</small></span><span class="ar">↗</span></a>
         <a class="lk" href="https://tracesolutionsglobal.com" target="_blank" rel="noopener"><span class="lg" style="background:#0f172a;border:1px solid var(--line2)">🌐</span><span><b>Trace Solutions Global</b><small>tracesolutionsglobal.com</small></span><span class="ar">↗</span></a>
         <a class="lk" href="https://www.instagram.com/tracesolutionsglobal/" target="_blank" rel="noopener"><span class="lg" style="background:linear-gradient(45deg,#f09433,#dc2743,#bc1888)">📸</span><span><b>Instagram</b><small>@tracesolutionsglobal</small></span><span class="ar">↗</span></a>
       </div>
@@ -478,7 +488,7 @@ footer ul a:hover{color:#fff}
     <p style="margin-top:10px;max-width:360px">Customer success, sales and client relations. Colombo, Sri Lanka.</p>
   </div>
   <div><h6>NAVIGATE</h6><ul><li><a href="#home">Home</a></li><li><a href="#about">About</a></li><li><a href="#portfolio">Portfolio</a></li><li><a href="#contact">Contact</a></li></ul></div>
-  <div><h6>CONNECT</h6><ul><li><a href="mailto:azaamdilshan@gmail.com">Email</a></li><li><a href="https://wa.me/94768310321" target="_blank" rel="noopener">WhatsApp</a></li><li><a href="https://tracesolutionsglobal.com" target="_blank" rel="noopener">Trace Solutions Global</a></li></ul></div>
+  <div><h6>CONNECT</h6><ul><li><a href="#contact" data-mail="azaamdilshan|gmail.com">Email</a></li><li><a href="https://wa.me/94768860321" target="_blank" rel="noopener">WhatsApp</a></li><li><a href="https://tracesolutionsglobal.com" target="_blank" rel="noopener">Trace Solutions Global</a></li></ul></div>
   <div class="copy">© 2026 Thuwan Azaam Dilshan. All rights reserved.</div>
 </footer>
 
@@ -503,7 +513,7 @@ document.getElementById("projGrid").innerHTML = P.map(([t,ty,img,url,d]) => {
   const href = url.startsWith("http") ? url : SITE + url;
   return `<article class="proj reveal"><div class="shot"><img loading="lazy" src="../assets/work/${img}-hero.jpg" alt="${esc(t)} website"></div>
   <div class="ty">${esc(ty)}</div><h4>${esc(t)}</h4><p>${esc(d)}</p>
-  <a class="det" href="${href}" target="_blank" rel="noopener">Details <svg class="i" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></article>`;
+  <a class="det" href="${href}" target="_blank" rel="noopener" aria-label="View the ${esc(t)} website (opens in a new tab)">View site ↗</a></article>`;
 }).join("");
 
 const E = [
@@ -524,11 +534,18 @@ document.getElementById("stackGrid").innerHTML = T.map(([n,ab,col]) => `<div cla
 
 /* ---------- tabs ---------- */
 function showTab(t){
-  document.querySelectorAll(".tabs button").forEach(x => x.classList.toggle("on", x.dataset.tab === t));
+  document.querySelectorAll(".tabs button").forEach(x => { const on = x.dataset.tab === t; x.classList.toggle("on", on); x.setAttribute("aria-selected", on); x.tabIndex = on ? 0 : -1; });
   document.querySelectorAll(".pane").forEach(p => p.classList.toggle("on", p.id === "tab-" + t));
   document.querySelectorAll("#tab-" + t + " .reveal").forEach(e => e.classList.add("in"));
 }
-document.querySelectorAll(".tabs button").forEach(b => b.addEventListener("click", () => showTab(b.dataset.tab)));
+const tabBtns = [...document.querySelectorAll(".tabs button")];
+tabBtns.forEach((b, i) => {
+  b.addEventListener("click", () => showTab(b.dataset.tab));
+  b.addEventListener("keydown", e => {
+    const k = e.key === "ArrowRight" ? 1 : e.key === "ArrowLeft" ? -1 : 0; if (!k) return;
+    e.preventDefault(); const nb = tabBtns[(i + k + tabBtns.length) % tabBtns.length]; showTab(nb.dataset.tab); nb.focus();
+  });
+});
 document.querySelectorAll("[data-go]").forEach(a => a.addEventListener("click", () => showTab(a.dataset.go)));
 
 /* ---------- loader ---------- */
@@ -542,26 +559,9 @@ const t0 = performance.now();
   const target = Math.min(real, minT, 100);
   shown += (target - shown) * .12 + (target > shown ? .4 : 0); shown = Math.min(shown, target);
   n.textContent = Math.round(shown); bar.style.width = shown + "%";
-  if (shown >= 99.5 || performance.now() - t0 > 6000) { n.textContent = 100; bar.style.width = "100%"; setTimeout(() => { L.classList.add("done"); startType(); }, 250); return; }
+  if (shown >= 99.5 || performance.now() - t0 > 6000) { n.textContent = 100; bar.style.width = "100%"; setTimeout(() => { L.classList.add("done"); }, 250); return; }
   requestAnimationFrame(tick);
 })();
-
-/* ---------- typewriter ---------- */
-const words = ["Customer Success & Sales", "Senior Customer Success Executive", "Client Relations · Virtual Assistant", "Director of Sales & Marketing · Trace Solutions Global"];
-const ty = document.getElementById("typer"); let started = false;
-function startType(){
-  if (started || !ty) return; started = true;
-  if (reduce) { ty.textContent = words[0]; return; }
-  let w = 0, i = 0, del = false;
-  (function step(){
-    const s = words[w];
-    i += del ? -1 : 1; ty.textContent = s.slice(0, i);
-    let d = del ? 35 : 70;
-    if (!del && i === s.length) { del = true; d = 1700; }
-    else if (del && i === 0) { del = false; w = (w + 1) % words.length; d = 300; }
-    setTimeout(step, d);
-  })();
-}
 
 /* ---------- starfield + shooting stars ---------- */
 const c = document.getElementById("sky"), x = c.getContext("2d");
@@ -570,7 +570,10 @@ function size(){ W = c.width = innerWidth * dpr; H = c.height = innerHeight * dp
   stars = Array.from({length: Math.round(innerWidth * innerHeight / 5200)}, () => ({x: Math.random()*W, y: Math.random()*H, r: (Math.random()*1.2+.2)*dpr, a: Math.random(), s: Math.random()*.015+.003, p: Math.random()*.25+.05})); }
 size(); addEventListener("resize", size);
 let sy = 0; addEventListener("scroll", () => sy = scrollY, {passive:true});
-function frame(){
+let lastF = 0;
+function frame(now){
+  if (!reduce) requestAnimationFrame(frame);
+  if (document.hidden || (now && now - lastF < 33)) return; lastF = now || 0;
   x.clearRect(0,0,W,H);
   for (const s of stars){ s.a += s.s; const al = .35 + Math.abs(Math.sin(s.a)) * .65;
     const yy = ((s.y - sy * s.p * dpr) % H + H) % H;
@@ -583,7 +586,6 @@ function frame(){
     x.globalAlpha = Math.max(s.life, 0); x.strokeStyle = g; x.lineWidth = 1.4*dpr;
     x.beginPath(); x.moveTo(s.x, s.y); x.lineTo(s.x + s.l*.8, s.y - s.l*.6); x.stroke(); }
   x.globalAlpha = 1;
-  if (!reduce) requestAnimationFrame(frame);
 }
 frame();
 
@@ -610,12 +612,19 @@ const links = document.querySelectorAll("nav.pill a[href^='#']");
 const so = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) links.forEach(a => a.classList.toggle("on", a.getAttribute("href") === "#" + e.target.id)); }), {rootMargin: "-45% 0px -50% 0px"});
 document.querySelectorAll("main section").forEach(s => so.observe(s));
 
+/* ---------- email (assembled here so bots can't scrape it) ---------- */
+document.querySelectorAll("[data-mail]").forEach(a => { const [u, d] = a.dataset.mail.split("|"); a.href = "mailto:" + u + "@" + d; });
+document.querySelectorAll("[data-mail-text]").forEach(e => { e.textContent = "azaamdilshan" + "@" + "gmail.com"; });
+
 /* ---------- contact form → WhatsApp ---------- */
 document.getElementById("cform").addEventListener("submit", e => {
   e.preventDefault();
   const nm = document.getElementById("cn").value.trim(), bz = document.getElementById("cb").value.trim(), m = document.getElementById("cm").value.trim();
   const txt = `Hi Azaam, I'm ${nm}${bz ? " from " + bz : ""}. I saw your portfolio.\n\n${m}`;
-  window.open("https://wa.me/94768310321?text=" + encodeURIComponent(txt), "_blank", "noopener");
+  const url = "https://wa.me/94768860321?text=" + encodeURIComponent(txt);
+  const w = window.open(url, "_blank");
+  if (w) { try { w.opener = null; } catch (_) {} } else { location.href = url; }
+  const fb = document.getElementById("waFallback"); fb.href = url; fb.hidden = false;
 });
 })();
 </script>
