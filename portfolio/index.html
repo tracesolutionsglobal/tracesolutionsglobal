@@ -272,12 +272,13 @@ footer ul a:hover{color:#fff}
 @media (max-width:980px){.edu,.skills{grid-template-columns:repeat(2,1fr)}}
 @media (max-width:640px){.edu,.skills{grid-template-columns:1fr}.cert{grid-row:auto}}
 
-.roles{margin-top:20px}
-.role-main{display:block;padding-left:20px;text-indent:-20px;font-size:clamp(16px,1.8vw,19px);font-weight:700;color:var(--blue3);line-height:1.35;margin-bottom:6px}
-.role-main em{font-style:normal;color:#cbd5e1;font-weight:600}
-.role-main .dot{display:inline-block;vertical-align:middle;margin:0 12px 3px 0;text-indent:0;width:8px;height:8px;border-radius:50%;background:#22c55e;box-shadow:0 0 0 4px rgba(34,197,94,.18);flex:none}
-.role-prev{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px;max-width:580px}
-.role-prev span{font-size:12px;font-weight:600;color:#cbd5e1;padding:6px 12px;border-radius:999px;background:rgba(255,255,255,.04);border:1px solid var(--line2)}
+.roles{margin-top:22px;max-width:600px}
+.now-label{display:flex;align-items:center;gap:8px;font-size:11px;font-weight:800;letter-spacing:2.5px;color:#86efac;margin-bottom:12px}
+.now-label .dot{width:8px;height:8px;border-radius:50%;background:#22c55e;box-shadow:0 0 0 4px rgba(34,197,94,.18)}
+.role-main{font-size:clamp(20px,2.3vw,26px);font-weight:800;line-height:1.25;letter-spacing:-.3px;color:#fff;padding-left:16px;border-left:3px solid var(--blue2);margin-bottom:14px}
+.role-main small{display:block;font-size:14px;font-weight:600;color:var(--blue3);letter-spacing:0;margin-top:4px}
+.role-prev{margin-top:18px;font-size:13px;line-height:1.75;color:var(--dim)}
+.role-prev b{color:#cbd5e1;font-weight:700;margin-right:6px;font-size:11px;letter-spacing:1.5px;text-transform:uppercase}
 </style>
 </head>
 <body>
@@ -308,16 +309,10 @@ footer ul a:hover{color:#fff}
   <div>
     <h1 class="h1"><span class="grad">Welcome to</span><br>My Portfolio</h1>
     <div class="roles">
-      <div class="role-main"><span class="dot"></span>Head of Sales <em>· Trace Solutions Global</em></div>
-      <div class="role-main"><span class="dot"></span>Senior Customer Success Executive (Sales) <em>· INTERVEST</em></div>
-      <div class="role-prev">
-        <span>Marketing Growth Business Partner</span>
-        <span>Senior Network Support Engineer</span>
-        <span>Customer Success Specialist</span>
-        <span>Customer Service Team Lead</span>
-        <span>Network Support Engineer</span>
-        <span>Customer Service Representative</span>
-      </div>
+      <div class="now-label"><span class="dot"></span>CURRENTLY</div>
+      <div class="role-main">Head of Sales<small>Trace Solutions Global</small></div>
+      <div class="role-main">Senior Customer Success Executive (Sales)<small>INTERVEST · UK Travel Insurance</small></div>
+      <p class="role-prev"><b>Previously</b> Marketing Growth Business Partner · Senior Network Support Engineer · Customer Success Specialist · Customer Service Team Lead · Network Support Engineer · Customer Service Representative</p>
     </div>
     <p class="lead">I'm a customer-focused professional with 6+ years across customer success, sales and technical support. I manage client relationships from the first quote through renewal, and I've generated more than 5,000 leads. I'm organised, fluent and calm under pressure.</p>
     <div class="btns">
