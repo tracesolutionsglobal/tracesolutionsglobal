@@ -271,6 +271,13 @@ footer ul a:hover{color:#fff}
 .tech .mono{width:48px;height:48px;border-radius:12px;display:grid;place-items:center;font-weight:800;font-size:17px;color:#fff}
 @media (max-width:980px){.edu,.skills{grid-template-columns:repeat(2,1fr)}}
 @media (max-width:640px){.edu,.skills{grid-template-columns:1fr}.cert{grid-row:auto}}
+
+.roles{margin-top:20px}
+.role-main{display:block;padding-left:20px;text-indent:-20px;font-size:clamp(16px,1.8vw,19px);font-weight:700;color:var(--blue3);line-height:1.35;margin-bottom:6px}
+.role-main em{font-style:normal;color:#cbd5e1;font-weight:600}
+.role-main .dot{display:inline-block;vertical-align:middle;margin:0 12px 3px 0;text-indent:0;width:8px;height:8px;border-radius:50%;background:#22c55e;box-shadow:0 0 0 4px rgba(34,197,94,.18);flex:none}
+.role-prev{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px;max-width:580px}
+.role-prev span{font-size:12px;font-weight:600;color:#cbd5e1;padding:6px 12px;border-radius:999px;background:rgba(255,255,255,.04);border:1px solid var(--line2)}
 </style>
 </head>
 <body>
@@ -300,7 +307,18 @@ footer ul a:hover{color:#fff}
 <section id="home">
   <div>
     <h1 class="h1"><span class="grad">Welcome to</span><br>My Portfolio</h1>
-    <div class="typer" id="typer"></div>
+    <div class="roles">
+      <div class="role-main"><span class="dot"></span>Head of Sales <em>· Trace Solutions Global</em></div>
+      <div class="role-main"><span class="dot"></span>Senior Customer Success Executive (Sales) <em>· INTERVEST</em></div>
+      <div class="role-prev">
+        <span>Marketing Growth Business Partner</span>
+        <span>Senior Network Support Engineer</span>
+        <span>Customer Success Specialist</span>
+        <span>Customer Service Team Lead</span>
+        <span>Network Support Engineer</span>
+        <span>Customer Service Representative</span>
+      </div>
+    </div>
     <p class="lead">I'm a customer-focused professional with 6+ years across customer success, sales and technical support. I manage client relationships from the first quote through renewal, and I've generated more than 5,000 leads. I'm organised, fluent and calm under pressure.</p>
     <div class="btns">
       <a class="btn pri" href="#portfolio">View My Work <svg class="i" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
@@ -535,7 +553,7 @@ const t0 = performance.now();
 const words = ["Customer Success & Sales", "Senior Customer Success Executive", "Client Relations · Virtual Assistant", "Head of Sales · Trace Solutions Global"];
 const ty = document.getElementById("typer"); let started = false;
 function startType(){
-  if (started) return; started = true;
+  if (started || !ty) return; started = true;
   if (reduce) { ty.textContent = words[0]; return; }
   let w = 0, i = 0, del = false;
   (function step(){
