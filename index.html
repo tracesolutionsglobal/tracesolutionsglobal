@@ -27,7 +27,9 @@
     {"@type":"ContactPoint","telephone":"+44-7548-692972","contactType":"sales","areaServed":"GB","availableLanguage":"English"},
     {"@type":"ContactPoint","telephone":"+94-76-831-0321","contactType":"sales","areaServed":"LK","availableLanguage":"English"}
   ]},
-  {"@type":"Service","name":"Website design","provider":{"@type":"Organization","name":"Trace Solutions Global"},"areaServed":["GB","LK","AU","US"],"description":"Websites for restaurants, clinics and hotels, with the package and timeline agreed before work starts."}
+  {"@type":"Service","name":"Website design","provider":{"@type":"Organization","name":"Trace Solutions Global"},"areaServed":["GB","LK","AU","US"],"description":"Websites for restaurants, clinics and hotels, with the package and timeline agreed before work starts."},
+  {"@type":"Service","name":"Social media management","provider":{"@type":"Organization","name":"Trace Solutions Global"},"areaServed":["GB","LK","AU","US"],"description":"Facebook, Instagram and TikTok accounts run for you: content calendars, post and reel design, daily posting and replies."},
+  {"@type":"Service","name":"Business automations","provider":{"@type":"Organization","name":"Trace Solutions Global"},"areaServed":["GB","LK","AU","US"],"description":"Scheduled auto-posting, instant replies to enquiries and workflows that move leads and orders between your apps."}
 ]}
 </script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -608,13 +610,14 @@ button, input, select, textarea { font: inherit; color: inherit; }
 
 /* ---------- Services ---------- */
 .services { background: var(--white); border-block: 1px solid var(--line); }
-.service-list { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); margin-top: 3rem; border-top: 1px solid var(--line); }
-@media (max-width: 900px) { .service-list { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+.service-list { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); margin-top: 3rem; border-top: 1px solid var(--line); }
+@media (max-width: 1100px) { .service-list { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @media (max-width: 560px) { .service-list { grid-template-columns: 1fr; } }
-.service { padding: 2rem 2rem 2.2rem 0; border-bottom: 1px solid var(--line); display: grid; gap: 0.75rem; align-content: start; min-width: 0; }
-.service:not(:nth-child(3n + 1)) { padding-left: 2rem; border-left: 1px solid var(--line); }
-@media (max-width: 900px) {
-  .service:not(:nth-child(3n + 1)) { padding-left: 0; border-left: 0; }
+.service { padding: 2rem 1.4rem 2.2rem 0; border-bottom: 1px solid var(--line); display: grid; gap: 0.75rem; align-content: start; min-width: 0; }
+.service:not(:nth-child(5n + 1)) { padding-left: 1.4rem; border-left: 1px solid var(--line); }
+@media (max-width: 1100px) {
+  .service { padding-right: 2rem; }
+  .service:not(:nth-child(5n + 1)) { padding-left: 0; border-left: 0; }
   .service:nth-child(2n) { padding-left: 2rem; border-left: 1px solid var(--line); }
 }
 @media (max-width: 560px) { .service:nth-child(2n) { padding-left: 0; border-left: 0; } .service { padding-right: 0; } }
@@ -933,7 +936,7 @@ button, input, select, textarea { font: inherit; color: inherit; }
       <div class="section-head">
         <div>
           <span class="eyebrow">Services</span>
-          <h2 class="h2">Websites. Social media. Ads.</h2>
+          <h2 class="h2">Websites. Social media. Automations.</h2>
         </div>
         <p class="lede">We build the website, then help the right people find it. One team, one plan, one point of contact.</p>
       </div>
@@ -959,14 +962,38 @@ button, input, select, textarea { font: inherit; color: inherit; }
         <article class="service">
           <span class="ic" data-icon="grid"></span>
           <span class="group">Grow</span>
-          <h3>Social media</h3>
-          <p>Content calendars, post and reel design, and page management for Facebook, Instagram and TikTok.</p>
+          <h3>Social media management</h3>
+          <p>We run your Facebook, Instagram and TikTok accounts for you: content calendars, post and reel design, daily posting, and replies to comments and messages.</p>
         </article>
         <article class="service">
           <span class="ic" data-icon="megaphone"></span>
           <span class="group">Grow</span>
           <h3>Google &amp; Meta ads</h3>
           <p>Campaigns set up, tracked and reported in plain language, so you know what every dollar brought back.</p>
+        </article>
+        <article class="service">
+          <span class="ic" data-icon="search"></span>
+          <span class="group">Grow</span>
+          <h3>Lead generation</h3>
+          <p>Lists of real businesses and people who fit your ideal customer, with contact details, ready for your sales team to reach out.</p>
+        </article>
+        <article class="service">
+          <span class="ic" data-icon="mail"></span>
+          <span class="group">Grow</span>
+          <h3>Email marketing</h3>
+          <p>Newsletters, offers and follow-up emails to your customer list, designed, scheduled and reported on.</p>
+        </article>
+        <article class="service">
+          <span class="ic" data-icon="bolt"></span>
+          <span class="group">Automate</span>
+          <h3>Automations</h3>
+          <p>Automatic posting on a schedule, instant replies to enquiries, and workflows that move leads and orders between your apps, so routine work gets done without you.</p>
+        </article>
+        <article class="service">
+          <span class="ic" data-icon="chat"></span>
+          <span class="group">Automate</span>
+          <h3>WhatsApp &amp; chatbots</h3>
+          <p>Chatbots for WhatsApp, Messenger and your website that answer questions, take orders and bookings, and hand over to you when needed.</p>
         </article>
         <article class="service">
           <span class="ic" data-icon="server"></span>

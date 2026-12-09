@@ -349,11 +349,13 @@ body.agent .btn-primary{background:#2a2a2a;color:#f4f4f4}
       <button type="button" data-tab="projects" aria-pressed="true">Projects</button>
       <button type="button" data-tab="concepts" data-admin-only aria-pressed="false">Concepts</button>
       <button type="button" data-tab="reviews" data-admin-only aria-pressed="false">Reviews</button>
+      <button type="button" data-tab="calendar" data-admin-only aria-pressed="false">Content calendar</button>
       <button type="button" data-tab="finder" aria-pressed="false">Lead finder</button>
       <button type="button" data-tab="tracker" aria-pressed="false">Lead sheet</button>
     </div>
     <button class="btn btn-primary" id="newBtn" disabled hidden>+ New project</button>
     <button class="btn btn-ghost" id="czBtn" aria-label="Customize appearance" title="Customize appearance"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg></button>
+    <a class="btn btn-ghost" id="postPlannerLink" href="https://claude.ai/artifact/5Y1F1PuJfVWrwDJo1v77KP" target="_blank" rel="noopener noreferrer" data-admin-only hidden style="text-decoration:none">Post Planner</a>
     <button class="btn btn-ghost" id="pwBtn" hidden>Change password</button>
     <button class="btn btn-ghost" id="signOut" hidden>Sign out</button>
   </div>
@@ -384,6 +386,20 @@ body.agent .btn-primary{background:#2a2a2a;color:#f4f4f4}
   </div>
   <div class="rev-list" id="revList"></div>
   <footer>Reviews show on the homepage as soon as customers post them. Hidden reviews stay here but don't appear on the site.</footer>
+</main>
+
+<main class="wrap" id="calendarView" hidden>
+  <div class="admin-head" style="margin-top:1.4rem">
+    <h2>Content calendar</h2>
+    <p style="color:var(--ink-2);max-width:60ch">The 29-day Facebook &amp; Instagram posting schedule — every caption and image, in date order, so you can see what's going out next. Only you can see this page.</p>
+  </div>
+  <iframe
+    id="calendarFrame"
+    src="https://3152ea61-170b-4fdf-99f8-ab4bcdbc8457.frame.claudeusercontent.com/_f/1795374149-de10/index.html"
+    title="Content calendar preview"
+    style="width:100%;min-height:80vh;border:1px solid var(--line);border-radius:12px;background:#fff"
+    loading="lazy">
+  </iframe>
 </main>
 
 <main class="wrap" id="finderView" hidden>
@@ -1180,6 +1196,7 @@ body.agent .btn-primary{background:#2a2a2a;color:#f4f4f4}
     $("#projectsView").hidden = t !== "projects";
     $("#conceptsView").hidden = t !== "concepts";
     $("#reviewsView").hidden = t !== "reviews";
+    $("#calendarView").hidden = t !== "calendar";
     $("#finderView").hidden = t !== "finder";
     $("#trackerView").hidden = t !== "tracker";
     $("#newBtn").hidden = role !== "admin" || t !== "projects";
@@ -1249,7 +1266,7 @@ body.agent .btn-primary{background:#2a2a2a;color:#f4f4f4}
   function signOut(){
     TSDB.signOut(); clearInterval(timer); timer = null; canWrite = false; loaded = false; projects = []; reviews = []; role = "";
     document.body.classList.remove("agent");
-    $("#projectsView").hidden = true; $("#conceptsView").hidden = true; $("#reviewsView").hidden = true; $("#finderView").hidden = true; $("#trackerView").hidden = true;
+    $("#projectsView").hidden = true; $("#conceptsView").hidden = true; $("#reviewsView").hidden = true; $("#calendarView").hidden = true; $("#finderView").hidden = true; $("#trackerView").hidden = true;
     if (window.TSLeadFinder) TSLeadFinder.reset();
     if (window.TSLeadSheet) TSLeadSheet.reset();
     $("#tabs").hidden = true; $("#signOut").hidden = true; $("#pwBtn").hidden = true; $("#newBtn").hidden = true;
