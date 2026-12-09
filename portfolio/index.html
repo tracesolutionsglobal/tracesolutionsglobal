@@ -4,7 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Azaam Dilshan | Portfolio</title>
-<meta name="description" content="Azaam Dilshan, Head of Sales at Trace Solutions Global. Simple websites, live in days. See our work and demo sites.">
+<meta name="description" content="Thuwan Azaam Dilshan: customer success, sales and client relations professional with 6+ years of experience. Colombo, Sri Lanka.">
+<meta property="og:image" content="https://tracesolutionsglobal.com/assets/profile/azaam.jpg">
 <link rel="icon" href="../favicon.svg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -77,7 +78,7 @@ svg.i{width:17px;height:17px;fill:none;stroke:currentColor;stroke-width:2;stroke
 #badge{position:absolute;left:50%;top:0;width:0;height:0;transform-origin:0 0;cursor:grab;touch-action:none}
 #badge:active{cursor:grabbing}
 .strap{position:absolute;left:-14px;top:0;width:28px;height:250px;background:linear-gradient(90deg,#0b0b0d,#1c1c22 50%,#0b0b0d);border-radius:2px;box-shadow:0 0 18px rgba(0,0,0,.6)}
-.strap::before{content:"AZAAM DILSHAN · TRACE SOLUTIONS ·";position:absolute;left:50%;top:40px;transform:translateX(-50%) rotate(90deg);transform-origin:center;white-space:nowrap;font-size:9px;font-weight:800;letter-spacing:3px;color:#e2e8f0;width:220px;text-align:center;top:110px}
+.strap::before{content:"THUWAN AZAAM DILSHAN · PORTFOLIO ·";position:absolute;left:50%;top:40px;transform:translateX(-50%) rotate(90deg);transform-origin:center;white-space:nowrap;font-size:9px;font-weight:800;letter-spacing:3px;color:#e2e8f0;width:220px;text-align:center;top:110px}
 .clip{position:absolute;left:-16px;top:244px;width:32px;height:34px;border-radius:6px;background:linear-gradient(#cfd4dc,#8a919c);box-shadow:inset 0 -3px 0 rgba(0,0,0,.25)}
 .clip::after{content:"";position:absolute;left:50%;bottom:-14px;transform:translateX(-50%);width:16px;height:18px;border:4px solid #9aa1ab;border-top:0;border-radius:0 0 10px 10px}
 .card3d{position:absolute;left:-125px;top:284px;width:250px;height:350px;border-radius:16px;background:#f8fafc;color:#0b2a33;overflow:hidden;box-shadow:0 30px 60px rgba(0,0,0,.6),0 0 0 1px rgba(255,255,255,.4);transform-style:preserve-3d}
@@ -240,6 +241,36 @@ footer ul a:hover{color:#fff}
   .badge-wrap{transform:scale(.85);transform-origin:top center}
 }
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
+
+/* ---------- CV additions ---------- */
+.card3d .logo.photo{padding:0;overflow:hidden;border:4px solid #fff}
+.card3d .logo.photo img{width:100%;height:100%;object-fit:cover}
+.me{position:relative;max-width:360px;margin:0 auto;aspect-ratio:4/5;border-radius:28px;overflow:hidden;border:1px solid var(--line2);box-shadow:0 30px 80px rgba(37,99,235,.35)}
+.me::before{content:"";position:absolute;inset:-30%;z-index:-1;background:radial-gradient(circle,rgba(37,99,235,.55),transparent 60%);filter:blur(40px)}
+.me img{width:100%;height:100%;object-fit:cover;object-position:50% 30%}
+.me::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 55%,rgba(3,6,15,.75))}
+.cover.one{display:block}
+.edu{grid-template-columns:repeat(3,1fr)}
+.exp{display:flex;flex-direction:column;padding:22px;border-radius:18px;background:linear-gradient(180deg,rgba(15,23,42,.85),rgba(8,12,26,.85));border:1px solid var(--line2);box-shadow:inset 0 1px 0 rgba(255,255,255,.1);transition:transform .3s,border-color .3s}
+.exp:hover{transform:translateY(-6px);border-color:rgba(96,165,250,.6)}
+.exp .top2{display:flex;justify-content:space-between;align-items:center;gap:10px}
+.exp .co2{width:44px;height:44px;border-radius:12px;display:grid;place-items:center;font-weight:800;font-size:15px;color:#fff;flex:none}
+.exp .when{font-size:11.5px;font-weight:700;color:var(--blue3);background:rgba(37,99,235,.14);padding:5px 10px;border-radius:999px;white-space:nowrap}
+.exp h4{font-size:17px;font-weight:800;margin:16px 0 2px;line-height:1.35}
+.exp .at{font-size:13px;color:#cbd5e1;font-weight:600}
+.exp p{font-size:13.5px;color:var(--muted);margin-top:12px;flex:1}
+.exp .chip{align-self:flex-start;margin-top:14px;font-size:11.5px;font-weight:700;color:#fde68a;background:rgba(250,204,21,.12);border:1px solid rgba(250,204,21,.3);padding:5px 10px;border-radius:999px}
+.cert{grid-row:span 2;padding:14px;border-radius:18px;background:linear-gradient(180deg,rgba(15,23,42,.85),rgba(8,12,26,.85));border:1px solid var(--line2)}
+.cert .shot{border-radius:12px;overflow:hidden;background:#fff}
+.cert .ty{font-size:11.5px;font-weight:700;letter-spacing:1px;color:var(--blue3);margin:14px 4px 2px}
+.cert h4{font-size:18px;font-weight:800;margin:0 4px 4px}
+.cert p{font-size:13.5px;color:var(--muted);margin:0 4px 6px}
+.pane-note{text-align:center;color:var(--muted);margin:-10px auto 26px;max-width:620px;font-size:14.5px}
+.pane-note b{color:#fff}
+.skills{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-bottom:22px}
+.tech .mono{width:48px;height:48px;border-radius:12px;display:grid;place-items:center;font-weight:800;font-size:17px;color:#fff}
+@media (max-width:980px){.edu,.skills{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:640px){.edu,.skills{grid-template-columns:1fr}.cert{grid-row:auto}}
 </style>
 </head>
 <body>
@@ -270,33 +301,33 @@ footer ul a:hover{color:#fff}
   <div>
     <h1 class="h1"><span class="grad">Welcome to</span><br>My Portfolio</h1>
     <div class="typer" id="typer"></div>
-    <p class="lead">I'm Azaam, Head of Sales at Trace Solutions Global. We build simple, fast websites for local businesses: gyms, cafés, bakeries, shops and studios. We start with a free sample site made from your Google, Facebook and Instagram details, and it can be live within days.</p>
+    <p class="lead">I'm a customer-focused professional with 6+ years across customer success, sales and technical support. I manage client relationships from the first quote through renewal, and I've generated more than 5,000 leads. I'm organised, fluent and calm under pressure.</p>
     <div class="btns">
-      <a class="btn pri" href="#portfolio">View Projects <svg class="i" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      <a class="btn pri" href="#portfolio">View My Work <svg class="i" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
       <a class="btn gho" href="#contact">Contact Me <svg class="i" viewBox="0 0 24 24"><path d="M22 2 11 13M22 2l-7 20-4-9-9-4z"/></svg></a>
     </div>
     <div class="findme">
       <b>FIND ME</b>
-      <a class="soc" href="https://www.instagram.com/tracesolutionsglobal/" target="_blank" rel="noopener" aria-label="Instagram"><svg class="i" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".6" fill="currentColor"/></svg></a>
-      <a class="soc" href="https://www.facebook.com/p/Trace-Solutions-61594900683412/" target="_blank" rel="noopener" aria-label="Facebook"><svg class="i" viewBox="0 0 24 24"><path d="M15 3h-2.5A3.5 3.5 0 0 0 9 6.5V10H6.5v3.5H9V21h3.5v-7.5h2.7l.5-3.5h-3.2V7a1 1 0 0 1 1-1H15z"/></svg></a>
+      <a class="soc" href="mailto:azaamdilshan@gmail.com" aria-label="Email"><svg class="i" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></a>
       <a class="soc" href="https://wa.me/94768310321" target="_blank" rel="noopener" aria-label="WhatsApp"><svg class="i" viewBox="0 0 24 24"><path d="M21 11.5a8.4 8.4 0 0 1-12.4 7.4L3 20.5l1.7-5.3A8.4 8.4 0 1 1 21 11.5z"/></svg></a>
+      <a class="soc" href="https://www.instagram.com/tracesolutionsglobal/" target="_blank" rel="noopener" aria-label="Instagram"><svg class="i" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".6" fill="currentColor"/></svg></a>
       <a class="soc" href="https://tracesolutionsglobal.com" target="_blank" rel="noopener" aria-label="Website"><svg class="i" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg></a>
     </div>
   </div>
 
-  <div class="badge-wrap" aria-label="ID badge for Azaam Dilshan">
+  <div class="badge-wrap" aria-label="ID badge for Thuwan Azaam Dilshan">
     <div id="badge">
       <div class="strap"></div>
       <div class="clip"></div>
       <div class="card3d">
-        <div class="top"><span class="tag">HEAD OF SALES</span><div class="hole"></div></div>
-        <div class="logo"><img src="../assets/logo/mark.png" alt="Trace Solutions Global logo"></div>
+        <div class="top"><span class="tag">CUSTOMER SUCCESS</span><div class="hole"></div></div>
+        <div class="logo photo"><img src="../assets/profile/azaam-face.jpg" alt="Azaam Dilshan"></div>
         <div class="body">
           <div class="nm">AZAAM DILSHAN</div>
-          <div class="role">Head of Sales</div>
-          <div class="co">Trace Solutions Global</div>
+          <div class="role">Customer Success &amp; Sales</div>
+          <div class="co">Client Relations · Virtual Assistant</div>
         </div>
-        <div class="foot"><b>PORTFOLIO</b><span>UK · LK · AU · US</span></div>
+        <div class="foot"><b>PORTFOLIO</b><span>Colombo, Sri Lanka</span></div>
         <div class="shine"></div>
       </div>
     </div>
@@ -309,48 +340,52 @@ footer ul a:hover{color:#fff}
   <h2 class="sec-title reveal">About Me</h2>
   <div class="about">
     <div class="reveal">
-      <h3><span class="grad">Hi, I'm</span><br><span class="w">Azaam<br>Dilshan</span></h3>
+      <h3><span class="grad">Hi, I'm</span><br><span class="w">Thuwan Azaam<br>Dilshan</span></h3>
       <div class="btns"><a class="btn pri sm" href="#contact"><svg class="i" viewBox="0 0 24 24"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 8h8M8 12h8M8 16h5"/></svg> Contact Me</a></div>
     </div>
-    <div class="orb reveal"><div class="ring"></div><div class="ring r2"></div><div class="core"><img src="../assets/logo/mark.png" alt=""></div></div>
+    <div class="me reveal"><img src="../assets/profile/azaam.jpg" alt="Thuwan Azaam Dilshan"></div>
     <div class="reveal">
-      <p>I'm the <b>Head of Sales</b> at Trace Solutions Global. I help gyms, restaurants, bakeries and local shops get a website that looks great and brings in customers.</p>
-      <p>Before you pay anything, we build a <b>sample website</b> from the details you already share on Google, Facebook, Instagram and YouTube. If you like it as it is, it can be live in <b>1 day</b>. If you want changes, it takes <b>3 to 5 days</b>.</p>
-      <a class="btn gho sm" href="#portfolio"><svg class="i" viewBox="0 0 24 24"><path d="m8 6-6 6 6 6M16 6l6 6-6 6"/></svg> View Projects ↗</a>
+      <p>I'm currently a <b>Senior Customer Success Executive (Sales)</b> at INTERVEST, selling UK travel insurance and looking after each client from the first quote through to renewal.</p>
+      <p>Before that I worked in <b>network support and customer success</b> for Australian and Sri Lankan telecom clients, led a <b>30+ person team</b>, and helped Flowmingo AI grow with <b>3,500+ new leads</b>. I'm also Head of Sales at Trace Solutions Global.</p>
+      <a class="btn gho sm" href="#portfolio"><svg class="i" viewBox="0 0 24 24"><path d="m8 6-6 6 6 6M16 6l6 6-6 6"/></svg> View Experience ↗</a>
     </div>
   </div>
 
-  <h3 class="sub-h reveal">Where we work</h3>
+  <h3 class="sub-h reveal">Education</h3>
   <div class="edu">
-    <div class="it reveal"><div class="em">🇱🇰</div><div><h4>Sri Lanka</h4><small>Colombo · Negombo · Nugegoda · Dehiwala</small><div class="yr">Main team</div></div></div>
-    <div class="it reveal"><div class="em">🇬🇧</div><div><h4>United Kingdom</h4><small>Small businesses and start-ups</small><div class="yr">Remote</div></div></div>
-    <div class="it reveal"><div class="em">🇦🇺</div><div><h4>Australia</h4><small>Local services and retail</small><div class="yr">Remote</div></div></div>
-    <div class="it reveal"><div class="em">🇺🇸</div><div><h4>United States</h4><small>Studios, shops and clinics</small><div class="yr">Remote</div></div></div>
+    <div class="it reveal"><div class="em">🎓</div><div><h4>SLIIT / SLIM</h4><small>Diploma in Digital Marketing (in progress)</small><div class="yr">2025 – Present</div></div></div>
+    <div class="it reveal"><div class="em">🌐</div><div><h4>NIBM</h4><small>HND in Networking Engineering · Passed B+</small><div class="yr">2022 – 2024</div></div></div>
+    <div class="it reveal"><div class="em">💻</div><div><h4>eSoft Metro Campus</h4><small>Diploma in IT · Passed A+</small><div class="yr">2018</div></div></div>
+    <div class="it reveal"><div class="em">🏫</div><div><h4>Badulla Central College</h4><small>G.C.E. A/L, Arts Stream</small><div class="yr">2018 – 2020</div></div></div>
+    <div class="it reveal"><div class="em">📘</div><div><h4>Oxford International College</h4><small>G.C.E. O/L</small><div class="yr">2017</div></div></div>
+    <div class="it reveal"><div class="em">🗣️</div><div><h4>Languages</h4><small>English (fluent) · Sinhala (fluent) · Tamil (basic)</small><div class="yr">Trilingual</div></div></div>
   </div>
 
   <div class="stats">
-    <div class="stat reveal"><div class="ic"><svg class="i" viewBox="0 0 24 24"><path d="m8 6-6 6 6 6M16 6l6 6-6 6"/></svg></div><div class="n" data-count="9">0</div><h5>LIVE PROJECTS</h5><small>Websites you can open today</small></div>
-    <div class="stat reveal"><div class="ic"><svg class="i" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg></div><div class="n" data-count="1">0</div><h5>DAY TO GO LIVE</h5><small>When you're happy with the sample</small></div>
-    <div class="stat reveal"><div class="ic"><svg class="i" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg></div><div class="n" data-count="4">0</div><h5>COUNTRIES</h5><small>UK · Sri Lanka · Australia · US</small></div>
+    <div class="stat reveal"><div class="ic"><svg class="i" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg></div><div class="n" data-count="6" data-suffix="+">0</div><h5>YEARS</h5><small>Customer-facing experience</small></div>
+    <div class="stat reveal"><div class="ic"><svg class="i" viewBox="0 0 24 24"><path d="M3 3v18h18"/><path d="m7 15 4-4 3 3 5-6"/></svg></div><div class="n" data-count="5000" data-suffix="+">0</div><h5>LEADS</h5><small>Generated across my roles</small></div>
+    <div class="stat reveal"><div class="ic"><svg class="i" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.5"/><path d="M2 20a7 7 0 0 1 14 0M16 4a3.5 3.5 0 0 1 0 7M22 20a7 7 0 0 0-4-6.3"/></svg></div><div class="n" data-count="30" data-suffix="+">0</div><h5>TEAM MEMBERS</h5><small>Led and coached</small></div>
   </div>
 
   <div class="ideas reveal">
     <div>
-      <h3>A little code.<br><span class="grad">A lot of ideas.</span></h3>
-      <p>Every site starts the same simple way. Here's how we take your business from no website to live online.</p>
-      <a class="btn gho sm" href="https://tracesolutionsglobal.com/build.html" target="_blank" rel="noopener"><svg class="i" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg> Place an order ↗</a>
+      <h3>A little talk.<br><span class="grad">A lot of results.</span></h3>
+      <p>Six years of calls, chats and client meetings, from customer service to sales leadership. Here's my career, track by track.</p>
+      <a class="btn gho sm" href="#portfolio" data-go="experience"><svg class="i" viewBox="0 0 24 24"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg> Full experience ↗</a>
     </div>
     <div class="player">
       <div class="ph">
-        <div class="cover"><img src="../assets/work/forma-gym-hero.jpg" alt=""><img src="../assets/work/bake-away-hero.jpg" alt=""><img src="../assets/work/cocoon-arch-hero.jpg" alt=""><img src="../assets/work/new-mart-hero.jpg" alt=""></div>
-        <div><h4>Your New Website</h4><small>Trace Solutions Global</small><div class="ok"><i>✓</i> Made for your business</div></div>
-        <a class="play" href="#portfolio" aria-label="See projects"><svg class="i" viewBox="0 0 24 24" style="fill:#000;stroke:none"><path d="M8 5v14l11-7z"/></svg></a>
+        <div class="cover one"><img src="../assets/profile/azaam.jpg" alt=""></div>
+        <div><h4>Career Playlist</h4><small>Thuwan Azaam Dilshan</small><div class="ok"><i>✓</i> 6 roles · 2020 – today</div></div>
+        <a class="play" href="#portfolio" data-go="experience" aria-label="See experience"><svg class="i" viewBox="0 0 24 24" style="fill:#000;stroke:none"><path d="M8 5v14l11-7z"/></svg></a>
       </div>
       <ol class="tracks">
-        <li><span class="no">1</span><span>We build your sample site<small>From your Google, Facebook and Instagram details</small></span><span class="t">Free</span></li>
-        <li><span class="no">2</span><span>You check it and tell us what to change<small>Or keep it exactly as it is</small></span><span class="t">1–5 days</span></li>
-        <li><span class="no">3</span><span>First payment, then we finish it<small>Half before we start</small></span><span class="t">50%</span></li>
-        <li><span class="no">4</span><span>Your website goes live<small>Last payment at handover</small></span><span class="t">50%</span></li>
+        <li><span class="no">1</span><span>Senior Customer Success Executive (Sales)<small>INTERVEST</small></span><span class="t">2026 –</span></li>
+        <li><span class="no">2</span><span>Marketing Growth Business Partner<small>Flowmingo AI</small></span><span class="t">2025–26</span></li>
+        <li><span class="no">3</span><span>Senior Network Support Engineer<small>Superloop Communications</small></span><span class="t">2024–26</span></li>
+        <li><span class="no">4</span><span>Network Support Engineer (L1)<small>Exetel Communications</small></span><span class="t">2023–24</span></li>
+        <li><span class="no">5</span><span>Customer Service Team Lead<small>FBC Asia Pacific Lanka</small></span><span class="t">2022–23</span></li>
+        <li><span class="no">6</span><span>Customer Service Representative<small>Infotech Group</small></span><span class="t">2020–22</span></li>
       </ol>
     </div>
   </div>
@@ -360,23 +395,35 @@ footer ul a:hover{color:#fff}
 <section id="portfolio">
   <h2 class="sec-title reveal">Portfolio</h2>
   <div class="tabs" role="tablist">
-    <button class="on" data-tab="projects"><svg class="i" viewBox="0 0 24 24"><path d="m8 6-6 6 6 6M16 6l6 6-6 6"/></svg> Projects</button>
-    <button data-tab="services"><svg class="i" viewBox="0 0 24 24"><circle cx="12" cy="8" r="5"/><path d="m8.5 12-1.5 9 5-3 5 3-1.5-9"/></svg> Services</button>
-    <button data-tab="stack"><svg class="i" viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="2"/><rect x="9" y="9" width="6" height="6"/><path d="M9 1v3M15 1v3M9 20v3M15 20v3M20 9h3M20 14h3M1 9h3M1 14h3"/></svg> Tech Stack</button>
+    <button class="on" data-tab="experience"><svg class="i" viewBox="0 0 24 24"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/></svg> Experience</button>
+    <button data-tab="certs"><svg class="i" viewBox="0 0 24 24"><circle cx="12" cy="8" r="5"/><path d="m8.5 12-1.5 9 5-3 5 3-1.5-9"/></svg> Certificates</button>
+    <button data-tab="projects"><svg class="i" viewBox="0 0 24 24"><path d="m8 6-6 6 6 6M16 6l6 6-6 6"/></svg> Projects</button>
+    <button data-tab="stack"><svg class="i" viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="2"/><rect x="9" y="9" width="6" height="6"/><path d="M9 1v3M15 1v3M9 20v3M15 20v3M20 9h3M20 14h3M1 9h3M1 14h3"/></svg> Skills &amp; Tools</button>
   </div>
 
-  <div class="pane on" id="tab-projects"><div class="grid" id="projGrid"></div></div>
+  <div class="pane on" id="tab-experience"><div class="grid" id="expGrid"></div></div>
 
-  <div class="pane" id="tab-services"><div class="grid">
-    <div class="svc"><div class="em">🌐</div><h4>Business website</h4><p>A one-page or multi-page site with your services, photos, opening hours, map and contact buttons.</p><div class="pr">LKR 35,000 · December price</div></div>
-    <div class="svc"><div class="em">💬</div><h4>WhatsApp bookings</h4><p>Booking and order forms that send the details straight to your WhatsApp, so customers reach you in one tap.</p><div class="pr">Included</div></div>
-    <div class="svc"><div class="em">📱</div><h4>Works on every phone</h4><p>Fast on mobile data, clear on small screens, and easy to find on Google.</p><div class="pr">Included</div></div>
-    <div class="svc"><div class="em">🛒</div><h4>Online shop</h4><p>Product pages, a cart and checkout for shops, bakeries and supermarkets.</p><div class="pr">Ask for a quote</div></div>
-    <div class="svc"><div class="em">✨</div><h4>3D and animation</h4><p>Scroll stories, 3D carousels and small touches that make people remember your site.</p><div class="pr">Ask for a quote</div></div>
-    <div class="svc"><div class="em">📊</div><h4>Dashboards</h4><p>Admin panels and client portals for teams that need to see their numbers at a glance.</p><div class="pr">Ask for a quote</div></div>
+  <div class="pane" id="tab-certs"><div class="grid">
+    <div class="cert"><div class="shot"><img loading="lazy" src="../assets/profile/cert-ec-council-devsecops.jpg" alt="EC-Council Certificate of Achievement, DevSecOps in Security"></div><div class="ty">EC-COUNCIL · CODERED · DEC 2022</div><h4>DevSecOps in Security</h4><p>Certificate of Achievement for completing the course.</p></div>
+    <div class="svc"><div class="em">🏆</div><h4>Best Performer</h4><p>Superloop Sri Lanka, 2024.</p></div>
+    <div class="svc"><div class="em">🌐</div><h4>Cisco CCNA</h4><p>Course completed.</p></div>
+    <div class="svc"><div class="em">🎤</div><h4>Toastmasters Gavelier</h4><p>Best Impromptu Speaker.</p></div>
+    <div class="svc"><div class="em">⭐</div><h4>Leadership Camp</h4><p>"You Are a Leader", NETH FM.</p></div>
   </div></div>
 
-  <div class="pane" id="tab-stack"><div class="stack" id="stackGrid"></div></div>
+  <div class="pane" id="tab-projects">
+    <p class="pane-note">As Head of Sales at <b>Trace Solutions Global</b>, I sell and deliver websites for local businesses. A few of the sites we've built:</p>
+    <div class="grid" id="projGrid"></div>
+  </div>
+
+  <div class="pane" id="tab-stack">
+    <div class="skills">
+      <div class="svc"><div class="em">🤝</div><h4>Customer Success &amp; Sales</h4><p>Retention and account growth, consultative selling, escalation handling, onboarding.</p></div>
+      <div class="svc"><div class="em">🗂️</div><h4>Administrative</h4><p>Calendar and inbox management, multitasking, KPI tracking, documentation.</p></div>
+      <div class="svc"><div class="em">🧭</div><h4>Leadership</h4><p>Team training and coaching, public speaking, cross-functional collaboration.</p></div>
+    </div>
+    <div class="stack" id="stackGrid"></div>
+  </div>
 </section>
 
 <!-- CONTACT -->
@@ -385,28 +432,27 @@ footer ul a:hover{color:#fff}
   <div class="contact">
     <div class="panel reveal">
       <h3>Get in touch</h3>
-      <p>Send a message and it opens in WhatsApp, ready to send. We reply within 1 to 2 days.</p>
+      <p>Looking for a customer success, sales or virtual assistant professional? Send a message and it opens in WhatsApp, ready to send.</p>
       <form id="cform">
         <label for="cn">Name</label>
         <div class="field"><svg class="i" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg><input id="cn" required placeholder="Your name"></div>
-        <label for="cb">Business</label>
-        <div class="field"><svg class="i" viewBox="0 0 24 24"><path d="M3 21h18M5 21V7l7-4 7 4v14M9 21v-6h6v6"/></svg><input id="cb" placeholder="Your business name"></div>
+        <label for="cb">Company</label>
+        <div class="field"><svg class="i" viewBox="0 0 24 24"><path d="M3 21h18M5 21V7l7-4 7 4v14M9 21v-6h6v6"/></svg><input id="cb" placeholder="Your company"></div>
         <label for="cm">Message</label>
-        <div class="field"><svg class="i" viewBox="0 0 24 24"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg><textarea id="cm" required placeholder="What kind of website do you need?"></textarea></div>
+        <div class="field"><svg class="i" viewBox="0 0 24 24"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg><textarea id="cm" required placeholder="Tell me about the role or project"></textarea></div>
         <button class="btn pri send" type="submit"><svg class="i" viewBox="0 0 24 24"><path d="M22 2 11 13M22 2l-7 20-4-9-9-4z"/></svg> Send on WhatsApp</button>
       </form>
     </div>
     <div class="panel reveal">
       <h3>Find me</h3>
-      <p>Message us anywhere you like. See all our demo sites on the website.</p>
+      <p>Based in Colombo, Sri Lanka. Open to remote work with UK, Australian and international teams.</p>
       <div class="links">
-        <a class="lk" href="https://wa.me/94768310321" target="_blank" rel="noopener"><span class="lg" style="background:#25d366">💬</span><span><b>WhatsApp / Hotline</b><small>+94 76 831 0321</small></span><span class="ar">↗</span></a>
-        <a class="lk" href="mailto:sales@tracesolutionsglobal.com"><span class="lg" style="background:var(--blue)">✉️</span><span><b>Email</b><small>sales@tracesolutionsglobal.com</small></span><span class="ar">↗</span></a>
+        <a class="lk" href="mailto:azaamdilshan@gmail.com"><span class="lg" style="background:var(--blue)">✉️</span><span><b>Email</b><small>azaamdilshan@gmail.com</small></span><span class="ar">↗</span></a>
+        <a class="lk" href="https://wa.me/94768310321" target="_blank" rel="noopener"><span class="lg" style="background:#25d366">💬</span><span><b>WhatsApp / Phone</b><small>+94 76 831 0321</small></span><span class="ar">↗</span></a>
+        <a class="lk" href="https://tracesolutionsglobal.com" target="_blank" rel="noopener"><span class="lg" style="background:#0f172a;border:1px solid var(--line2)">🌐</span><span><b>Trace Solutions Global</b><small>tracesolutionsglobal.com</small></span><span class="ar">↗</span></a>
         <a class="lk" href="https://www.instagram.com/tracesolutionsglobal/" target="_blank" rel="noopener"><span class="lg" style="background:linear-gradient(45deg,#f09433,#dc2743,#bc1888)">📸</span><span><b>Instagram</b><small>@tracesolutionsglobal</small></span><span class="ar">↗</span></a>
-        <a class="lk" href="https://www.facebook.com/p/Trace-Solutions-61594900683412/" target="_blank" rel="noopener"><span class="lg" style="background:#1877f2">👍</span><span><b>Facebook</b><small>Trace Solutions</small></span><span class="ar">↗</span></a>
-        <a class="lk" href="https://tracesolutionsglobal.com/work.html" target="_blank" rel="noopener"><span class="lg" style="background:#0f172a;border:1px solid var(--line2)">🌐</span><span><b>Our work and demo sites</b><small>tracesolutionsglobal.com</small></span><span class="ar">↗</span></a>
       </div>
-      <div class="price"><b>LKR 35,000</b><p>Christmas price for December. Paid in 2 parts: half when we start, half when we hand over your website.</p></div>
+      <div class="price"><b>References</b><p>Available on request.</p></div>
     </div>
   </div>
 </section>
@@ -414,12 +460,12 @@ footer ul a:hover{color:#fff}
 
 <footer>
   <div>
-    <div class="brand"><span>&gt;_</span> Trace Solutions Global</div>
-    <p style="margin-top:10px;max-width:360px">Simple websites, live in days. UK · Sri Lanka · Australia · US.</p>
+    <div class="brand"><span>&gt;_</span> Azaam Dilshan</div>
+    <p style="margin-top:10px;max-width:360px">Customer success, sales and client relations. Colombo, Sri Lanka.</p>
   </div>
   <div><h6>NAVIGATE</h6><ul><li><a href="#home">Home</a></li><li><a href="#about">About</a></li><li><a href="#portfolio">Portfolio</a></li><li><a href="#contact">Contact</a></li></ul></div>
-  <div><h6>CONNECT</h6><ul><li><a href="https://wa.me/94768310321" target="_blank" rel="noopener">WhatsApp</a></li><li><a href="https://www.instagram.com/tracesolutionsglobal/" target="_blank" rel="noopener">Instagram</a></li><li><a href="https://www.facebook.com/p/Trace-Solutions-61594900683412/" target="_blank" rel="noopener">Facebook</a></li><li><a href="https://tracesolutionsglobal.com" target="_blank" rel="noopener">Website</a></li></ul></div>
-  <div class="copy">© 2026 Trace Solutions Global. All rights reserved.</div>
+  <div><h6>CONNECT</h6><ul><li><a href="mailto:azaamdilshan@gmail.com">Email</a></li><li><a href="https://wa.me/94768310321" target="_blank" rel="noopener">WhatsApp</a></li><li><a href="https://tracesolutionsglobal.com" target="_blank" rel="noopener">Trace Solutions Global</a></li></ul></div>
+  <div class="copy">© 2026 Thuwan Azaam Dilshan. All rights reserved.</div>
 </footer>
 
 <script>
@@ -436,8 +482,7 @@ const P = [
   ["Saffron & Coal","Restaurant","mandi-house","demos/mandi-house/","A warm restaurant site with a full menu, food gallery and a table booking form that goes straight to WhatsApp."],
   ["Cocoon Arch","Architecture Studio","cocoon-arch","https://cocoon-arch.vercel.app/","An immersive 3D site where scrolling turns a blueprint into a finished home, with a 3D project carousel."],
   ["New Mart","Supermarket","new-mart","demos/new-mart/","Weekly deals, twelve aisles with live search, delivery slots and a Smart Basket that turns a recipe into a cart."],
-  ["Grove Dashboard","Web App","team-dashboard","demos/team-dashboard/","A team dashboard with frosted-glass cards, live-counting stats and screens that slide between each other."],
-  ["Lamp Login","Interactive Sign-in","lamp-login","demos/lamp-login/","A sign-in page in a dark room: pull the lamp's cord and the light flickers on to reveal the sign-in card."]
+  ["Grove Dashboard","Web App","team-dashboard","demos/team-dashboard/","A team dashboard with frosted-glass cards, live-counting stats and screens that slide between each other."]
 ];
 const esc = s => String(s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 document.getElementById("projGrid").innerHTML = P.map(([t,ty,img,url,d]) => {
@@ -447,17 +492,29 @@ document.getElementById("projGrid").innerHTML = P.map(([t,ty,img,url,d]) => {
   <a class="det" href="${href}" target="_blank" rel="noopener">Details <svg class="i" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></article>`;
 }).join("");
 
+const E = [
+  ["INTERVEST","IN","#2563eb","Sales Executive | Senior Customer Success Executive, Travel Insurance (UK)","Jun 2026 – Present · Sri Lanka","Sell travel insurance policies to UK customers, advising on cover and eligibility in line with UK insurance rules. Manage each client from quote through renewal, driving retention and account growth.",""],
+  ["Flowmingo AI","FA","#7c3aed","Marketing Growth Business Partner","Nov 2025 – May 2026 · Remote","Promoted Flowmingo AI's hiring platform to partners. Generated 3,500+ leads and converted 5–8% into new customers within two months.","3,500+ leads"],
+  ["Superloop Communications","SL","#0891b2","Senior Network Support Engineer | Customer Success Specialist","Mar 2024 – May 2026 · Hybrid","Resolved SIP and network issues within SLA while cross-training in customer success, reducing churn through proactive engagement.","🏆 Best Performer 2024"],
+  ["Exetel Communications","EX","#db2777","Network Support Engineer (Level 1)","May 2023 – Mar 2024 · Hybrid","Delivered end-to-end ISP support for an Australian client: diagnostics, activations and escalation handling.",""],
+  ["FBC Asia Pacific Lanka","FB","#ea580c","Customer Service Team Lead","Aug 2022 – Jun 2023","Led a 30+ member team on Sri Lanka Insurance campaigns. Owned KPI performance, escalations and agent coaching.","30+ team"],
+  ["Infotech Group","IG","#16a34a","Customer Service Representative","Sep 2020 – Jul 2022","Supported Mobitel prepaid, postpaid and paid services, handling high call volumes while keeping customer satisfaction high.",""]
+];
+document.getElementById("expGrid").innerHTML = E.map(([co,ab,col,role,when,d,chip]) => `<article class="exp reveal"><div class="top2"><span class="co2" style="background:${col}">${ab}</span><span class="when">${esc(when)}</span></div>
+  <h4>${esc(role)}</h4><div class="at">${esc(co)}</div><p>${esc(d)}</p>${chip ? `<span class="chip">${esc(chip)}</span>` : ""}</article>`).join("");
+
 /* ---------- tech stack ---------- */
-const DV = "https://cdn.jsdelivr.net/npm/devicon@2.16.0/icons/";
-const T = [["HTML5","html5/html5-original"],["CSS3","css3/css3-original"],["JavaScript","javascript/javascript-original"],["React","react/react-original"],["Three.js","threejs/threejs-original-wordmark"],["Tailwind","tailwindcss/tailwindcss-original"],["Node.js","nodejs/nodejs-original"],["Supabase","supabase/supabase-original"],["Firebase","firebase/firebase-original"],["Vercel","vercel/vercel-original"],["Git","git/git-original"],["Figma","figma/figma-original"]];
-document.getElementById("stackGrid").innerHTML = T.map(([n,p]) => `<div class="tech"><img loading="lazy" src="${DV}${p}.svg" alt="" ${/threejs|vercel/.test(p)?'style="filter:invert(1)"':''}>${n}</div>`).join("");
+const T = [["Salesforce","SF","#00a1e0"],["HubSpot","HS","#ff7a59"],["Zoho","ZO","#e42527"],["Google Workspace","GW","#4285f4"],["MS Office","MS","#d83b01"],["Cisco Networking","CC","#049fd9"]];
+document.getElementById("stackGrid").innerHTML = T.map(([n,ab,col]) => `<div class="tech"><span class="mono" style="background:${col}">${ab}</span>${n}</div>`).join("");
 
 /* ---------- tabs ---------- */
-document.querySelectorAll(".tabs button").forEach(b => b.addEventListener("click", () => {
-  document.querySelectorAll(".tabs button").forEach(x => x.classList.toggle("on", x === b));
-  document.querySelectorAll(".pane").forEach(p => p.classList.toggle("on", p.id === "tab-" + b.dataset.tab));
-  document.querySelectorAll("#tab-" + b.dataset.tab + " .reveal").forEach(e => e.classList.add("in"));
-}));
+function showTab(t){
+  document.querySelectorAll(".tabs button").forEach(x => x.classList.toggle("on", x.dataset.tab === t));
+  document.querySelectorAll(".pane").forEach(p => p.classList.toggle("on", p.id === "tab-" + t));
+  document.querySelectorAll("#tab-" + t + " .reveal").forEach(e => e.classList.add("in"));
+}
+document.querySelectorAll(".tabs button").forEach(b => b.addEventListener("click", () => showTab(b.dataset.tab)));
+document.querySelectorAll("[data-go]").forEach(a => a.addEventListener("click", () => showTab(a.dataset.go)));
 
 /* ---------- loader ---------- */
 const imgs = [...document.images].filter(i => i.loading !== "lazy"); let loaded = 0, shown = 0;
@@ -475,7 +532,7 @@ const t0 = performance.now();
 })();
 
 /* ---------- typewriter ---------- */
-const words = ["Head of Sales · Trace Solutions Global", "Websites live in 1 day", "Gyms, cafés, bakeries & shops", "UK · Sri Lanka · Australia · US"];
+const words = ["Customer Success & Sales", "Senior Customer Success Executive", "Client Relations · Virtual Assistant", "Head of Sales · Trace Solutions Global"];
 const ty = document.getElementById("typer"); let started = false;
 function startType(){
   if (started) return; started = true;
@@ -530,7 +587,8 @@ const up = () => { drag = false; }; badge.addEventListener("pointerup", up); bad
 
 /* ---------- reveal, counters, active nav ---------- */
 const io = new IntersectionObserver(es => es.forEach(e => { if (!e.isIntersecting) return; e.target.classList.add("in");
-  const nEl = e.target.querySelector("[data-count]"); if (nEl && !nEl.done){ nEl.done = 1; const to = +nEl.dataset.count; let v = 0; const st = setInterval(() => { v++; nEl.textContent = v; if (v >= to) clearInterval(st); }, 900/to); }
+  const nEl = e.target.querySelector("[data-count]"); if (nEl && !nEl.done){ nEl.done = 1; const to = +nEl.dataset.count, suf = nEl.dataset.suffix || "", t1 = performance.now();
+    (function cnt(now){ const k = Math.min((now - t1) / 1200, 1), v = Math.round(to * (1 - Math.pow(1 - k, 3))); nEl.textContent = v.toLocaleString("en-US") + (k === 1 ? suf : ""); if (k < 1) requestAnimationFrame(cnt); })(t1); }
   io.unobserve(e.target); }), {threshold: .15});
 document.querySelectorAll(".reveal").forEach(e => io.observe(e));
 const links = document.querySelectorAll("nav.pill a[href^='#']");
@@ -541,7 +599,7 @@ document.querySelectorAll("main section").forEach(s => so.observe(s));
 document.getElementById("cform").addEventListener("submit", e => {
   e.preventDefault();
   const nm = document.getElementById("cn").value.trim(), bz = document.getElementById("cb").value.trim(), m = document.getElementById("cm").value.trim();
-  const txt = `Hi Azaam, I'm ${nm}${bz ? " from " + bz : ""}.\n\n${m}`;
+  const txt = `Hi Azaam, I'm ${nm}${bz ? " from " + bz : ""}. I saw your portfolio.\n\n${m}`;
   window.open("https://wa.me/94768310321?text=" + encodeURIComponent(txt), "_blank", "noopener");
 });
 })();
