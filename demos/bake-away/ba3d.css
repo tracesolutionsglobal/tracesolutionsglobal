@@ -33,19 +33,19 @@ html.lenis, html.lenis body { height: auto; }
 .bcap .eyebrow { color: var(--strawberry); }
 .bh { font-size: clamp(2.6rem, 6.4vw, 5.2rem); font-weight: 700; line-height: 1; margin: .4rem 0 .9rem; color: var(--vanilla); text-shadow: 0 2px 24px rgba(42,23,21,.45); }
 .bh em { font-style: normal; font-family: var(--f-logo); font-weight: 400; color: var(--strawberry); display: inline-block; transform: rotate(-4deg); font-size: .9em; }
-.bcap p { font-size: 1.12rem; max-width: 44ch; color: rgba(255,246,233,.92); text-shadow: 0 1px 14px rgba(42,23,21,.5); }
+.bcap p { font-size: 1.12rem; max-width: 44ch; color: rgba(244,235,221,.92); text-shadow: 0 1px 14px rgba(42,23,21,.5); }
 .bcap .ctas { display: flex; flex-wrap: wrap; gap: .7rem; margin-top: 1.3rem; }
 .bstory-foot { position: absolute; left: 0; right: 0; bottom: 26px; z-index: 2; }
 .bticks { list-style: none; margin: 0 0 10px; padding: 0; display: grid; grid-template-columns: repeat(var(--n), 1fr);
-  font: 600 .72rem/1 var(--f-display); letter-spacing: .14em; text-transform: uppercase; color: rgba(255,246,233,.45); }
+  font: 600 .72rem/1 var(--f-display); letter-spacing: .14em; text-transform: uppercase; color: rgba(244,235,221,.45); }
 .bticks li { position: relative; padding-top: 12px; transition: color .4s; }
 .bticks li::before { content: ""; position: absolute; left: 0; top: 0; width: 8px; height: 8px; border-radius: 50%; background: currentColor; }
 .bticks li.on { color: var(--vanilla); }
 .bticks li.on::before { background: var(--strawberry); }
-.bbar { height: 4px; border-radius: 4px; background: rgba(255,246,233,.2); overflow: hidden; }
+.bbar { height: 4px; border-radius: 4px; background: rgba(244,235,221,.2); overflow: hidden; }
 .bbar span { display: block; height: 100%; background: linear-gradient(90deg, var(--strawberry), var(--mint)); transform-origin: 0 50%; transform: scaleX(var(--p, 0)); }
 .bstory-tag { position: absolute; top: 16px; right: var(--gutter); z-index: 2; margin: 0; padding: .35rem .8rem; border-radius: 999px;
-  background: rgba(42,23,21,.5); backdrop-filter: blur(8px); font-size: .78rem; color: rgba(255,246,233,.9); }
+  background: rgba(42,23,21,.5); backdrop-filter: blur(8px); font-size: .78rem; color: rgba(244,235,221,.9); }
 @media (max-width: 700px) {
   .bticks { font-size: 0; letter-spacing: .06em; }
   .bticks li.on:not(:has(~ li.on)) { font-size: .62rem; white-space: nowrap; }
@@ -58,7 +58,7 @@ html.lenis, html.lenis body { height: auto; }
 .howto { background: var(--vanilla); padding: clamp(60px, 9vw, 110px) 0 clamp(40px, 6vw, 70px); }
 .howto .h2 em { font-style: normal; font-family: var(--f-logo); font-weight: 400; color: var(--strawberry-deep); }
 .steps3 { list-style: none; padding: 0; margin: 2rem 0 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.2rem; perspective: 1100px; }
-.s3 { position: relative; background: var(--paper); border-radius: 26px; padding: 1.6rem 1.5rem 1.4rem; box-shadow: 0 14px 36px rgba(74,44,42,.08); transform-style: preserve-3d; }
+.s3 { position: relative; background: var(--paper); border-radius: 26px; padding: 1.6rem 1.5rem 1.4rem; box-shadow: 0 14px 36px rgba(75,42,27,.08); transform-style: preserve-3d; }
 .s3n { display: grid; place-items: center; width: 52px; height: 52px; border-radius: 50%; background: var(--strawberry); color: var(--ganache);
   font: 700 1.5rem var(--f-display); transform: translateZ(28px); box-shadow: 0 8px 18px rgba(229,124,150,.45); }
 .s3 h3 { font-size: 1.35rem; margin: .9rem 0 .35rem; }
@@ -70,7 +70,7 @@ html.lenis, html.lenis body { height: auto; }
 .gateaux { background: var(--ganache); color: var(--vanilla); padding: clamp(60px, 9vw, 110px) 0 clamp(50px, 7vw, 90px); overflow: hidden; }
 .gateaux .eyebrow { color: var(--strawberry); }
 .gateaux .h2 em { font-style: normal; font-family: var(--f-logo); font-weight: 400; color: var(--strawberry); }
-.gateaux .lede { color: rgba(255,246,233,.75); }
+.gateaux .lede { color: rgba(244,235,221,.75); }
 .gring-stage { --cw: 300px; --ch: 450px; --r: 400px; position: relative; height: calc(var(--ch) + 70px); perspective: 1600px; perspective-origin: 50% 35%;
   margin-top: 1.5rem; touch-action: pan-y; cursor: grab; }
 .gring-stage.dragging { cursor: grabbing; }
@@ -86,15 +86,15 @@ html.lenis, html.lenis body { height: auto; }
 .gtilt::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(42,23,21,0) 48%, rgba(42,23,21,.9)); pointer-events: none; }
 .gmeta { position: absolute; left: 18px; right: 18px; bottom: 16px; z-index: 2; padding-right: 50px; }
 .gmeta h3 { font-size: 1.5rem; color: var(--vanilla); }
-.gmeta p { font-size: .86rem; color: rgba(255,246,233,.8); margin: .25rem 0 0; }
+.gmeta p { font-size: .86rem; color: rgba(244,235,221,.8); margin: .25rem 0 0; }
 .gfrom { font: 600 .7rem var(--f-display); letter-spacing: .12em; text-transform: uppercase; color: var(--strawberry); }
 .gmeta .add { position: absolute; right: 0; bottom: 4px; background: var(--strawberry); color: var(--ganache); }
 .gring-ctrl { display: flex; align-items: center; flex-wrap: wrap; gap: .8rem 1rem; }
-.gbtn { width: 52px; height: 52px; border-radius: 50%; border: 2px solid rgba(255,246,233,.4); background: transparent; color: var(--vanilla); font-size: 1.2rem; cursor: pointer; transition: background .3s, color .3s, transform .3s; }
+.gbtn { width: 52px; height: 52px; border-radius: 50%; border: 2px solid rgba(244,235,221,.4); background: transparent; color: var(--vanilla); font-size: 1.2rem; cursor: pointer; transition: background .3s, color .3s, transform .3s; }
 .gbtn:hover { background: var(--strawberry); color: var(--ganache); border-color: var(--strawberry); transform: scale(1.06); }
-.gcount { font: 600 .9rem var(--f-display); letter-spacing: .1em; color: rgba(255,246,233,.6); min-width: 64px; text-align: center; }
+.gcount { font: 600 .9rem var(--f-display); letter-spacing: .1em; color: rgba(244,235,221,.6); min-width: 64px; text-align: center; }
 .gcount b { color: var(--vanilla); }
-.gnote { margin-left: auto; font-size: .82rem; color: rgba(255,246,233,.55); max-width: 40ch; }
+.gnote { margin-left: auto; font-size: .82rem; color: rgba(244,235,221,.55); max-width: 40ch; }
 @media (max-width: 700px) {
   .gring-stage { --cw: 220px; --ch: 330px; --r: 290px; perspective: 1000px; }
   .gmeta h3 { font-size: 1.2rem; } .gmeta p { display: none; }

@@ -1,9 +1,9 @@
 /* Shared look for the Bake Away landing and chooser pages */
-:root{--strawberry:#F7A1B5;--strawberry-deep:#E57C96;--vanilla:#FFF6E9;--vanilla-deep:#F8E7CF;--caramel:#C98B5A;--ganache:#4A2C2A;--ganache-soft:#6E4A45;--paper:#FFFDF8;--whatsapp:#1FA855;
-  --f-display:"Fredoka","Nunito",ui-rounded,system-ui,sans-serif;--f-body:"Nunito",ui-rounded,system-ui,-apple-system,"Segoe UI",sans-serif;--f-hand:"Caveat","Segoe Print",cursive;--gutter:clamp(16px,4vw,40px);color-scheme:light}
+:root{--strawberry:#E2B48A;--strawberry-deep:#B4643A;--vanilla:#F4EBDD;--vanilla-deep:#EADCC6;--caramel:#C08552;--ganache:#4B2A1B;--ganache-soft:#7A5545;--paper:#FBF6EC;--whatsapp:#1FA855;
+  --f-display:"Marcellus",Georgia,"Times New Roman",serif;--f-body:"Nunito",ui-rounded,system-ui,-apple-system,"Segoe UI",sans-serif;--f-hand:"Cormorant Garamond",Georgia,serif;--gutter:clamp(16px,4vw,40px);color-scheme:light}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
-body{margin:0;min-height:100vh;min-height:100dvh;display:flex;flex-direction:column;background:radial-gradient(circle at 15% 10%,#FDE3EA 0,transparent 40%),radial-gradient(circle at 90% 90%,#F8E7CF 0,transparent 45%),var(--vanilla);color:var(--ganache);font-family:var(--f-body);font-size:17px;line-height:1.6;overflow-x:hidden}
+body{margin:0;min-height:100vh;min-height:100dvh;display:flex;flex-direction:column;background:radial-gradient(circle at 15% 10%,#EFE1CB 0,transparent 40%),radial-gradient(circle at 90% 90%,#EADCC6 0,transparent 45%),var(--vanilla);color:var(--ganache);font-family:var(--f-body);font-size:17px;line-height:1.6;overflow-x:hidden}
 h1,h2,h3{font-family:var(--f-display);font-weight:600;line-height:1.1;margin:0;text-wrap:balance}
 p{margin:0}
 a{color:inherit}
@@ -12,7 +12,7 @@ a{color:inherit}
 .demo-ribbon b{color:var(--strawberry)}
 .hub-top{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:1rem var(--gutter);max-width:1160px;width:100%;margin:0 auto}
 .hub-top .logo img{height:58px;width:auto;display:block}
-.hub-back{font-weight:700;text-decoration:none;font-size:.95rem;padding:.5rem .9rem;border-radius:999px;background:var(--paper);box-shadow:0 4px 14px rgba(74,44,42,.08)}
+.hub-back{font-weight:700;text-decoration:none;font-size:.95rem;padding:.5rem .9rem;border-radius:999px;background:var(--paper);box-shadow:0 4px 14px rgba(75,42,27,.08)}
 .hub-back:hover{background:#fff}
 .hub{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:1.5rem var(--gutter) 3rem;max-width:1160px;width:100%;margin:0 auto}
 .hub .eyebrow{font-family:var(--f-hand);font-size:1.5rem;color:var(--strawberry-deep)}
@@ -23,9 +23,9 @@ a{color:inherit}
 .circles.two .circle{--d:clamp(200px,32vw,300px)}
 .circles.many{display:grid;grid-template-columns:repeat(3,auto);gap:clamp(1.2rem,3vw,2.4rem) clamp(1.4rem,4vw,3rem)}
 .circle{--d:clamp(140px,18vw,190px);display:flex;flex-direction:column;align-items:center;gap:.8rem;text-decoration:none;animation:pop .6s cubic-bezier(.2,.9,.3,1.3) both;animation-delay:calc(var(--i,0)*90ms)}
-.circle .disc{position:relative;width:var(--d);height:var(--d);border-radius:50%;overflow:hidden;background:var(--paper);box-shadow:0 0 0 6px var(--paper),0 0 0 9px var(--strawberry),0 18px 40px rgba(74,44,42,.22);transition:transform .35s cubic-bezier(.2,.9,.3,1.3),box-shadow .35s}
+.circle .disc{position:relative;width:var(--d);height:var(--d);border-radius:50%;overflow:hidden;background:var(--paper);box-shadow:0 0 0 6px var(--paper),0 0 0 9px var(--strawberry),0 18px 40px rgba(75,42,27,.22);transition:transform .35s cubic-bezier(.2,.9,.3,1.3),box-shadow .35s}
 .circle .disc img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .6s}
-.circle:hover .disc,.circle:focus-visible .disc{transform:translateY(-6px) scale(1.04);box-shadow:0 0 0 6px var(--paper),0 0 0 9px var(--strawberry-deep),0 26px 50px rgba(74,44,42,.3)}
+.circle:hover .disc,.circle:focus-visible .disc{transform:translateY(-6px) scale(1.04);box-shadow:0 0 0 6px var(--paper),0 0 0 9px var(--strawberry-deep),0 26px 50px rgba(75,42,27,.3)}
 .circle:hover .disc img{transform:scale(1.1) rotate(-2deg)}
 .circle b{font-family:var(--f-display);font-weight:600;font-size:1.3rem}
 .circle small{display:block;font-size:.9rem;color:var(--ganache-soft);max-width:220px;margin-top:-.4rem}
@@ -49,3 +49,17 @@ a{color:inherit}
 @keyframes ba-bob{50%{transform:translateY(-6px) scale(1.03)}}
 @keyframes ba-loader-out{to{opacity:0;visibility:hidden}}
 @media (prefers-reduced-motion:reduce){.ba-loader-ring{animation-duration:3s}.ba-loader-in img{animation:none}}
+
+/* Cookie-ful Christmas look */
+body{font-synthesis:none;background-image:radial-gradient(rgba(120,80,40,.05) 1px,transparent 1.2px),radial-gradient(circle at 15% 10%,#EFE1CB 0,transparent 40%),radial-gradient(circle at 90% 90%,#EADCC6 0,transparent 45%);background-size:7px 7px,auto,auto}
+h1,h2,h3,.circle b{font-weight:400}
+.hub .eyebrow{font-style:italic;font-weight:600;font-size:1.6rem}
+.hub h1 em{font-family:var(--f-hand);font-style:italic;font-weight:600}
+.circle .disc{box-shadow:0 0 0 6px var(--paper),0 0 0 8px #C9A27C,0 18px 40px rgba(75,42,27,.2)}
+.promo{display:flex;align-items:center;gap:1rem;margin:2.2rem auto 0;padding:.7rem 1.2rem .7rem .7rem;max-width:520px;background:#EFE3CF;border-radius:14px;text-decoration:none;text-align:left;box-shadow:0 10px 26px rgba(75,42,27,.12);transition:transform .25s}
+.promo:hover{transform:translateY(-3px)}
+.promo img{width:72px;height:72px;border-radius:10px;object-fit:cover;flex:none}
+.promo b{display:block;font-family:var(--f-display);font-weight:400;text-transform:uppercase;letter-spacing:.04em;font-size:1.15rem;color:#8B4426}
+.promo span{font-size:.92rem;color:var(--ganache-soft)}
+.promo i{margin-left:auto;font-style:normal;font-family:"Fredoka",sans-serif;font-weight:700;background:#B4643A;color:#FBF6EC;border-radius:999px;padding:.3rem .7rem;font-size:.85rem;white-space:nowrap}
+@media (min-width:900px){.circles.many{display:flex;flex-wrap:wrap;justify-content:center;max-width:980px;margin-inline:auto}}
