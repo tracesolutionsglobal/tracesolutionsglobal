@@ -169,8 +169,9 @@
         "MAHcYF1geNA",
         "MAHcYHjJ9hM"
       ],
-      "image_ready": false,
-      "type": "poster"
+      "image_ready": true,
+      "type": "poster",
+      "canva_design_id": "DAHdZkyVAFs"
     },
     {
       "type": "photo",
