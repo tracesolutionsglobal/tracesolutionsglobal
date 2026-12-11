@@ -460,7 +460,7 @@ h1,h2,h3{font-weight:400;letter-spacing:.01em}
     <a class="logo" href="index.html" aria-label="Bake Away home"><img data-img="logo-chocolate.png" alt="Bake Away" width="600" height="409"></a>
     <nav aria-label="Main">
       <ul id="menu">
-        <li><a href="#cookies">Cookies</a></li>
+        <li data-promo-until="2026-12-31T23:59:59+05:30"><a href="#cookies">Cookies</a></li>
         <li><a href="#bakes">Cupcakes</a></li>
         <li><a href="#cakes">Cakes</a></li>
         <li><a href="#gateaux">Gâteaux</a></li>
@@ -509,7 +509,7 @@ h1,h2,h3{font-weight:400;letter-spacing:.01em}
 <div class="drip-wrap"><svg class="drip" data-top="var(--vanilla)" data-bottom="var(--paper)" preserveAspectRatio="none" viewBox="0 0 1200 56" aria-hidden="true"></svg></div>
 
 <!-- COOKIES: Christmas promo, styled after the "A Cookie-ful Christmas" poster -->
-<section class="cookies" id="cookies" aria-labelledby="cookies-h">
+<section class="cookies" id="cookies" data-promo-until="2026-12-31T23:59:59+05:30" aria-labelledby="cookies-h">
   <div class="wrap">
     <div>
       <div class="kicker">Christmas at Bake Away</div>
@@ -1037,6 +1037,7 @@ h1,h2,h3{font-weight:400;letter-spacing:.01em}
 })();
 </script>
 
+<script>/* Temporary Christmas cookie promo: hides itself after the end date */(function(){var els=document.querySelectorAll("[data-promo-until]");els.forEach(function(e){if(Date.now()>Date.parse(e.getAttribute("data-promo-until")))e.remove()})})();</script>
 </body></html>
 <script src="vendor/lenis.min.js" defer></script>
 <script src="vendor/gsap.min.js" defer></script>
