@@ -1,0 +1,619 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<link rel="icon" href="/favicon-192.png" type="image/png" sizes="192x192">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<title>Trace Prompt Library</title>
+<meta name="robots" content="noindex, nofollow">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;padding:0}
+img{max-width:100%}
+[hidden]:not([hidden=until-found i]){display:none!important}
+
+/* Layout: a working shelf. Category rail on the left, block cards in the middle, the prompt builder docked right (stacks below on phones). */
+:root {
+  --bg: #f3f4f7; --surface: #ffffff; --sunk: #eceef3; --ink: #121a2b; --muted: #586174; --line: #dfe3ea;
+  --coral: #d9472e; --coral-ink: #ffffff; --focus: #2f6fe4;
+  --c-base: #121a2b; --c-style: #c2410c; --c-images: #0e7490; --c-copy: #6d28d9; --c-interact: #15803d; --c-3d: #b4236a;
+  --display: "Bricolage Grotesque", "Avenir Next", system-ui, sans-serif;
+  --body: "IBM Plex Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --mono: "IBM Plex Mono", ui-monospace, Menlo, Consolas, monospace;
+  --r: 12px;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0c111c; --surface: #141b2a; --sunk: #0f1523; --ink: #e7ebf3; --muted: #9aa3b6; --line: #253047;
+  --coral: #ff6f52; --coral-ink: #1a0f0b; --focus: #7aa7ff;
+  --c-base: #c9d2e3; --c-style: #fb923c; --c-images: #22d3ee; --c-copy: #b794f6; --c-interact: #4ade80; --c-3d: #f472b6;
+  color-scheme: dark; } }
+:root[data-theme="dark"] {
+  --bg: #0c111c; --surface: #141b2a; --sunk: #0f1523; --ink: #e7ebf3; --muted: #9aa3b6; --line: #253047;
+  --coral: #ff6f52; --coral-ink: #1a0f0b; --focus: #7aa7ff;
+  --c-base: #c9d2e3; --c-style: #fb923c; --c-images: #22d3ee; --c-copy: #b794f6; --c-interact: #4ade80; --c-3d: #f472b6;
+  color-scheme: dark; }
+* { box-sizing: border-box; }
+body { background: var(--bg); color: var(--ink); font: 400 15px/1.55 var(--body); }
+button, input, select, textarea { font: inherit; color: inherit; }
+:focus-visible { outline: 2px solid var(--focus); outline-offset: 2px; }
+.wrap { max-width: 1440px; margin: 0 auto; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); padding-block: 20px 40px; }
+a.btn { text-decoration: none; }
+
+header.top { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 16px; padding-bottom: 18px; border-bottom: 1px solid var(--line); margin-bottom: 18px; }
+.brand { display: grid; gap: 2px; margin-right: auto; min-width: 0; }
+.brand h1 { font: 800 clamp(24px, 3vw, 32px)/1 var(--display); letter-spacing: -.02em; margin: 0; text-wrap: balance; }
+.brand p { margin: 0; color: var(--muted); font-size: 13.5px; }
+.who { color: var(--ink); font-weight: 600; }
+.search { position: relative; flex: 1 1 220px; max-width: 420px; }
+.search input { width: 100%; height: 42px; padding: 0 14px 0 38px; border: 1px solid var(--line); border-radius: 10px; background: var(--surface); }
+.search svg { position: absolute; left: 12px; top: 12px; width: 18px; height: 18px; color: var(--muted); }
+.btn { display: inline-flex; align-items: center; justify-content: center; gap: 7px; height: 40px; padding: 0 16px; border-radius: 10px; border: 1px solid var(--line); background: var(--surface); cursor: pointer; font-weight: 600; font-size: 14px; white-space: nowrap; color: inherit; }
+.btn:hover { border-color: var(--muted); }
+.btn.primary { background: var(--coral); color: var(--coral-ink); border-color: var(--coral); }
+.btn.primary:hover { filter: brightness(1.06); }
+.btn.small { height: 32px; padding: 0 11px; font-size: 13px; border-radius: 8px; }
+.btn.ghost { background: transparent; }
+.btn.danger { color: var(--coral); }
+.btn[disabled] { opacity: .45; cursor: not-allowed; }
+
+.layout { display: grid; grid-template-columns: 210px minmax(0, 1fr) 380px; gap: 20px; align-items: start; }
+nav.rail { display: grid; gap: 4px; position: sticky; top: calc(env(safe-area-inset-top, 0px) + 12px); }
+.rail h2, .builder h2 { font: 600 11px/1 var(--body); letter-spacing: .14em; text-transform: uppercase; color: var(--muted); margin: 4px 0 8px; }
+.cat { display: flex; align-items: center; gap: 10px; width: 100%; text-align: left; padding: 9px 10px; border: 0; border-radius: 9px; background: transparent; cursor: pointer; font-weight: 500; }
+.cat:hover { background: var(--sunk); }
+.cat[aria-pressed="true"] { background: var(--surface); box-shadow: inset 0 0 0 1px var(--line); font-weight: 600; }
+.cat .dot { width: 10px; height: 10px; border-radius: 3px; background: var(--cc); flex: none; }
+.cat .n { margin-left: auto; font: 500 12px var(--mono); color: var(--muted); font-variant-numeric: tabular-nums; }
+.rail .hint { color: var(--muted); font-size: 12.5px; margin: 14px 4px 0; line-height: 1.5; }
+
+.shelf { min-width: 0; }
+.shelf-head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 14px; margin-bottom: 12px; }
+.shelf-head h2 { font: 800 22px/1.1 var(--display); margin: 0; letter-spacing: -.01em; }
+.shelf-head p { margin: 0; color: var(--muted); font-size: 13.5px; }
+.status { font-size: 13px; color: var(--muted); margin: 0 0 12px; }
+.status[data-tone="warn"] { color: var(--coral); }
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 14px; }
+.card { background: var(--surface); border: 1px solid var(--line); border-radius: var(--r); padding: 16px 16px 12px; display: flex; flex-direction: column; gap: 10px; min-width: 0; border-top: 3px solid var(--cc); }
+.card.picked { box-shadow: 0 0 0 2px var(--cc); }
+.card-top { display: flex; align-items: center; gap: 8px; }
+.chip { font: 600 10.5px/1 var(--body); letter-spacing: .1em; text-transform: uppercase; color: var(--cc); }
+.card h3 { font: 600 17px/1.25 var(--display); margin: 0; letter-spacing: -.005em; text-wrap: balance; }
+.card .body { font: 400 12.5px/1.55 var(--mono); color: var(--muted); white-space: pre-wrap; overflow: hidden; display: -webkit-box; -webkit-line-clamp: 6; -webkit-box-orient: vertical; margin: 0; overflow-wrap: anywhere; }
+.card.open .body { display: block; -webkit-line-clamp: unset; color: var(--ink); max-height: 420px; overflow: auto; }
+.tags { display: flex; flex-wrap: wrap; gap: 5px; }
+.tag { font-size: 11.5px; padding: 3px 8px; border-radius: 999px; background: var(--sunk); color: var(--muted); }
+.used { font-size: 12px; color: var(--muted); margin: 0; }
+.used b { color: var(--ink); font-weight: 600; }
+.card-actions { display: flex; flex-wrap: wrap; gap: 6px; margin-top: auto; padding-top: 8px; border-top: 1px dashed var(--line); }
+.card-actions .grow { margin-right: auto; }
+.confirm { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; font-size: 13px; }
+
+.empty { border: 1.5px dashed var(--line); border-radius: var(--r); padding: 36px 24px; text-align: center; color: var(--muted); display: grid; gap: 10px; justify-items: center; }
+.empty h3 { font: 800 20px var(--display); color: var(--ink); margin: 0; }
+
+aside.builder { position: sticky; top: calc(env(safe-area-inset-top, 0px) + 12px); background: var(--surface); border: 1px solid var(--line); border-radius: var(--r); padding: 16px; display: grid; gap: 12px; max-height: calc(100vh - 24px); overflow: auto; min-width: 0; }
+.builder-title { font: 800 19px var(--display); margin: 0; }
+.picks { display: grid; gap: 6px; }
+.pick-row { display: grid; grid-template-columns: 10px 1fr auto; align-items: center; gap: 8px; font-size: 13.5px; padding: 6px 8px; border-radius: 8px; background: var(--sunk); }
+.pick-row .dot { width: 10px; height: 10px; border-radius: 3px; background: var(--cc); }
+.pick-row small { color: var(--muted); display: block; font-size: 11px; letter-spacing: .08em; text-transform: uppercase; }
+.pick-row button { border: 0; background: transparent; cursor: pointer; color: var(--muted); font-size: 18px; line-height: 1; padding: 2px 4px; }
+.pick-empty { font-size: 13px; color: var(--muted); margin: 0; }
+.details label { display: grid; gap: 4px; font-size: 12.5px; font-weight: 600; }
+.details textarea, .details input { width: 100%; border: 1px solid var(--line); border-radius: 9px; background: var(--bg); padding: 9px 10px; font: 400 13px/1.5 var(--body); }
+.out { font: 400 12px/1.55 var(--mono); background: var(--sunk); border: 1px solid var(--line); border-radius: 9px; padding: 10px; white-space: pre-wrap; max-height: 260px; overflow: auto; margin: 0; overflow-wrap: anywhere; }
+.row { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+.meta { font: 500 12px var(--mono); color: var(--muted); font-variant-numeric: tabular-nums; }
+
+dialog.editor, dialog.pw-dlg { border: 1px solid var(--line); border-radius: 16px; background: var(--surface); color: var(--ink); width: min(680px, calc(100vw - 32px)); padding: 0; }
+dialog.pw-dlg { width: min(420px, calc(100vw - 32px)); }
+dialog.editor::backdrop, dialog.pw-dlg::backdrop { background: rgba(8, 12, 20, .55); }
+.editor form, .pw-dlg form { display: grid; gap: 12px; padding: 20px; }
+.editor h2, .pw-dlg h2 { font: 800 21px var(--display); margin: 0; }
+.editor label, .pw-dlg label { display: grid; gap: 5px; font-size: 13px; font-weight: 600; }
+.editor input, .editor select, .editor textarea, .pw-dlg input { width: 100%; border: 1px solid var(--line); border-radius: 9px; background: var(--bg); padding: 10px 11px; font-weight: 400; }
+.editor textarea { font: 400 13px/1.55 var(--mono); min-height: 220px; resize: vertical; }
+.editor .two { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+.editor .err, .login .err, .pw-msg.bad { color: var(--coral); font-size: 13px; margin: 0; font-weight: 600; }
+.editor .foot, .pw-actions { display: flex; justify-content: flex-end; gap: 8px; }
+.pw-msg { min-height: 1.2em; font-size: 13px; margin: 0; color: var(--muted); }
+
+.login { max-width: 420px; margin: 28px auto 0; background: var(--surface); border: 1px solid var(--line); border-radius: 16px; padding: 22px; display: grid; gap: 12px; }
+.login h2 { font: 800 26px/1.1 var(--display); margin: 0; }
+.login p { margin: 0; color: var(--muted); font-size: 14px; }
+.login label { display: grid; gap: 5px; font-size: 13px; font-weight: 600; }
+.login input { width: 100%; height: 42px; border: 1px solid var(--line); border-radius: 10px; background: var(--bg); padding: 0 12px; }
+.pass-row { display: flex; align-items: center; gap: 8px; }
+.pass-row input { flex: 1; min-width: 0; }
+.pass-row button { border: 0; background: transparent; color: var(--coral); font-weight: 700; cursor: pointer; white-space: nowrap; padding: 4px; }
+.login .err { background: color-mix(in srgb, var(--coral) 12%, transparent); border-radius: 10px; padding: 8px 10px; }
+
+.toast { position: fixed; left: 50%; bottom: calc(18px + env(safe-area-inset-bottom, 0px)); transform: translate(-50%, calc(100% + 32px)); background: var(--ink); color: var(--bg); padding: 10px 16px; border-radius: 10px; font-size: 14px; font-weight: 500; transition: transform .25s ease; z-index: 30; max-width: calc(100vw - 32px); pointer-events: none; }
+.toast.show { transform: translate(-50%, 0); }
+
+@media (max-width: 1180px) { .layout { grid-template-columns: 190px minmax(0, 1fr); } aside.builder { grid-column: 1 / -1; position: static; max-height: none; } }
+@media (max-width: 720px) {
+  .layout { grid-template-columns: 1fr; }
+  nav.rail { position: static; display: flex; overflow-x: auto; gap: 6px; padding-bottom: 4px; }
+  .rail h2, .rail .hint { display: none; }
+  .cat { width: auto; white-space: nowrap; flex: none; background: var(--surface); box-shadow: inset 0 0 0 1px var(--line); }
+  .editor .two { grid-template-columns: 1fr; }
+}
+@media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <div class="brand">
+      <h1>Trace Prompt Library</h1>
+      <p>Reusable building blocks for website prompts: styles, image layouts, copy, interactivity and 3D.</p>
+      <p class="who" id="who" hidden></p>
+    </div>
+    <label class="search" id="searchWrap" for="q" hidden>
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+      <input id="q" type="search" placeholder="Search blocks, tags or sites" aria-label="Search blocks">
+    </label>
+    <button class="btn primary" id="newBtn" type="button" hidden>+ New block</button>
+    <a class="btn ghost" id="adminLink" href="admin.html" hidden>Admin</a>
+    <button class="btn ghost" id="pwBtn" type="button" hidden>Change password</button>
+    <button class="btn ghost" id="signOut" type="button" hidden>Sign out</button>
+  </header>
+
+  <form class="login" id="loginView" hidden novalidate>
+    <h2>Team sign-in</h2>
+    <p>Admins open the prompt library with the same email and password as the admin dashboard. Agents stay on the lead finder.</p>
+    <label for="l-email">Email<input id="l-email" type="email" autocomplete="username" required></label>
+    <label for="l-pass">Password
+      <span class="pass-row"><input id="l-pass" type="password" autocomplete="current-password" required><button type="button" id="showPass" aria-pressed="false" aria-controls="l-pass" aria-label="Show password">Show</button></span>
+    </label>
+    <p class="err" id="loginErr" hidden></p>
+    <button class="btn primary" type="submit">Sign in</button>
+  </form>
+
+  <div class="layout" id="app" hidden>
+    <nav class="rail" aria-label="Categories">
+      <h2>Categories</h2>
+      <div id="cats" style="display:contents"></div>
+      <p class="hint">Pick one base prompt, then add the blocks you want. The builder on the right joins them into one prompt to paste into Claude.</p>
+    </nav>
+
+    <main class="shelf">
+      <div class="shelf-head"><h2 id="shelfTitle">All blocks</h2><p id="shelfDesc"></p></div>
+      <p class="status" id="status" role="status">Loading your library…</p>
+      <div class="grid" id="grid"></div>
+    </main>
+
+    <aside class="builder" aria-labelledby="bTitle">
+      <h2>Prompt builder</h2>
+      <p class="builder-title" id="bTitle">Your website prompt</p>
+      <div class="picks" id="picks"></div>
+      <div class="details">
+        <label for="biz">Business details (optional)
+          <textarea id="biz" rows="4" placeholder="Name, type, branches, phone, links… or leave blank and fill the [ ... ] boxes later"></textarea>
+        </label>
+      </div>
+      <div class="row"><button class="btn primary" id="copyAll" type="button">Copy full prompt</button><button class="btn ghost" id="clearPicks" type="button">Clear</button><span class="meta" id="words"></span></div>
+      <pre class="out" id="out" aria-label="Assembled prompt"></pre>
+    </aside>
+  </div>
+</div>
+
+<dialog class="editor" id="editor" aria-labelledby="edTitle">
+  <form id="edForm" novalidate>
+    <h2 id="edTitle">New block</h2>
+    <div class="two">
+      <label for="edCat">Category<select id="edCat"></select></label>
+      <label for="edUsed">Used in (site or project)<input id="edUsed" placeholder="e.g. Catseye Gym"></label>
+    </div>
+    <label for="edName">Name<input id="edName" required placeholder="e.g. Bold gym energy"></label>
+    <label for="edTags">Tags (comma separated)<input id="edTags" placeholder="dark, gym, uppercase"></label>
+    <label for="edBody">Prompt text<textarea id="edBody" required placeholder="Write the instructions exactly as you want Claude to follow them."></textarea></label>
+    <p class="err" id="edErr" hidden></p>
+    <div class="foot"><button class="btn" type="button" id="edCancel">Cancel</button><button class="btn primary" type="submit" id="edSave">Save block</button></div>
+  </form>
+</dialog>
+
+<dialog class="pw-dlg" id="pwDlg" aria-labelledby="pwTitle">
+  <form id="pwForm" novalidate>
+    <h2 id="pwTitle">Change password</h2>
+    <label for="pwNew">New password<input type="password" id="pwNew" minlength="8" autocomplete="new-password" required></label>
+    <label for="pwAgain">Type it again<input type="password" id="pwAgain" minlength="8" autocomplete="new-password" required></label>
+    <p class="pw-msg" id="pwMsg" role="status"></p>
+    <div class="pw-actions"><button type="button" class="btn ghost" id="pwCancel">Cancel</button><button type="submit" class="btn primary" id="pwSave">Save password</button></div>
+  </form>
+</dialog>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="supabase.js"></script>
+<script>
+(() => {
+  const CATS = [
+    { id: "all", name: "All blocks", desc: "Everything in the library." },
+    { id: "base", name: "Base prompts", desc: "The fixed part of every prompt: research, honesty rules, pages, deploy and pitch. Pick one." },
+    { id: "style", name: "Website styles", desc: "The visual direction: colours, type, layout and mood." },
+    { id: "images", name: "Images & layout", desc: "How photos, posters, videos and drawings are placed on the page." },
+    { id: "copy", name: "Descriptions & copy", desc: "Tone of voice, writing rules and languages." },
+    { id: "interact", name: "Interactivity", desc: "Things visitors can tap, switch, filter or book." },
+    { id: "3d", name: "3D & motion", desc: "Depth, scroll scenes, tilt and animation." },
+  ];
+  const CAT = Object.fromEntries(CATS.map(c => [c.id, c]));
+  const color = id => `var(--c-${id === "all" ? "base" : id})`;
+  const $ = s => document.querySelector(s);
+  const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+  const SETUP_MSG = "The library table is not set up yet. Run developer-setup.sql once in the Supabase SQL editor, then reload this page.";
+
+  let blocks = [], cat = "all", canWrite = false, editingId = null, confirmId = null, openId = null, tableReady = false, loading = false;
+  let picks = load("picks", { base: null, items: [] });
+  if (!picks || typeof picks !== "object") picks = { base: null, items: [] };
+  if (!Array.isArray(picks.items)) picks.items = [];
+  try { $("#biz").value = localStorage.getItem("ptl.biz") || ""; } catch (e) {}
+
+  function load(k, d) { try { const v = JSON.parse(localStorage.getItem("ptl." + k) || "null"); return v == null ? d : v; } catch (e) { return d; } }
+  function save(k, v) { try { localStorage.setItem("ptl." + k, JSON.stringify(v)); } catch (e) {} }
+
+  let tt;
+  function toast(m) { const t = $("#toast"); t.textContent = m; t.classList.add("show"); clearTimeout(tt); tt = setTimeout(() => t.classList.remove("show"), 2200); }
+  async function copy(text, done) {
+    try { await navigator.clipboard.writeText(text); toast(done); }
+    catch (e) {
+      const out = $("#out");
+      const r = document.createRange();
+      out.textContent = text;
+      r.selectNodeContents(out);
+      const s = getSelection();
+      s.removeAllRanges();
+      s.addRange(r);
+      toast("Copy blocked here. The text is selected, press Cmd+C.");
+    }
+  }
+
+  function adminLabel(email) {
+    const known = {
+      "ocean@tracesolutions.com": "Ocean",
+      "azzy@tracesolutions.com": "Azzy",
+      "mandy@tracesolutions.com": "Mandy",
+      "ocean.tracesolutions@outlook.com": "Ocean",
+      "azzy.tracesolutions@outlook.com": "Azzy",
+      "mandy.tracesolutions@outlook.com": "Mandy"
+    };
+    const e = String(email || "").toLowerCase();
+    return known[e] || (e.split("@")[0] || "Admin");
+  }
+
+  function missingTable(err) {
+    const m = String((err && err.message) || "");
+    return err && (err.status === 404 || /PGRST205|schema cache|prompt_blocks|does not exist/i.test(m));
+  }
+
+  /* ---------- rendering ---------- */
+  function renderCats() {
+    $("#cats").innerHTML = CATS.map(c => {
+      const n = c.id === "all" ? blocks.length : blocks.filter(b => b.cat === c.id).length;
+      return `<button type="button" class="cat" data-cat="${c.id}" aria-pressed="${c.id === cat}" style="--cc:${color(c.id)}"><span class="dot"></span>${esc(c.name)}<span class="n">${n}</span></button>`;
+    }).join("");
+    $("#shelfTitle").textContent = CAT[cat].name;
+    $("#shelfDesc").textContent = CAT[cat].desc;
+  }
+  function visible() {
+    const s = ($("#q").value || "").trim().toLowerCase();
+    return blocks.filter(b => (cat === "all" || b.cat === cat) &&
+      (!s || [b.title, b.body, b.used, (b.tags || []).join(" ")].join(" ").toLowerCase().includes(s)))
+      .sort((a, b) => CATS.findIndex(c => c.id === a.cat) - CATS.findIndex(c => c.id === b.cat) || String(a.title).localeCompare(String(b.title)));
+  }
+  function isPicked(b) { return b.cat === "base" ? picks.base === b.id : picks.items.includes(b.id); }
+  function renderGrid() {
+    const list = visible(), grid = $("#grid");
+    if (!blocks.length) { grid.innerHTML = ""; return; }
+    if (!list.length) { grid.innerHTML = `<div class="empty" style="grid-column:1/-1"><h3>No blocks match</h3><p>Try another word, or add a new block for this.</p></div>`; return; }
+    grid.innerHTML = list.map(b => {
+      const picked = isPicked(b);
+      const actions = confirmId === b.id
+        ? `<div class="confirm">Delete “${esc(b.title)}” for good? <button class="btn small danger" data-act="del-yes" data-id="${esc(b.id)}" type="button">Delete</button><button class="btn small" data-act="del-no" type="button">Keep</button></div>`
+        : `<button class="btn small ${picked ? "" : "primary"} grow" data-act="pick" data-id="${esc(b.id)}" type="button">${picked ? "✓ In prompt" : b.cat === "base" ? "Use as base" : "+ Add to prompt"}</button>
+           <button class="btn small" data-act="copy" data-id="${esc(b.id)}" type="button">Copy</button>
+           <button class="btn small ghost" data-act="open" data-id="${esc(b.id)}" type="button" aria-expanded="${openId === b.id}">${openId === b.id ? "Less" : "Read"}</button>
+           ${canWrite ? `<button class="btn small ghost" data-act="edit" data-id="${esc(b.id)}" type="button">Edit</button><button class="btn small ghost danger" data-act="del" data-id="${esc(b.id)}" type="button" aria-label="Delete ${esc(b.title)}">Delete</button>` : ""}`;
+      return `<article class="card${picked ? " picked" : ""}${openId === b.id ? " open" : ""}" style="--cc:${color(b.cat)}">
+        <div class="card-top"><span class="chip">${esc(CAT[b.cat]?.name || b.cat)}</span></div>
+        <h3>${esc(b.title)}</h3>
+        <p class="body">${esc(b.body)}</p>
+        ${(b.tags || []).length ? `<div class="tags">${b.tags.map(t => `<span class="tag">${esc(t)}</span>`).join("")}</div>` : ""}
+        ${b.used ? `<p class="used">Used in <b>${esc(b.used)}</b></p>` : ""}
+        <div class="card-actions">${actions}</div>
+      </article>`;
+    }).join("");
+  }
+  function assemble() {
+    const byId = Object.fromEntries(blocks.map(b => [b.id, b]));
+    const base = byId[picks.base];
+    const items = picks.items.map(id => byId[id]).filter(Boolean);
+    const biz = $("#biz").value.trim();
+    const parts = [];
+    if (base) parts.push(base.body.trim());
+    if (biz) parts.push("## Business details\n" + biz);
+    for (const c of CATS.filter(c => !["all", "base"].includes(c.id))) {
+      const its = items.filter(b => b.cat === c.id);
+      if (its.length) parts.push(`## ${c.name}\n` + its.map(b => `### ${b.title}\n${b.body.trim()}`).join("\n\n"));
+    }
+    return parts.join("\n\n");
+  }
+  function renderBuilder() {
+    const byId = Object.fromEntries(blocks.map(b => [b.id, b]));
+    const rows = [];
+    if (picks.base && byId[picks.base]) rows.push(byId[picks.base]);
+    picks.items.forEach(id => byId[id] && rows.push(byId[id]));
+    $("#picks").innerHTML = rows.length
+      ? rows.map(b => `<div class="pick-row" style="--cc:${color(b.cat)}"><span class="dot"></span><span><small>${esc(CAT[b.cat]?.name)}</small>${esc(b.title)}</span><button type="button" data-act="unpick" data-id="${esc(b.id)}" aria-label="Remove ${esc(b.title)} from the prompt">×</button></div>`).join("")
+      : `<p class="pick-empty">Nothing picked yet. Choose a base prompt, then add styles, image layouts, copy, interactivity and 3D blocks.</p>`;
+    const text = assemble();
+    $("#out").textContent = text || "Your assembled prompt appears here.";
+    const words = text ? text.split(/\s+/).filter(Boolean).length : 0;
+    $("#words").textContent = words ? `${words.toLocaleString()} words` : "";
+    $("#copyAll").disabled = !text;
+  }
+  function showEmpty() {
+    const add = canWrite && tableReady
+      ? `<button class="btn primary" type="button" id="emptyAdd">+ Add your first block</button>`
+      : "";
+    $("#grid").innerHTML = `<div class="empty" style="grid-column:1/-1"><h3>Your library is empty</h3><p>Blocks you save appear here, sorted into styles, image layouts, copy, interactivity and 3D.</p>${add}</div>`;
+    const btn = $("#emptyAdd");
+    if (btn) btn.addEventListener("click", () => openEditor(null));
+  }
+  function render() {
+    renderCats();
+    renderGrid();
+    renderBuilder();
+    if (!blocks.length && !loading) showEmpty();
+  }
+
+  /* ---------- events ---------- */
+  document.addEventListener("click", e => {
+    const c = e.target.closest("[data-cat]");
+    if (c) { cat = c.dataset.cat; confirmId = null; render(); return; }
+    const a = e.target.closest("[data-act]");
+    if (!a) return;
+    const id = a.dataset.id, b = blocks.find(x => x.id === id);
+    switch (a.dataset.act) {
+      case "pick":
+        if (!b) return;
+        if (b.cat === "base") picks.base = picks.base === id ? null : id;
+        else picks.items = picks.items.includes(id) ? picks.items.filter(x => x !== id) : [...picks.items, id];
+        save("picks", picks); render(); break;
+      case "unpick":
+        if (picks.base === id) picks.base = null;
+        picks.items = picks.items.filter(x => x !== id);
+        save("picks", picks); render(); break;
+      case "copy": if (b) copy(b.body, `Copied “${b.title}”`); break;
+      case "open": openId = openId === id ? null : id; renderGrid(); break;
+      case "edit": if (b && canWrite) openEditor(b); break;
+      case "del": if (canWrite) { confirmId = id; renderGrid(); } break;
+      case "del-no": confirmId = null; renderGrid(); break;
+      case "del-yes": remove(id); break;
+    }
+  });
+  $("#q").addEventListener("input", () => { confirmId = null; renderGrid(); if (!blocks.length) showEmpty(); });
+  let bizT;
+  $("#biz").addEventListener("input", () => {
+    clearTimeout(bizT);
+    bizT = setTimeout(() => { try { localStorage.setItem("ptl.biz", $("#biz").value); } catch (e) {} }, 400);
+    renderBuilder();
+  });
+  $("#copyAll").addEventListener("click", () => copy(assemble(), "Full prompt copied. Paste it into Claude."));
+  $("#clearPicks").addEventListener("click", () => { picks = { base: null, items: [] }; save("picks", picks); render(); });
+
+  /* ---------- editor ---------- */
+  const dlg = $("#editor");
+  $("#edCat").innerHTML = CATS.filter(c => c.id !== "all").map(c => `<option value="${c.id}">${esc(c.name)}</option>`).join("");
+  function openEditor(b) {
+    if (!tableReady) { toast("Set up the library table before saving blocks."); return; }
+    editingId = b ? b.id : null;
+    $("#edTitle").textContent = b ? "Edit block" : "New block";
+    $("#edCat").value = b ? b.cat : (cat !== "all" ? cat : "style");
+    $("#edName").value = b ? b.title : "";
+    $("#edUsed").value = b ? (b.used || "") : "";
+    $("#edTags").value = b ? (b.tags || []).join(", ") : "";
+    $("#edBody").value = b ? b.body : "";
+    $("#edErr").hidden = true;
+    $("#edSave").disabled = false;
+    dlg.showModal();
+    $("#edName").focus();
+  }
+  $("#newBtn").addEventListener("click", () => openEditor(null));
+  $("#edCancel").addEventListener("click", () => dlg.close());
+  $("#edForm").addEventListener("submit", async e => {
+    e.preventDefault();
+    const title = $("#edName").value.trim(), body = $("#edBody").value.trim();
+    const err = $("#edErr");
+    if (!title || !body) { err.textContent = "Add a name and the prompt text before saving."; err.hidden = false; return; }
+    if (!tableReady) { err.textContent = SETUP_MSG; err.hidden = false; return; }
+    const doc = {
+      cat: $("#edCat").value,
+      title,
+      body,
+      used: $("#edUsed").value.trim(),
+      tags: $("#edTags").value.split(",").map(t => t.trim()).filter(Boolean).slice(0, 12),
+      updated_at: new Date().toISOString()
+    };
+    if (!CAT[doc.cat] || doc.cat === "all") { err.textContent = "Choose a category."; err.hidden = false; return; }
+    $("#edSave").disabled = true;
+    try {
+      if (editingId) await TSDB.rest("prompt_blocks?id=eq." + encodeURIComponent(editingId), { method: "PATCH", body: doc, prefer: "return=representation" });
+      else await TSDB.rest("prompt_blocks", { method: "POST", body: doc, prefer: "return=representation" });
+      dlg.close();
+      toast(editingId ? "Block updated" : "Block saved to the library");
+      if (!editingId) cat = doc.cat;
+      editingId = null;
+      await loadBlocks();
+    } catch (x) {
+      err.textContent = missingTable(x) ? SETUP_MSG : "Couldn't save just now. Check your connection and try again.";
+      err.hidden = false;
+      $("#edSave").disabled = false;
+    }
+  });
+  async function remove(id) {
+    if (!canWrite || !tableReady) return;
+    try {
+      await TSDB.rest("prompt_blocks?id=eq." + encodeURIComponent(id), { method: "DELETE" });
+      confirmId = null;
+      picks.items = picks.items.filter(x => x !== id);
+      if (picks.base === id) picks.base = null;
+      if (openId === id) openId = null;
+      save("picks", picks);
+      toast("Block deleted");
+      await loadBlocks();
+    } catch (x) { toast(missingTable(x) ? SETUP_MSG : "Couldn't delete it. Try again."); }
+  }
+
+  /* ---------- data ---------- */
+  const status = $("#status");
+  function setStatus(t, tone) { status.textContent = t; status.dataset.tone = tone || ""; status.hidden = !t; }
+  function mapRow(row) {
+    return {
+      id: row.id,
+      cat: row.cat,
+      title: row.title,
+      body: row.body,
+      used: row.used || "",
+      tags: Array.isArray(row.tags) ? row.tags : []
+    };
+  }
+  async function loadBlocks() {
+    if (loading) return;
+    loading = true;
+    const quiet = blocks.length > 0;
+    if (!quiet) setStatus("Loading your library…");
+    try {
+      const rows = await TSDB.rest("prompt_blocks?select=id,cat,title,body,used,tags&order=title.asc");
+      tableReady = true;
+      canWrite = true;
+      $("#newBtn").disabled = false;
+      blocks = (rows || []).map(mapRow).filter(b => b.id && b.title && b.body && CAT[b.cat] && b.cat !== "all");
+      const ids = new Set(blocks.map(b => b.id));
+      picks.items = picks.items.filter(id => ids.has(id));
+      if (picks.base && !ids.has(picks.base)) picks.base = null;
+      save("picks", picks);
+      setStatus("");
+      loading = false;
+      render();
+    } catch (err) {
+      if (missingTable(err)) {
+        tableReady = false;
+        canWrite = false;
+        $("#newBtn").disabled = true;
+        blocks = [];
+        setStatus(SETUP_MSG, "warn");
+        loading = false;
+        render();
+      } else if (!quiet) {
+        setStatus("Couldn't load the library. Check your connection and try again.", "warn");
+      }
+    } finally { loading = false; }
+  }
+
+  /* ---------- sign-in ---------- */
+  function showApp(on) {
+    $("#app").hidden = !on;
+    $("#searchWrap").hidden = !on;
+    $("#newBtn").hidden = !on;
+    $("#adminLink").hidden = !on;
+    $("#pwBtn").hidden = !on;
+    $("#signOut").hidden = !on;
+    $("#who").hidden = !on;
+    $("#loginView").hidden = on;
+  }
+  function signedOut(message) {
+    canWrite = false;
+    tableReady = false;
+    blocks = [];
+    if (dlg.open) dlg.close();
+    showApp(false);
+    const err = $("#loginErr");
+    if (message) { err.textContent = message; err.hidden = false; }
+    else err.hidden = true;
+  }
+  async function enter() {
+    let admin = false;
+    try { admin = !!(await TSDB.rest("rpc/is_admin", { method: "POST", body: {} })); } catch (e) {}
+    if (!admin) {
+      TSDB.signOut();
+      signedOut("This account doesn't have access.");
+      return;
+    }
+    const email = (TSDB.session() && TSDB.session().email) || "";
+    $("#who").textContent = "Signed in as " + adminLabel(email) + (email ? " · " + email : "");
+    $("#loginErr").hidden = true;
+    showApp(true);
+    await loadBlocks();
+  }
+  $("#showPass").addEventListener("click", () => {
+    const input = $("#l-pass"), show = input.type === "password";
+    input.type = show ? "text" : "password";
+    const btn = $("#showPass");
+    btn.textContent = show ? "Hide" : "Show";
+    btn.setAttribute("aria-pressed", String(show));
+    btn.setAttribute("aria-label", show ? "Hide password" : "Show password");
+  });
+  $("#signOut").addEventListener("click", () => { TSDB.signOut(); signedOut(); });
+  $("#pwBtn").addEventListener("click", () => { $("#pwForm").reset(); $("#pwMsg").textContent = ""; $("#pwMsg").className = "pw-msg"; $("#pwDlg").showModal(); $("#pwNew").focus(); });
+  $("#pwCancel").addEventListener("click", () => $("#pwDlg").close());
+  $("#pwForm").addEventListener("submit", async e => {
+    e.preventDefault();
+    const msg = $("#pwMsg"), a = $("#pwNew").value, b = $("#pwAgain").value;
+    msg.className = "pw-msg bad";
+    if (a.length < 8) { msg.textContent = "Use at least 8 characters."; return; }
+    if (a !== b) { msg.textContent = "The two passwords don't match."; return; }
+    $("#pwSave").disabled = true;
+    msg.className = "pw-msg";
+    msg.textContent = "Saving…";
+    try {
+      await TSDB.changePassword(a);
+      msg.textContent = "Password changed. Use it next time you sign in.";
+      $("#pwForm").reset();
+      setTimeout(() => $("#pwDlg").close(), 1400);
+    } catch (ex) {
+      msg.className = "pw-msg bad";
+      msg.textContent = ex.message;
+    } finally { $("#pwSave").disabled = false; }
+  });
+  $("#loginView").addEventListener("submit", async e => {
+    e.preventDefault();
+    const err = $("#loginErr"), btn = e.target.querySelector("[type=submit]");
+    err.hidden = true;
+    btn.disabled = true;
+    try {
+      await TSDB.signIn($("#l-email").value.trim(), $("#l-pass").value);
+      $("#l-pass").value = "";
+      await enter();
+    } catch (ex) {
+      err.textContent = ex.message === "Invalid login credentials" ? "That email and password don't match." : ex.message;
+      err.hidden = false;
+    } finally { btn.disabled = false; }
+  });
+
+  render();
+  if (!TSDB.ready()) {
+    $("#loginView").hidden = false;
+    $("#loginView").innerHTML = `<h2>Database not connected</h2><p>Paste your Supabase Project URL and anon key into supabase.js, then reload this page.</p>`;
+  } else if (TSDB.session()) {
+    const email = TSDB.session().email || "";
+    $("#who").textContent = "Signed in as " + adminLabel(email) + (email ? " · " + email : "");
+    showApp(true);
+    $("#newBtn").disabled = true;
+    enter();
+  } else signedOut();
+
+  document.addEventListener("visibilitychange", () => {
+    if (!document.hidden && TSDB.session() && !$("#app").hidden && !dlg.open && !confirmId) loadBlocks();
+  });
+})();
+</script>
+</body>
+</html>
