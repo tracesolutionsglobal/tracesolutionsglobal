@@ -1,0 +1,128 @@
+{
+ "name": "Christmas outreach 2026",
+ "owner_agent": "Black Widow (finds) + Spider-Man (sends)",
+ "runs": "Every day 10:37 AM Colombo, 14–31 Dec 2026 (no run on 25 Dec)",
+ "sender": "Trace Solutions Global <sales@tracesolutionsglobal.com>",
+ "reply_to": "sales@tracesolutionsglobal.com",
+ "send_via": "Resend (domain tracesolutionsglobal.com)",
+ "daily_target": {
+  "leads": "10-15",
+  "max_emails": 15
+ },
+ "cities": [
+  "Colombo",
+  "Gampaha",
+  "Negombo",
+  "Kandy",
+  "Kurunegala",
+  "Galle",
+  "Matara",
+  "Jaffna",
+  "Anuradhapura",
+  "Ratnapura",
+  "Badulla",
+  "Batticaloa",
+  "Trincomalee",
+  "Nuwara Eliya",
+  "Kalutara",
+  "Panadura",
+  "Moratuwa",
+  "Nugegoda",
+  "Maharagama",
+  "Kegalle"
+ ],
+ "price_text": "Christmas price: Rs. 35,000 for a business website (our normal price is Rs. 65,000).",
+ "price_note": "Normal price Rs. 65,000 shown crossed out, Christmas price Rs. 35,000 (owner, 14 Dec 2026). In the HTML email use price_html exactly; in the plain-text version use price_plain.",
+ "usual_price_text": "A business website usually costs Rs. 150,000 or more.",
+ "offer_ends": "2026-12-31",
+ "niches": [
+  {
+   "date": "2026-12-14",
+   "niche": "Gyms & fitness centres",
+   "search": "gym"
+  },
+  {
+   "date": "2026-12-15",
+   "niche": "Bakeries & cake shops",
+   "search": "bakery"
+  },
+  {
+   "date": "2026-12-16",
+   "niche": "Salons & barbers",
+   "search": "salon"
+  },
+  {
+   "date": "2026-12-17",
+   "niche": "Tyre shops",
+   "search": "tyre shop"
+  },
+  {
+   "date": "2026-12-18",
+   "niche": "Restaurants & cafés",
+   "search": "restaurant"
+  },
+  {
+   "date": "2026-12-19",
+   "niche": "Dental clinics",
+   "search": "dental clinic"
+  },
+  {
+   "date": "2026-12-20",
+   "niche": "Tuition classes & institutes",
+   "search": "tuition class"
+  },
+  {
+   "date": "2026-12-21",
+   "niche": "Guest houses & small hotels",
+   "search": "guest house"
+  },
+  {
+   "date": "2026-12-22",
+   "niche": "Car rentals & tour operators",
+   "search": "car rental"
+  },
+  {
+   "date": "2026-12-23",
+   "niche": "Hardware stores",
+   "search": "hardware store"
+  },
+  {
+   "date": "2026-12-24",
+   "niche": "Photography studios",
+   "search": "photography studio"
+  },
+  {
+   "date": "2026-12-26",
+   "niche": "Garages & auto repair",
+   "search": "auto repair garage"
+  },
+  {
+   "date": "2026-12-27",
+   "niche": "Clothing boutiques",
+   "search": "clothing boutique"
+  },
+  {
+   "date": "2026-12-28",
+   "niche": "Pharmacies",
+   "search": "pharmacy"
+  },
+  {
+   "date": "2026-12-29",
+   "niche": "Spas & wellness centres",
+   "search": "spa"
+  },
+  {
+   "date": "2026-12-30",
+   "niche": "Florists & event decorators",
+   "search": "florist"
+  },
+  {
+   "date": "2026-12-31",
+   "niche": "Pet shops & vet clinics",
+   "search": "pet shop"
+  }
+ ],
+ "days": [],
+ "price_html": "<p style=\"font-size:18px;margin:16px 0\">Our normal price: <s style=\"color:#888\">Rs. 65,000</s><br><b style=\"font-size:24px;color:#158A49\">Christmas price: Rs. 35,000</b></p>",
+ "price_plain": "Our normal price: Rs. 65,000. Christmas price: Rs. 35,000."
+}

@@ -106,6 +106,60 @@ Then write the **TRACE weekly brief** to `data/trace.json` → `brief` and send 
 leads found, enquiries planned, drafts waiting to send, concepts waiting for review, posts planned, best post,
 ads, problems, and the 3 things the owner should do this week.
 
+## Christmas outreach 2026 (Black Widow finds, Spider-Man sends) — daily, 14–31 Dec
+
+Settings and the niche for each day: `marketing/data/xmas-campaign.json`. One niche per day across the whole
+country (rotate the cities in the file, 2–4 cities a day, different ones each day). No run on 25 Dec.
+
+1. **Find (Black Widow).** Google Maps search through Firecrawl Alexandria: provider `firecrawl-maps`,
+   capability `businesses/search`, options `{query: "<search> in <city>", country: "lk", limit: 20,
+   include_opening_hours: false}`; page with `next_cursor`. Keep `business_status: operational` places whose
+   `website` is empty or only a Facebook/Instagram link. Skip any already in `saved_leads` (same place name + area,
+   or same phone).
+2. **Double-check on Google.** `firecrawl_search` for `"<business name>" <city>`: if the business has its own
+   website (its own domain, not Facebook, Instagram, directories or booking sites), it is not a lead.
+3. **Find a public business email.** From the Google results, its Facebook page (About), Instagram bio or a
+   directory listing. Business addresses only (info@, the shop's Gmail on its own page). Never guess an address.
+   Leads with no email still go in the lead sheet (status 'New', notes "No email: call or WhatsApp
+   <phone>"), so the owner can call them.
+4. **Save** every lead in `saved_leads`: name, sector = the day's niche, category, address, area = city,
+   phone, email, website_status 'No website listed', found_by 'TRACE · Black Widow', source 'TRACE xmas-2026',
+   osm_url = the maps_url, latitude/longitude, status 'New'. Add one `lead_searches` row per city searched.
+5. **Send (Spider-Man)** only if `price_text` in the campaign file is set. Up to 15 emails a day, one per business,
+   never twice to the same address (check `saved_leads` notes and the campaign file's `days`), never to a
+   'Do not contact' lead. Resend `send-email`: from `Trace Solutions Global <sales@tracesolutionsglobal.com>`,
+   replyTo `["sales@tracesolutionsglobal.com"]`, plain `text` plus simple `html`, tags
+   `[{name:"campaign",value:"xmas-2026"},{name:"niche",value:<niche slug>}]`, idempotencyKey
+   `xmas-2026-<place_id>`. Then set the lead to status 'Contacted', `last_contacted` = today,
+   `next_follow_up` = +5 days, notes += "Christmas email sent <date> (Resend id)".
+   If `price_text` is null: send nothing, set status 'Email ready', and tell the owner the price is missing.
+6. **The email** (short, friendly, in English, written for that business):
+   - Subject: `A website for <Business name> this Christmas`
+   - Hello <Business name> team. We found you on Google Maps (mention their area and what they do) but couldn't
+     find a website for you.
+   - One or two concrete things a website would do for that kind of business (e.g. gym: class times, membership
+     enquiries on WhatsApp; bakery: cake menu and orders; tyre shop: sizes and prices, directions).
+   - The Christmas offer, exactly as in the campaign file: in the HTML version paste `price_html` (normal price
+     Rs. 65,000 crossed out, Christmas price Rs. 35,000 big and green); in the plain-text version use `price_plain`.
+     Then `usual_price_text` ("A business website usually costs Rs. 150,000 or more."). Say the Christmas price
+     ends on 31 December 2026.
+   - "Reply to this email and we'll make a free demo website for <Business name>, so you can see it before you
+     pay anything." (Do NOT say a demo already exists.)
+   - "Or tell us exactly what you want at https://tracesolutionsglobal.com/build.html and place your order there."
+     Mention https://tracesolutionsglobal.com and WhatsApp +94 76 831 0321.
+   - Sign: Trace Solutions Global team · sales@tracesolutionsglobal.com · tracesolutionsglobal.com · Sri Lanka.
+   - Last line: "Not interested? Just reply 'no thanks' and we won't email you again."
+   - No invented reviews, client numbers, results or awards. Never sign with an Avenger's name.
+7. **Replies.** The owner reads replies at sales@. When he says a lead replied, Iron Man makes their demo.
+   A lead who says no → 'Do not contact'.
+8. **Record** in the campaign file's `days`: `{date, niche, cities, found, no_website, with_email, emailed,
+   skipped_have_website}` (counts only, no names or emails: the repo is public). Update `trace.json` agents
+   `dilini` and `kasun` and `pipeline`, add log lines (who: "Black Widow" and "Spider-Man"), commit, push.
+9. On or after 1 Jan 2027: disable the campaign task, re-enable "TRACE — Black Widow, Researcher (weekly leads)"
+   and stop.
+
+Spider-Man's Tuesday/Friday draft run skips leads with source 'TRACE xmas-2026' during the campaign.
+
 ## Rules for every TRACE agent
 
 - Never send an email, never spend money, never change ad budgets/campaigns, never delete posts, rows or files.
