@@ -40,6 +40,11 @@ p{margin:0}
   linear-gradient(rgba(255,255,255,.045) 1px,transparent 1px) 0 0/34px 34px,
   linear-gradient(90deg,rgba(255,255,255,.045) 1px,transparent 1px) 0 0/34px 34px,
   var(--navy);color:#fff;border-bottom:1px solid #0B3A40}
+.logobar{display:flex;align-items:center;gap:1rem;flex-wrap:wrap;padding-bottom:1.1rem;margin-bottom:1.3rem;border-bottom:1px solid rgba(159,217,182,.16)}
+.logobar img{display:block;height:30px;width:auto}
+.logobar span{font-family:var(--f-mono);font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:#7FA8AB;padding-left:1rem;border-left:1px solid rgba(255,255,255,.2)}
+.logobar .tracelink{margin-left:auto;color:#9FD9B6;font-weight:700;font-size:.85rem}
+@media (max-width:680px){.logobar img{height:22px}.logobar span{display:none}}
 .hero .kicker{color:#FB7250}.hero .kicker::before{background:#FB7250}
 .hero h1{font-family:var(--f-display);font-weight:400;font-size:clamp(2.1rem,4.6vw,3.3rem);margin:.6rem 0 .5rem;color:#fff}
 .hero h1 em{font-style:italic;color:var(--green-bright)}
@@ -207,6 +212,7 @@ footer{color:var(--ink-3);font-size:.8rem;padding:2rem 0 3rem}
 <main id="app" hidden>
   <header class="hero">
     <div class="wrap">
+      <div class="logobar"><a href="/" aria-label="Trace Solutions Global home"><img src="/assets/logo/wordmark-light.png" alt="Trace Solutions Global" width="260" height="30"></a><span>Marketing command centre</span><a class="tracelink" href="/trace/">TRACE command centre ↗</a></div>
       <div class="kicker">TRACE · one intelligence for Trace Solutions Global</div>
       <h1>Twelve teammates. <em>Three brands.</em> One TRACE.</h1>
       <p class="lede">Six teammates plan, make and post content for Trace Solutions Global, Trace Street Clothing and Bake Away (two posting days, then a rest day, at about 7 PM Colombo time). Six more find leads, plan enquiries, draft sales emails, build website concepts, watch the systems and guard the rules. You approve anything that goes out or costs money.</p>

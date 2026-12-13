@@ -120,6 +120,13 @@ tr:last-child td{border-bottom:0}
 }
 @media (min-width:981px){.grp{display:none}}
 @media (prefers-reduced-motion:no-preference){.flow{stroke-dasharray:6 8;animation:dash 1.6s linear infinite}@keyframes dash{to{stroke-dashoffset:-28}}}
+.wordmark{display:block;height:25px;width:auto}
+.brand .sep{width:1px;height:30px;background:rgba(255,255,255,.22)}
+.core{width:320px!important;height:320px!important;background:radial-gradient(circle at 50% 38%,#0B3A40,#012228 70%)!important;box-shadow:0 0 0 10px rgba(45,190,108,.08),0 0 60px rgba(45,190,108,.25),0 30px 60px -30px rgba(1,34,40,.6)!important}
+.core .face{width:150px;height:150px;margin:-.6rem 0 -.4rem}
+.core .t{font-size:2.2rem!important;letter-spacing:.22em!important}
+.core .s{color:#FB7250!important}
+@media (max-width:980px){.core{width:100%!important;height:auto!important}.wordmark{height:20px}}
 </style>
 </head>
 <body>
@@ -132,7 +139,7 @@ tr:last-child td{border-bottom:0}
 
 <div id="app" hidden>
   <header class="top"><div class="wrap">
-    <div class="brand"><div class="logo" aria-hidden="true">T</div><div><b>TRACE</b><span>Command centre · Trace Solutions Global</span></div></div>
+    <div class="brand"><a href="/" aria-label="Trace Solutions Global home"><img class="wordmark" src="/assets/logo/wordmark-light.png" alt="Trace Solutions Global" width="216" height="25"></a><span class="sep" aria-hidden="true"></span><div><b>TRACE</b><span>Command centre</span></div></div>
     <nav class="nav" aria-label="TRACE links">
       <a href="/admin.html">Admin</a><a href="/marketing/">Marketing team</a><a href="/developer.html">Developer</a><a href="/">Website</a>
     </nav>
@@ -285,7 +292,7 @@ tr:last-child td{border-bottom:0}
     $("#hub").innerHTML = `<svg class="links" aria-hidden="true">${lines}</svg>
       <span class="side" style="left:16px;background:var(--mkt)">MARKETING</span><span class="side" style="right:16px;background:var(--biz)">BUSINESS</span>
       <div class="core" role="img" aria-label="TRACE, the master agent">
-        <div class="t">TRACE</div><div class="s">MASTER AGENT</div>
+        <img class="face" src="/assets/trace-face.svg" alt="" width="150" height="150"><div class="t">TRACE</div><div class="s">MASTER AGENT · ONLINE</div>
         <div class="c"><b>${working}</b> of 12 Avengers working<br><b>${up}</b> posts queued · <b>${leads ?? "–"}</b> leads</div>
       </div>
       <div class="grp">MARKETING</div>

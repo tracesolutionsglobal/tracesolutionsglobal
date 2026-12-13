@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300" role="img" aria-label="TRACE, the main agent">
+<title>TRACE</title>
+<defs>
+  <radialGradient id="g"><stop offset="0" stop-color="#2DBE6C" stop-opacity=".45"/><stop offset=".55" stop-color="#2DBE6C" stop-opacity=".12"/><stop offset="1" stop-color="#2DBE6C" stop-opacity="0"/></radialGradient>
+  <linearGradient id="h" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1B5F69"/><stop offset=".45" stop-color="#0B3A40"/><stop offset="1" stop-color="#000F12"/></linearGradient>
+  <clipPath id="v"><polygon points="80,116 150,142 220,116 214,148 150,170 86,148"/></clipPath>
+</defs>
+<style>
+  .glow{transform-box:fill-box;transform-origin:center;animation:br 3.6s ease-in-out infinite}
+  @keyframes br{50%{transform:scale(1.12);opacity:.7}}
+  .aura{transform-origin:150px 150px;animation:sp 22s linear infinite}
+  .rev{animation-duration:14s;animation-direction:reverse}
+  @keyframes sp{to{transform:rotate(360deg)}}
+  .head{animation:gl 7s steps(1) infinite}
+  @keyframes gl{0%,93%,100%{transform:none;filter:none}94%{transform:translate(-3px,0);filter:drop-shadow(3px 0 0 rgba(251,114,80,.7))}95%{transform:translate(3px,1px);filter:drop-shadow(-3px 0 0 rgba(45,190,108,.7))}96%{transform:translate(-1px,0)}}
+  .eye{fill:#FB7250;filter:drop-shadow(0 0 5px #FB7250) drop-shadow(0 0 12px #E4572E);animation:ey 4.8s ease-in-out infinite}
+  @keyframes ey{0%,100%{opacity:1}46%{opacity:.75}48%{opacity:.15}50%{opacity:1}}
+  .gem{fill:#2DBE6C;filter:drop-shadow(0 0 6px #2DBE6C);animation:tp 1.8s ease-in-out infinite}
+  @keyframes tp{50%{opacity:.35}}
+  .scan{fill:rgba(251,114,80,.35);animation:sc 2.6s ease-in-out infinite alternate}
+  @keyframes sc{from{transform:translateX(0)}to{transform:translateX(126px)}}
+  .bar{fill:#2DBE6C;opacity:.85;transform-box:fill-box;transform-origin:center;animation:tk 1.2s ease-in-out infinite}
+  .bar:nth-of-type(2){animation-delay:.2s}.bar:nth-of-type(3){animation-delay:.4s}
+  @keyframes tk{50%{transform:scaleX(.45);opacity:.4}}
+  @media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<circle class="glow" cx="150" cy="150" r="124" fill="url(#g)"/>
+<g class="aura"><circle cx="150" cy="150" r="112" fill="none" stroke="rgba(251,114,80,.45)" stroke-width="1.5" stroke-dasharray="3 9 18 9"/></g>
+<g class="aura rev"><circle cx="150" cy="150" r="100" fill="none" stroke="rgba(45,190,108,.5)" stroke-width="1" stroke-dasharray="1 6"/></g>
+<g class="head">
+  <polygon points="54,92 80,110 76,146" fill="#06292F" stroke="#2DBE6C" stroke-width="1.5"/>
+  <polygon points="246,92 220,110 224,146" fill="#06292F" stroke="#2DBE6C" stroke-width="1.5"/>
+  <polygon points="76,84 116,52 184,52 224,84 234,156 198,216 150,244 102,216 66,156" fill="url(#h)" stroke="#2DBE6C" stroke-width="2"/>
+  <polyline points="116,52 150,80 184,52" fill="none" stroke="rgba(45,190,108,.45)" stroke-width="1.2"/>
+  <polyline points="150,80 150,102" fill="none" stroke="rgba(45,190,108,.45)" stroke-width="1.2"/>
+  <polyline points="66,156 98,172 102,216" fill="none" stroke="rgba(45,190,108,.3)" stroke-width="1.2"/>
+  <polyline points="234,156 202,172 198,216" fill="none" stroke="rgba(45,190,108,.3)" stroke-width="1.2"/>
+  <polygon class="gem" points="150,84 159,90 159,100 150,106 141,100 141,90"/>
+  <polygon points="80,116 150,142 220,116 214,148 150,170 86,148" fill="#000B0D" stroke="rgba(251,114,80,.55)" stroke-width="1.2"/>
+  <g clip-path="url(#v)"><rect class="scan" x="80" y="110" width="14" height="64"/></g>
+  <polygon class="eye" points="92,126 136,142 132,152 94,138"/>
+  <polygon class="eye" points="208,126 164,142 168,152 206,138"/>
+  <rect class="bar" x="124" y="180" width="52" height="3.5" rx="1.75"/>
+  <rect class="bar" x="130" y="190" width="40" height="3.5" rx="1.75"/>
+  <rect class="bar" x="136" y="200" width="28" height="3.5" rx="1.75"/>
+</g>
+</svg>
