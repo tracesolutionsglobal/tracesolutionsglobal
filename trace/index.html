@@ -75,6 +75,9 @@ section{margin:1.6rem 0}
 .node .nm{font-weight:800;font-size:.9rem;line-height:1.1}
 .node .rl{font-family:var(--m);font-size:.62rem;letter-spacing:.06em;text-transform:uppercase;color:var(--ink-3)}
 .node .wk{font-size:.74rem;color:var(--ink-2);margin-top:.35rem;line-height:1.35;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.node .todo{list-style:none;margin:.35rem 0 0;padding:0}
+.node .todo li{position:relative;padding-left:.85rem;font-size:.72rem;font-weight:700;color:var(--ink);line-height:1.3;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.node .todo li::before{content:"";position:absolute;left:0;top:.42em;width:6px;height:6px;border-radius:50%;background:var(--green)}
 .node .st{display:flex;justify-content:space-between;align-items:center;margin-top:.4rem;font-size:.68rem;color:var(--ink-3)}
 .pill{display:inline-flex;align-items:center;gap:.3rem;font-size:.68rem;font-weight:700;padding:.12rem .45rem;border-radius:999px}
 .pill::before{content:"";width:7px;height:7px;border-radius:50%;background:currentColor}
@@ -268,12 +271,34 @@ tr:last-child td{border-bottom:0}
       }
     }
   }
+  function todo(id){
+    const {plan} = S; const today = iso(colombo()); const q = (plan && plan.queue) || [];
+    const brand = b => (plan.brands.find(x=>x.id===b)||{name:b}).name;
+    const nx = AG[id].sch ? nextTxt(nextRun(AG[id].sch)).replace(/,.*/,"") : "";
+    const at = "";
+    switch(id){
+      case "maya": return `Plan the next two weeks of posts${at}`;
+      case "kavi": { const n = q.filter(p=>p.status==="needs_image" && p.date>=today).sort((a,b)=>a.date<b.date?-1:1); return n.length ? `Make ${n.length} image${n.length>1?"s":""} (first due ${nice(n[0].date)})` : "Waiting for new posts to design"; }
+      case "nila": { const p = q.filter(p=>p.date>=today && p.status==="ready").sort((a,b)=>a.date<b.date?-1:1)[0]; return p ? `Post "${p.title}" for ${brand(p.brand)}` : "Waiting for a post to be ready"; }
+      case "ravi": return `Send the weekly ads report${at}`;
+      case "isuri": return `Send weekly reach and followers${at}`;
+      case "tara": return "Waiting for your next video for Reels";
+      case "dilini": return `Find new local businesses for leads${at}`;
+      case "arjun": return `Plan replies to new website enquiries${at}`;
+      case "kasun": return `Draft sales emails for new leads${at}`;
+      case "sahan": return `Build a website concept for a top lead${at}`;
+      case "oshan": return `Check the website and every job${at}`;
+      case "gaya": return `Audit the week and write the brief${at}`;
+      default: return nx ? `Next run${at}` : "";
+    }
+  }
   const PILL = {ok:["p-ok","Working"], wait:["p-wait","Waiting"], warn:["p-warn","Needs you"], bad:["p-bad","Problem"]};
 
   function nodeHTML(m){
     const a = AG[m.id], w = work(m.id), [cls,lbl] = PILL[w.st];
     return `<button class="node" type="button" data-id="${m.id}" aria-pressed="${pick===m.id}" style="border-color:${a.grp==="mkt"?"var(--mkt)":"var(--biz)"}">
       <div class="hd"><div class="av" style="background:${a.col}">${esc(a.av)}</div><div><div class="nm">${esc(m.name)}</div><div class="rl">${esc(m.role)}</div></div></div>
+      <ul class="todo"><li title="${esc(todo(m.id))}">${esc(todo(m.id))}</li></ul>
       <div class="wk">${esc(w.txt)}</div>
       <div class="st"><span class="pill ${cls}">${lbl}</span><span>${esc(nextTxt(nextRun(a.sch)).replace(/,.*/,""))}</span></div></button>`;
   }
