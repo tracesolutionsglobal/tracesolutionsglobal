@@ -349,6 +349,7 @@ body.agent .btn-primary{background:#2a2a2a;color:#f4f4f4}
       <button type="button" data-tab="projects" aria-pressed="true">Projects</button>
       <button type="button" data-tab="concepts" data-admin-only aria-pressed="false">Concepts</button>
       <button type="button" data-tab="reviews" data-admin-only aria-pressed="false">Reviews</button>
+      <button type="button" data-tab="marketing" data-admin-only aria-pressed="false">Marketing team</button>
       <button type="button" data-tab="calendar" data-admin-only aria-pressed="false">Content calendar</button>
       <button type="button" data-tab="finder" aria-pressed="false">Lead finder</button>
       <button type="button" data-tab="tracker" aria-pressed="false">Lead sheet</button>
@@ -387,6 +388,15 @@ body.agent .btn-primary{background:#2a2a2a;color:#f4f4f4}
   </div>
   <div class="rev-list" id="revList"></div>
   <footer>Reviews show on the homepage as soon as customers post them. Hidden reviews stay here but don't appear on the site.</footer>
+</main>
+
+<main class="wrap" id="marketingView" hidden>
+  <div class="admin-head" style="margin-top:1.4rem;display:flex;justify-content:space-between;align-items:end;gap:1rem;flex-wrap:wrap">
+    <div><h2>Marketing team</h2>
+    <p style="color:var(--ink-2);max-width:62ch">Maya, Kavi, Nila, Ravi, Isuri and Tara plan, make and post content for Trace Solutions Global, Trace Street Clothing and Bake Away: two posting days, then one rest day. Only admins can see this page.</p></div>
+    <a class="btn btn-ghost" href="marketing/" target="_blank" rel="noopener" style="text-decoration:none">Open full page ↗</a>
+  </div>
+  <iframe id="marketingFrame" data-src="marketing/" title="Marketing team dashboard" style="width:100%;min-height:85vh;border:1px solid var(--line);border-radius:12px;background:#FCFBF6;margin-top:1rem"></iframe>
 </main>
 
 <main class="wrap" id="calendarView" hidden>
@@ -1198,6 +1208,8 @@ body.agent .btn-primary{background:#2a2a2a;color:#f4f4f4}
     $("#conceptsView").hidden = t !== "concepts";
     $("#reviewsView").hidden = t !== "reviews";
     $("#calendarView").hidden = t !== "calendar";
+    $("#marketingView").hidden = t !== "marketing";
+    if (t === "marketing") { const f = $("#marketingFrame"); if (!f.src) f.src = f.dataset.src; }
     $("#finderView").hidden = t !== "finder";
     $("#trackerView").hidden = t !== "tracker";
     $("#newBtn").hidden = role !== "admin" || t !== "projects";
@@ -1267,7 +1279,7 @@ body.agent .btn-primary{background:#2a2a2a;color:#f4f4f4}
   function signOut(){
     TSDB.signOut(); clearInterval(timer); timer = null; canWrite = false; loaded = false; projects = []; reviews = []; role = "";
     document.body.classList.remove("agent");
-    $("#projectsView").hidden = true; $("#conceptsView").hidden = true; $("#reviewsView").hidden = true; $("#calendarView").hidden = true; $("#finderView").hidden = true; $("#trackerView").hidden = true;
+    $("#projectsView").hidden = true; $("#conceptsView").hidden = true; $("#reviewsView").hidden = true; $("#calendarView").hidden = true; $("#marketingView").hidden = true; $("#finderView").hidden = true; $("#trackerView").hidden = true;
     if (window.TSLeadFinder) TSLeadFinder.reset();
     if (window.TSLeadSheet) TSLeadSheet.reset();
     $("#tabs").hidden = true; $("#signOut").hidden = true; $("#pwBtn").hidden = true; $("#newBtn").hidden = true;

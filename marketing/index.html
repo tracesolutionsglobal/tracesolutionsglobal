@@ -1,0 +1,356 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<title>Marketing team · Trace Solutions Global</title>
+<link rel="icon" href="/favicon-192.png" type="image/png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=JetBrains+Mono:wght@500&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap">
+<style>
+:root{
+  --navy:#012228; --navy-2:#0B3A40; --ink:#012228; --ink-2:#4A5D60; --ink-3:#7C8B8D;
+  --green:#158A49; --green-deep:#0C5A31; --green-bright:#2DBE6C; --mint:#CDEFD9; --mint-soft:#EAF7EF;
+  --coral:#E4572E; --coral-soft:#FFE6DD; --amber:#B7791F; --amber-soft:#FCF0D9;
+  --paper:#FCFBF6; --white:#FFFFFF; --line:#E4E7E1;
+  --f-body:"Plus Jakarta Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --f-display:"DM Serif Display",Georgia,serif;
+  --f-mono:"JetBrains Mono",ui-monospace,Menlo,monospace;
+  --r:16px; --shadow:0 18px 40px -24px rgba(1,34,40,.35);
+}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--f-body);font-size:15px;line-height:1.5;-webkit-font-smoothing:antialiased}
+a{color:var(--green);text-decoration:none}
+a:hover{text-decoration:underline}
+h1,h2,h3{margin:0;line-height:1.15;letter-spacing:-.02em}
+p{margin:0}
+.wrap{max-width:1240px;margin:0 auto;padding:0 clamp(16px,3vw,32px)}
+.mono{font-family:var(--f-mono);font-size:.72rem;letter-spacing:.08em;text-transform:uppercase}
+.kicker{display:flex;align-items:center;gap:.6rem;color:var(--coral);font-family:var(--f-mono);font-size:.74rem;letter-spacing:.14em;text-transform:uppercase}
+.kicker::before{content:"";width:28px;height:2px;background:var(--coral)}
+
+/* hero */
+.hero{position:relative;overflow:hidden;padding:2.4rem 0 1.6rem}
+.hero::after{content:"";position:absolute;right:-180px;top:-220px;width:520px;height:520px;border-radius:50%;background:var(--mint);z-index:-1}
+.hero h1{font-family:var(--f-display);font-weight:400;font-size:clamp(2.1rem,4.6vw,3.3rem);margin:.6rem 0 .5rem}
+.hero h1 em{font-style:italic;color:var(--green)}
+.hero p.lede{color:var(--ink-2);max-width:62ch}
+
+/* stat strip */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:1.4rem 0 .4rem}
+.stat{background:var(--white);border:1px solid var(--line);border-radius:var(--r);padding:1rem 1.1rem}
+.stat b{display:block;font-size:1.55rem;font-weight:800;letter-spacing:-.02em}
+.stat span{color:var(--ink-2);font-size:.86rem}
+.stat.today{background:var(--navy);border-color:var(--navy);color:#fff}
+.stat.today span{color:#9FD9B6}
+.stat.today.rest{background:var(--white);color:var(--ink)}
+.stat.today.rest span{color:var(--ink-2)}
+
+section{margin:2.4rem 0}
+.sec-head{display:flex;align-items:end;justify-content:space-between;gap:1rem;margin-bottom:1rem;flex-wrap:wrap}
+.sec-head h2{font-size:1.45rem;font-weight:800}
+.sec-head p{color:var(--ink-2);font-size:.92rem;max-width:60ch}
+
+/* team */
+.team{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.member{background:var(--white);border:1px solid var(--line);border-radius:var(--r);padding:1.1rem 1.2rem 1.2rem;display:grid;gap:.55rem;align-content:start;box-shadow:var(--shadow)}
+.member .who{display:flex;gap:.8rem;align-items:center}
+.avatar{width:46px;height:46px;border-radius:14px;display:grid;place-items:center;font-weight:800;font-size:1.15rem;color:#fff;flex:none}
+.member h3{font-size:1.08rem}
+.member .role{color:var(--green);font-weight:700;font-size:.82rem}
+.member p{color:var(--ink-2);font-size:.9rem}
+.member .when{display:inline-flex;align-items:center;gap:.4rem;font-size:.78rem;font-weight:600;color:var(--navy);background:var(--mint-soft);border-radius:999px;padding:.25rem .7rem;justify-self:start}
+
+/* how it works */
+.flow{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;counter-reset:s}
+.step{position:relative;background:var(--white);border:1px solid var(--line);border-radius:var(--r);padding:1rem 1.1rem 1.1rem}
+.step::before{counter-increment:s;content:counter(s);display:grid;place-items:center;width:30px;height:30px;border-radius:50%;background:var(--coral);color:#fff;font-weight:800;font-size:.9rem;margin-bottom:.55rem}
+.step h3{font-size:1rem;margin-bottom:.3rem}
+.step p{color:var(--ink-2);font-size:.88rem}
+
+/* rhythm */
+.rhythm{display:grid;grid-template-columns:repeat(14,1fr);gap:6px}
+.day{background:var(--white);border:1px solid var(--line);border-radius:12px;padding:.55rem .35rem .6rem;text-align:center;min-height:96px;display:grid;align-content:start;gap:.3rem}
+.day .d{font-weight:800;font-size:1.05rem}
+.day .w{font-size:.7rem;color:var(--ink-3);text-transform:uppercase;letter-spacing:.06em}
+.day .dots{display:flex;gap:4px;justify-content:center;flex-wrap:wrap}
+.dot{width:10px;height:10px;border-radius:50%}
+.day.rest{background:transparent;border-style:dashed}
+.day.rest .lbl{font-size:.68rem;color:var(--ink-3)}
+.day.today{outline:2px solid var(--coral);outline-offset:1px}
+.legend{display:flex;gap:1rem;flex-wrap:wrap;margin-top:.8rem;font-size:.84rem;color:var(--ink-2)}
+.legend span{display:inline-flex;align-items:center;gap:.4rem}
+
+/* filters */
+.filters{display:flex;gap:6px;flex-wrap:wrap}
+.chip{border:1px solid var(--line);background:var(--white);border-radius:999px;padding:.35rem .85rem;font:inherit;font-size:.84rem;font-weight:600;color:var(--ink-2);cursor:pointer}
+.chip[aria-pressed=true]{background:var(--navy);border-color:var(--navy);color:#fff}
+
+/* queue */
+.queue{display:grid;gap:10px}
+.post{display:grid;grid-template-columns:92px 1fr auto;gap:1rem;align-items:start;background:var(--white);border:1px solid var(--line);border-radius:var(--r);padding:.8rem}
+.post img,.post .noimg{width:92px;height:115px;border-radius:10px;object-fit:cover;background:var(--mint-soft);display:grid;place-items:center;color:var(--ink-3);font-size:.72rem;text-align:center;padding:.4rem}
+.post .meta{display:flex;gap:.5rem;align-items:center;flex-wrap:wrap;margin-bottom:.25rem}
+.post h3{font-size:1rem}
+.brand{display:inline-flex;align-items:center;gap:.35rem;font-size:.76rem;font-weight:700;padding:.15rem .55rem;border-radius:999px;color:#fff}
+.date{font-family:var(--f-mono);font-size:.72rem;color:var(--ink-3);letter-spacing:.04em}
+.caption{color:var(--ink-2);font-size:.86rem;white-space:pre-line;max-height:3.1em;overflow:hidden;cursor:pointer}
+.caption.open{max-height:none}
+.status{font-size:.76rem;font-weight:700;padding:.25rem .65rem;border-radius:999px;white-space:nowrap}
+.s-ready{background:var(--mint);color:var(--green-deep)}
+.s-posted{background:var(--navy);color:#fff}
+.s-needs_image{background:var(--amber-soft);color:var(--amber)}
+.s-failed{background:var(--coral-soft);color:var(--coral)}
+.s-skipped{background:#EEF0F2;color:var(--ink-2)}
+.links{display:flex;gap:.6rem;margin-top:.35rem;font-size:.82rem;font-weight:600}
+
+/* brands */
+.brands{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.bcard{background:var(--white);border:1px solid var(--line);border-radius:var(--r);padding:1.1rem 1.2rem;display:grid;gap:.6rem}
+.bcard h3{display:flex;align-items:center;gap:.55rem;font-size:1.05rem}
+.ch{display:flex;justify-content:space-between;gap:.6rem;font-size:.88rem;border-top:1px solid var(--line);padding-top:.55rem}
+.ok{color:var(--green);font-weight:700}
+.warn{color:var(--coral);font-weight:700}
+.bcard .note{color:var(--ink-2);font-size:.84rem}
+
+/* panels */
+.two{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.panel{background:var(--white);border:1px solid var(--line);border-radius:var(--r);padding:1.2rem}
+.panel h3{font-size:1.05rem;display:flex;align-items:center;gap:.5rem;margin-bottom:.6rem}
+.panel .empty{color:var(--ink-2);font-size:.9rem;background:var(--mint-soft);border-radius:12px;padding:.8rem 1rem}
+.kv{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:.4rem 0 .8rem}
+.kv div{background:var(--paper);border-radius:12px;padding:.6rem .7rem}
+.kv b{display:block;font-size:1.15rem}
+.kv span{font-size:.76rem;color:var(--ink-2)}
+.recs{margin:0;padding-left:1.1rem;color:var(--ink-2);font-size:.9rem;display:grid;gap:.35rem}
+table{width:100%;border-collapse:collapse;font-size:.86rem}
+th,td{text-align:left;padding:.45rem .3rem;border-bottom:1px solid var(--line)}
+th{font-size:.72rem;color:var(--ink-3);text-transform:uppercase;letter-spacing:.06em;font-weight:700}
+
+/* log + links */
+.log{display:grid;gap:8px}
+.entry{display:grid;grid-template-columns:auto 1fr;gap:.8rem;align-items:start;font-size:.9rem}
+.entry .avatar{width:32px;height:32px;border-radius:10px;font-size:.85rem}
+.entry time{display:block;color:var(--ink-3);font-size:.76rem}
+.tools{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
+.tool{display:block;background:var(--white);border:1px solid var(--line);border-radius:14px;padding:.8rem 1rem;color:var(--ink)}
+.tool:hover{border-color:var(--green);text-decoration:none}
+.tool b{display:block;font-size:.95rem}
+.tool span{color:var(--ink-2);font-size:.8rem}
+
+.gate{max-width:440px;margin:5rem auto;background:var(--white);border:1px solid var(--line);border-radius:var(--r);padding:1.6rem;display:grid;gap:.8rem;text-align:center}
+.btn{display:inline-flex;justify-content:center;background:var(--coral);color:#fff;font-weight:700;border-radius:999px;padding:.7rem 1.2rem}
+.btn:hover{text-decoration:none;filter:brightness(.95)}
+footer{color:var(--ink-3);font-size:.8rem;padding:2rem 0 3rem}
+
+@media (max-width:980px){.team,.brands{grid-template-columns:1fr 1fr}.flow{grid-template-columns:1fr 1fr}.tools{grid-template-columns:1fr 1fr}.rhythm{grid-template-columns:repeat(7,1fr)}}
+@media (max-width:680px){.stats{grid-template-columns:1fr 1fr}.team,.brands,.two{grid-template-columns:1fr}.post{grid-template-columns:72px 1fr}.post img,.post .noimg{width:72px;height:90px}.post .status{grid-column:2;justify-self:start}}
+</style>
+</head>
+<body>
+<div id="gate" class="gate" hidden>
+  <div class="kicker" style="justify-content:center">Trace admin</div>
+  <h2>Sign in to see the marketing team</h2>
+  <p style="color:var(--ink-2)">This page is for Trace admins. Sign in on the admin page, then open the Marketing tab.</p>
+  <a class="btn" href="/admin.html">Go to admin sign-in</a>
+</div>
+
+<main id="app" hidden>
+  <header class="hero">
+    <div class="wrap">
+      <div class="kicker">Trace marketing team</div>
+      <h1>Six teammates. <em>Three brands.</em> Posting on autopilot.</h1>
+      <p class="lede">Your AI marketing team plans, makes and posts content for Trace Solutions Global, Trace Street Clothing and Bake Away. They post on two days, rest on the third, and repeat, at about 7 PM Colombo time when people are most active.</p>
+      <div class="stats" id="stats"></div>
+    </div>
+  </header>
+
+  <div class="wrap">
+    <section>
+      <div class="sec-head"><div><h2>The team</h2><p>Each teammate is an automated job with one clear responsibility.</p></div></div>
+      <div class="team" id="team"></div>
+    </section>
+
+    <section>
+      <div class="sec-head"><div><h2>How it works</h2><p>The whole loop runs by itself. You only step in to approve ad changes or add a video.</p></div></div>
+      <div class="flow">
+        <div class="step"><h3>Plan (Sundays)</h3><p>Maya fills the next two weeks so every posting day has one post per brand.</p></div>
+        <div class="step"><h3>Create</h3><p>Kavi makes the images and captions: real site screenshots, product posters and bakery photos.</p></div>
+        <div class="step"><h3>Post (2 on, 1 off)</h3><p>Nila publishes at about 7 PM on posting days, to every connected Facebook and Instagram account.</p></div>
+        <div class="step"><h3>Review</h3><p>Ravi checks the ads and Isuri checks reach and followers, then this page updates.</p></div>
+      </div>
+    </section>
+
+    <section>
+      <div class="sec-head"><div><h2>Posting rhythm</h2><p>The next 14 days. Dots show which brands post that day.</p></div></div>
+      <div class="rhythm" id="rhythm"></div>
+      <div class="legend" id="legend"></div>
+    </section>
+
+    <section>
+      <div class="sec-head">
+        <div><h2>Post queue</h2><p>Tap a caption to read it in full. "Needs image" means Kavi will make it before the day.</p></div>
+        <div class="filters" id="filters"></div>
+      </div>
+      <div class="queue" id="queue"></div>
+    </section>
+
+    <section>
+      <div class="sec-head"><div><h2>Brands and accounts</h2><p>Where each brand posts. Anything in orange needs you to reconnect it on Windsor.ai.</p></div></div>
+      <div class="brands" id="brands"></div>
+    </section>
+
+    <section class="two">
+      <div class="panel" id="ads"></div>
+      <div class="panel" id="insights"></div>
+    </section>
+
+    <section>
+      <div class="sec-head"><div><h2>Team activity</h2><p>What the team did, newest first.</p></div></div>
+      <div class="log" id="log"></div>
+    </section>
+
+    <section>
+      <div class="sec-head"><div><h2>Tools and links</h2><p>Everything the team uses, in one place.</p></div></div>
+      <div class="tools" id="tools"></div>
+    </section>
+
+    <footer id="foot"></footer>
+  </div>
+</main>
+
+<script src="/supabase.js"></script>
+<script>
+(function(){
+  const $ = s => document.querySelector(s);
+  const esc = s => String(s == null ? "" : s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+  const AV = {maya:"#012228",kavi:"#E4572E",nila:"#158A49",ravi:"#B7791F",isuri:"#0B3A40",tara:"#7C3AED"};
+  const TOOLS = [
+    ["Windsor.ai","Posts to Facebook & Instagram","https://onboard.windsor.ai"],
+    ["Adspirer","Meta ads data for Ravi","https://adspirer.ai/connections"],
+    ["Canva","Designs and bakery photos","https://www.canva.com"],
+    ["HeyGen","Tara, the video presenter","https://app.heygen.com"],
+    ["Bake Away December posts","Daily campaign dashboard","https://claude.ai/artifact/9XdUf9WF9ExbkfmYwcvxce"],
+    ["Trace Street post planner","25-day caption sheet","https://claude.ai/artifact/NkRVWqZ6YgkUWaAVFL81XT"],
+    ["Bake Away website","Live site with cookie promo","/demos/bake-away/cakes.html"],
+    ["Trace Solutions website","tracesolutionsglobal.com","/"],
+    ["Bake Away Instagram","@bake_away_sl","https://www.instagram.com/bake_away_sl"],
+    ["Bake Away Facebook","Facebook page","https://web.facebook.com/Bakeawaybadulla"],
+    ["Nikah Box design","Canva poster","https://canva.link/2rnwcs70zj7yamt"],
+    ["Admin dashboard","Projects, leads, reviews","/admin.html"]
+  ];
+  const colombo = () => new Date(new Date().toLocaleString("en-US",{timeZone:"Asia/Colombo"}));
+  const iso = d => d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0");
+  const nice = s => new Date(s+"T12:00:00").toLocaleDateString("en-GB",{weekday:"short",day:"numeric",month:"short"});
+  let plan, brandF = "all";
+
+  function cycleDay(dstr){
+    const a = new Date(plan.cycle.anchor+"T12:00:00"), d = new Date(dstr+"T12:00:00");
+    const n = Math.round((d - a)/864e5);
+    return plan.cycle.pattern[((n % plan.cycle.pattern.length) + plan.cycle.pattern.length) % plan.cycle.pattern.length];
+  }
+  const brand = id => plan.brands.find(b => b.id === id) || {name:id,color:"#999"};
+
+  function render(ads, ins){
+    const today = iso(colombo());
+    const mode = cycleDay(today);
+    const upcoming = plan.queue.filter(p => p.date >= today && p.status !== "posted");
+    const next = upcoming[0];
+    const posted = plan.queue.filter(p => p.status === "posted").length;
+    const needs = plan.queue.filter(p => p.date >= today && p.status === "needs_image").length;
+    $("#stats").innerHTML = `
+      <div class="stat today ${mode==="rest"?"rest":""}"><b>${mode==="rest"?"Rest day":"Posting day"}</b><span>Today, ${nice(today)}</span></div>
+      <div class="stat"><b>${next?esc(nice(next.date)):"—"}</b><span>${next?"Next: "+esc(brand(next.brand).name):"Nothing queued"}</span></div>
+      <div class="stat"><b>${upcoming.length}</b><span>Posts queued · ${posted} posted</span></div>
+      <div class="stat"><b>${needs}</b><span>Waiting for an image</span></div>`;
+
+    $("#team").innerHTML = plan.team.map(m => `
+      <article class="member">
+        <div class="who"><div class="avatar" style="background:${AV[m.id]||"#012228"}">${esc(m.name[0])}</div><div><h3>${esc(m.name)}</h3><div class="role">${esc(m.role)}</div></div></div>
+        <p>${esc(m.does)}</p>
+        <span class="when">⏱ ${esc(m.when)}</span>
+      </article>`).join("");
+
+    const start = colombo(); let html = "";
+    for (let i=0;i<14;i++){
+      const d = new Date(start); d.setDate(d.getDate()+i); const s = iso(d); const m = cycleDay(s);
+      const posts = plan.queue.filter(p => p.date === s);
+      html += `<div class="day ${m==="rest"?"rest":""} ${i===0?"today":""}"><span class="w">${d.toLocaleDateString("en-GB",{weekday:"short"})}</span><span class="d">${d.getDate()}</span>` +
+        (m==="rest" ? `<span class="lbl">Rest</span>` : `<span class="dots">${posts.map(p=>`<i class="dot" title="${esc(brand(p.brand).name)}" style="background:${brand(p.brand).color}"></i>`).join("")}</span>`) + `</div>`;
+    }
+    $("#rhythm").innerHTML = html;
+    $("#legend").innerHTML = plan.brands.map(b=>`<span><i class="dot" style="background:${b.color}"></i>${esc(b.name)}</span>`).join("") + `<span>· Posts at about ${esc(plan.cycle.post_time)} Colombo time</span>`;
+
+    $("#filters").innerHTML = [["all","All"]].concat(plan.brands.map(b=>[b.id,b.name])).map(([id,n])=>`<button class="chip" data-b="${id}" aria-pressed="${brandF===id}">${esc(n)}</button>`).join("");
+    document.querySelectorAll("#filters .chip").forEach(c=>c.onclick=()=>{brandF=c.dataset.b;render(ads,ins)});
+
+    const LBL = {ready:"Ready",posted:"Posted",needs_image:"Needs image",failed:"Failed",skipped:"Skipped"};
+    const list = plan.queue.filter(p => brandF==="all" || p.brand===brandF).slice().sort((a,b)=> (a.date<b.date?-1:a.date>b.date?1:0));
+    $("#queue").innerHTML = list.map(p => {
+      const b = brand(p.brand); const img = p.status!=="needs_image" ? plan.image_base + p.image : "";
+      const links = [];
+      if (p.posted && p.posted.ig_permalink) links.push(`<a href="${esc(p.posted.ig_permalink)}" target="_blank" rel="noopener">Instagram ↗</a>`);
+      if (p.posted && p.posted.fb_post_id) links.push(`<a href="https://www.facebook.com/${esc(p.posted.fb_post_id)}" target="_blank" rel="noopener">Facebook ↗</a>`);
+      if (p.error) links.push(`<span class="warn">${esc(p.error)}</span>`);
+      return `<article class="post">
+        ${img?`<img loading="lazy" src="${esc(img)}" alt="">`:`<div class="noimg">Kavi is making this image</div>`}
+        <div><div class="meta"><span class="brand" style="background:${b.color}">${esc(b.name)}</span><span class="date">${esc(nice(p.date))} · ${esc(p.type)}</span></div>
+          <h3>${esc(p.title)}</h3><p class="caption" title="Tap to expand">${esc(p.caption)}</p>${links.length?`<div class="links">${links.join("")}</div>`:""}</div>
+        <span class="status s-${esc(p.status)}">${esc(LBL[p.status]||p.status)}</span>
+      </article>`;}).join("") || `<p class="panel">No posts for this brand yet.</p>`;
+    document.querySelectorAll(".caption").forEach(c=>c.onclick=()=>c.classList.toggle("open"));
+
+    $("#brands").innerHTML = plan.brands.map(b => `
+      <article class="bcard"><h3><i class="dot" style="background:${b.color};width:14px;height:14px"></i>${esc(b.name)}</h3>
+        ${Object.entries(b.channels).map(([k,c])=>`<div class="ch"><span>${k==="facebook"?"Facebook":"Instagram"}</span>${c.active?`<span class="ok">Connected</span>`:`<span class="warn">${esc(c.note||"Not connected")}</span>`}</div>`).join("")}
+        <div class="ch"><span>Team starts</span><span>${esc(nice(b.start))}</span></div>
+        <p class="note">${esc(b.note||"")}</p></article>`).join("");
+
+    $("#ads").innerHTML = `<h3><span class="avatar" style="background:${AV.ravi};width:30px;height:30px;font-size:.85rem;border-radius:9px">R</span>Ads · Ravi</h3>` + (ads && ads.updated ? `
+      <p class="date">${esc(ads.period||"")} · ${esc(ads.account||"")}</p>
+      ${ads.summary?`<div class="kv">${Object.entries(ads.summary).slice(0,6).map(([k,v])=>`<div><b>${esc(v)}</b><span>${esc(k)}</span></div>`).join("")}</div>`:""}
+      ${ads.campaigns && ads.campaigns.length ? `<table><tr><th>Campaign</th><th>Status</th><th>Spend</th><th>Results</th></tr>${ads.campaigns.map(c=>`<tr><td>${esc(c.name)}</td><td>${esc(c.status)}</td><td>${esc(c.spend)}</td><td>${esc(c.results)}</td></tr>`).join("")}</table>`:""}
+      ${ads.recommendations && ads.recommendations.length ? `<h3 style="margin-top:.9rem;font-size:.95rem">Ravi suggests</h3><ul class="recs">${ads.recommendations.map(r=>`<li>${esc(r)}</li>`).join("")}</ul>`:""}
+      <p class="date" style="margin-top:.7rem">Ravi only suggests. Nothing changes in your ads until you approve it.</p>`
+      : `<p class="empty">Ravi's first ads report arrives on Sunday. He reads your Meta ads account, ${esc((ads&&ads.account)||"Azaam Dilshan")}, and suggests changes. He never changes budgets himself.</p>`);
+
+    $("#insights").innerHTML = `<h3><span class="avatar" style="background:${AV.isuri};width:30px;height:30px;font-size:.85rem;border-radius:9px">I</span>Insights · Isuri</h3>` + (ins && ins.updated && ins.pages && ins.pages.length ? `
+      <p class="date">${esc(ins.period||"")}</p>
+      <table><tr><th>Page</th><th>Followers</th><th>Reach</th><th>Engagement</th></tr>${ins.pages.map(p=>`<tr><td>${esc(p.name)}</td><td>${esc(p.followers)}</td><td>${esc(p.reach)}</td><td>${esc(p.engagement)}</td></tr>`).join("")}</table>
+      ${ins.highlights&&ins.highlights.length?`<ul class="recs" style="margin-top:.8rem">${ins.highlights.map(h=>`<li>${esc(h)}</li>`).join("")}</ul>`:""}`
+      : `<p class="empty">Isuri's first weekly numbers arrive on Sunday: followers, reach and engagement for every page.</p>`);
+
+    $("#log").innerHTML = plan.log.slice().reverse().slice(0,30).map(l => {
+      const m = plan.team.find(t => t.name === l.who) || {id:"maya"};
+      return `<div class="entry"><span class="avatar" style="background:${AV[m.id]||"#012228"}">${esc((l.who||"?")[0])}</span><div><time>${esc(new Date(l.when).toLocaleString("en-GB",{timeZone:"Asia/Colombo",day:"numeric",month:"short",hour:"2-digit",minute:"2-digit"}))} · ${esc(l.who)}</time>${esc(l.text)}</div></div>`;}).join("");
+
+    $("#tools").innerHTML = TOOLS.map(([n,d,u])=>`<a class="tool" href="${esc(u)}" target="_blank" rel="noopener"><b>${esc(n)}</b><span>${esc(d)}</span></a>`).join("");
+    $("#foot").textContent = "Updated " + new Date(plan.updated).toLocaleString("en-GB",{timeZone:"Asia/Colombo"}) + " Colombo time. The team updates this page after every run.";
+  }
+
+  async function load(){
+    const bust = "?t=" + Date.now();
+    const get = p => fetch(p + bust).then(r => r.ok ? r.json() : null).catch(() => null);
+    const [p, ads, ins] = await Promise.all([get("data/plan.json"), get("data/ads.json"), get("data/insights.json")]);
+    if (!p) { $("#app").innerHTML = '<p class="gate">The plan could not load. Refresh to try again.</p>'; return; }
+    plan = p; render(ads, ins);
+  }
+
+  async function allowed(){
+    try {
+      if (!window.TSDB || !TSDB.ready() || !TSDB.session()) return false;
+      return !!(await TSDB.rest("rpc/is_admin", { method:"POST", body:{} }));
+    } catch (e) { return false; }
+  }
+  allowed().then(ok => {
+    if (!ok) { $("#gate").hidden = false; return; }
+    $("#app").hidden = false; load();
+  });
+})();
+</script>
+</body>
+</html>
