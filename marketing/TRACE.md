@@ -133,7 +133,9 @@ country (rotate the cities in the file, 2–4 cities a day, different ones each 
    `xmas-2026-<place_id>`. Then set the lead to status 'Contacted', `last_contacted` = today,
    `next_follow_up` = +5 days, notes += "Christmas email sent <date> (Resend id)".
    If `price_text` is null: send nothing, set status 'Email ready', and tell the owner the price is missing.
-6. **The email** (short, friendly, in English, written for that business):
+6. **The email.** HTML: use `marketing/tools/xmas-email.html` exactly, filling only {{BUSINESS}}, {{AREA}},
+   {{TRADE}} (e.g. "a gym"), {{BENEFIT_1}} and {{BENEFIT_2}} (two benefits for that trade). The plain-text version says the
+   same thing. The points below describe its content:
    - Subject: `A website for <Business name> this Christmas`
    - Hello <Business name> team. We found you on Google Maps (mention their area and what they do) but couldn't
      find a website for you.
