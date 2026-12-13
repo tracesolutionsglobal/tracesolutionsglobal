@@ -1,0 +1,446 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<title>TRACE command centre · Trace Solutions Global</title>
+<link rel="icon" href="/favicon-192.png" type="image/png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=JetBrains+Mono:wght@500;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap">
+<style>
+:root{
+  --bg:#F4F1E8; --card:#FFFFFF; --ink:#0E1A1C; --ink-2:#4A5A5D; --ink-3:#6F7E80; --line:#E2E0D6;
+  --green:#158A49; --green-2:#0C5A31; --mint:#DDF3E5; --navy:#0B2A30;
+  --amber:#A86412; --amber-soft:#FCEFD9; --red:#B4321B; --red-soft:#FBE3DC; --grey-soft:#EEF0EE;
+  --mkt:#158A49; --biz:#1E4E8C;
+  --f:"Plus Jakarta Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --d:"Archivo Black","Plus Jakarta Sans",sans-serif;
+  --m:"JetBrains Mono",ui-monospace,Menlo,monospace;
+  --r:14px;
+}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--f);font-size:15px;line-height:1.5;-webkit-font-smoothing:antialiased}
+a{color:var(--green)}
+h1,h2,h3{margin:0;line-height:1.15}
+p{margin:0}
+.wrap{max-width:1240px;margin:0 auto;padding:0 clamp(14px,3vw,28px)}
+.mono{font-family:var(--m);font-size:.72rem;letter-spacing:.08em;text-transform:uppercase}
+.top{background:var(--navy);color:#fff}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;flex-wrap:wrap;padding-top:.8rem;padding-bottom:.8rem}
+.brand{display:flex;align-items:center;gap:.7rem}
+.logo{width:38px;height:38px;border-radius:10px;background:var(--green);display:flex;align-items:center;justify-content:center;font-family:var(--d);font-size:20px}
+.brand b{font-family:var(--d);font-size:1.15rem;letter-spacing:.02em}
+.brand span{display:block;color:#A9C9CC;font-size:.8rem}
+.nav{display:flex;gap:.4rem;flex-wrap:wrap}
+.nav a{color:#fff;text-decoration:none;border:1px solid rgba(255,255,255,.25);border-radius:999px;padding:.45rem .9rem;font-size:.85rem;font-weight:600;min-height:40px;display:inline-flex;align-items:center}
+.nav a:hover{background:rgba(255,255,255,.1)}
+.hello{padding:1.6rem 0 .4rem;display:flex;justify-content:space-between;align-items:end;gap:1rem;flex-wrap:wrap}
+.hello h1{font-family:var(--d);font-size:clamp(1.6rem,3.4vw,2.4rem);font-weight:400;letter-spacing:-.01em}
+.hello p{color:var(--ink-2)}
+.updated{color:var(--ink-3);font-size:.82rem}
+.kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:1rem 0}
+.kpi{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:.9rem 1rem}
+.kpi .mono{color:var(--ink-3)}
+.kpi b{display:block;font-size:1.5rem;font-weight:800;letter-spacing:-.02em;margin:.15rem 0}
+.kpi span{color:var(--ink-2);font-size:.82rem}
+.kpi.hi{background:var(--navy);border-color:var(--navy);color:#fff}.kpi.hi .mono,.kpi.hi span{color:#A9C9CC}
+section{margin:1.6rem 0}
+.sh{display:flex;justify-content:space-between;align-items:end;gap:1rem;flex-wrap:wrap;margin-bottom:.8rem}
+.sh h2{font-size:1.25rem;font-weight:800}
+.sh p{color:var(--ink-2);font-size:.88rem;max-width:70ch}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:1rem 1.1rem}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:12px}.two>*{min-width:0}
+.pill{white-space:nowrap}
+.legend{display:flex;gap:1rem;flex-wrap:wrap;font-size:.82rem;color:var(--ink-2)}
+.legend i{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:.35rem;vertical-align:-1px}
+
+/* hub */
+.hub{position:relative;height:880px;background:var(--card);border:1px solid var(--line);border-radius:20px;overflow:hidden}
+.hub::before{content:"";position:absolute;inset:0;background-image:radial-gradient(circle,#E7E4D9 1px,transparent 1.2px);background-size:22px 22px;opacity:.8}
+.hub svg.links{position:absolute;inset:0;width:100%;height:100%}
+.hub .side{position:absolute;top:14px;font-family:var(--m);font-size:.74rem;font-weight:700;letter-spacing:.12em;padding:.3rem .7rem;border-radius:999px;color:#fff}
+.core{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:250px;height:250px;border-radius:50%;background:var(--navy);color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;box-shadow:0 0 0 10px rgba(21,138,73,.12),0 0 0 22px rgba(21,138,73,.06);z-index:2}
+.core .t{font-family:var(--d);font-size:2.6rem;letter-spacing:.04em;line-height:1}
+.core .s{font-family:var(--m);font-size:.66rem;letter-spacing:.12em;color:#8FE0B0;margin:.35rem 0 .7rem}
+.core .c{font-size:.8rem;color:#CFE3E5;line-height:1.45;padding:0 1.6rem}
+.core .c b{color:#fff}
+.node{position:absolute;transform:translate(-50%,-50%);width:200px;text-align:left;background:#fff;border:2px solid var(--ink);border-radius:12px;padding:.55rem .65rem .6rem;cursor:pointer;font:inherit;color:inherit;z-index:3;transition:transform .15s, box-shadow .15s}
+.node:hover,.node:focus-visible{transform:translate(-50%,-50%) scale(1.04);box-shadow:0 12px 28px -14px rgba(0,0,0,.45);outline:none}
+.node[aria-pressed="true"]{box-shadow:0 0 0 4px var(--mint)}
+.node .hd{display:flex;align-items:center;gap:.45rem}
+.node .av{flex:none;width:28px;height:28px;border-radius:8px;color:#fff;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:.78rem}
+.node .nm{font-weight:800;font-size:.9rem;line-height:1.1}
+.node .rl{font-family:var(--m);font-size:.62rem;letter-spacing:.06em;text-transform:uppercase;color:var(--ink-3)}
+.node .wk{font-size:.74rem;color:var(--ink-2);margin-top:.35rem;line-height:1.35;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.node .st{display:flex;justify-content:space-between;align-items:center;margin-top:.4rem;font-size:.68rem;color:var(--ink-3)}
+.pill{display:inline-flex;align-items:center;gap:.3rem;font-size:.68rem;font-weight:700;padding:.12rem .45rem;border-radius:999px}
+.pill::before{content:"";width:7px;height:7px;border-radius:50%;background:currentColor}
+.p-ok{background:var(--mint);color:var(--green-2)}
+.p-wait{background:var(--grey-soft);color:var(--ink-2)}
+.p-warn{background:var(--amber-soft);color:var(--amber)}
+.p-bad{background:var(--red-soft);color:var(--red)}
+.detail{margin-top:12px}
+.detail h3{font-size:1.1rem;font-weight:800}
+.detail .grid{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:12px;margin-top:.6rem}
+.detail .grid div span{display:block;font-family:var(--m);font-size:.66rem;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-3)}
+
+table{width:100%;border-collapse:collapse;font-size:.86rem}
+th{text-align:left;font-family:var(--m);font-size:.66rem;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-3);font-weight:500;padding:.4rem .4rem;border-bottom:1px solid var(--line)}
+td{padding:.5rem .4rem;border-bottom:1px solid var(--line);vertical-align:top}
+tr:last-child td{border-bottom:0}
+.tbl{overflow-x:auto}
+.bars{display:grid;gap:.45rem}
+.bar{display:grid;grid-template-columns:120px 1fr 48px;gap:.6rem;align-items:center;font-size:.84rem}
+.bar .tr{height:12px;background:var(--grey-soft);border-radius:999px;overflow:hidden}
+.bar .tr i{display:block;height:100%;background:var(--green);border-radius:999px}
+.bar b{text-align:right}
+.log .e{display:grid;grid-template-columns:30px 1fr;gap:.6rem;padding:.55rem 0;border-bottom:1px solid var(--line);font-size:.86rem}
+.log .e:last-child{border-bottom:0}
+.log .e .av{width:30px;height:30px;border-radius:8px;color:#fff;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:.75rem}
+.log time{display:block;color:var(--ink-3);font-size:.75rem}
+.empty{color:var(--ink-3);font-size:.86rem;background:var(--grey-soft);border-radius:10px;padding:.7rem .8rem}
+.note{color:var(--ink-3);font-size:.8rem;margin-top:.6rem}
+.gate{max-width:440px;margin:14vh auto;text-align:center;padding:2rem;background:#fff;border:1px solid var(--line);border-radius:18px}
+.gate h2{margin:.5rem 0}
+.btn{display:inline-flex;align-items:center;min-height:44px;padding:.6rem 1.1rem;border-radius:999px;background:var(--green);color:#fff;text-decoration:none;font-weight:700;margin-top:1rem}
+
+@media (max-width:980px){
+  .kpis{grid-template-columns:repeat(2,1fr)}
+  .two{grid-template-columns:1fr}
+  .detail .grid{grid-template-columns:1fr 1fr}
+  .hub{height:auto;padding:1rem;display:grid;gap:10px}
+  .hub::before,.hub svg.links,.hub .side{display:none}
+  .core{position:static;transform:none;width:100%;height:auto;border-radius:16px;padding:1.2rem;box-shadow:none}
+  .node{position:static;transform:none;width:100%}
+  .node:hover,.node:focus-visible{transform:none}
+  .grp{font-family:var(--m);font-size:.72rem;font-weight:700;letter-spacing:.12em;color:var(--ink-3);margin-top:.4rem}
+}
+@media (min-width:981px){.grp{display:none}}
+@media (prefers-reduced-motion:no-preference){.flow{stroke-dasharray:6 8;animation:dash 1.6s linear infinite}@keyframes dash{to{stroke-dashoffset:-28}}}
+</style>
+</head>
+<body>
+<div id="gate" class="gate" hidden>
+  <div class="mono" style="color:var(--green)">TRACE command centre</div>
+  <h2>Sign in to open TRACE</h2>
+  <p style="color:var(--ink-2)">This page is for Trace admins, developers and directors. Sign in on the admin page, then come back here.</p>
+  <a class="btn" href="/admin.html">Go to admin sign-in</a>
+</div>
+
+<div id="app" hidden>
+  <header class="top"><div class="wrap">
+    <div class="brand"><div class="logo" aria-hidden="true">T</div><div><b>TRACE</b><span>Command centre · Trace Solutions Global</span></div></div>
+    <nav class="nav" aria-label="TRACE links">
+      <a href="/admin.html">Admin</a><a href="/marketing/">Marketing team</a><a href="/developer.html">Developer</a><a href="/">Website</a>
+    </nav>
+  </div></header>
+
+  <main class="wrap">
+    <div class="hello">
+      <div><h1>TRACE command centre</h1><p>One master agent, twelve Avengers. What each one is doing, how the pages are performing and what the business has earned.</p></div>
+      <div class="updated" id="updated"></div>
+    </div>
+
+    <div class="kpis" id="kpis"></div>
+
+    <section>
+      <div class="sh">
+        <div><h2>The TRACE network</h2><p>TRACE sits in the middle and hands work to each Avenger. Tap an Avenger to see its job, schedule and latest work.</p></div>
+        <div class="legend"><span><i style="background:var(--mkt)"></i>Marketing</span><span><i style="background:var(--biz)"></i>Business</span><span><i style="background:var(--amber)"></i>Needs attention</span><span><i style="background:#B9BEB8"></i>Waiting for first run</span></div>
+      </div>
+      <div class="hub" id="hub"></div>
+      <div class="panel detail" id="detail"></div>
+    </section>
+
+    <section class="two">
+      <div class="panel">
+        <div class="sh"><div><h2>Pages and accounts</h2><p>Each brand's social pages, last 7 days.</p></div></div>
+        <div class="tbl" id="pages"></div>
+        <p class="note" id="pagesNote"></p>
+      </div>
+      <div class="panel">
+        <div class="sh"><div><h2>Website and systems</h2><p>Checked every morning by War Machine.</p></div></div>
+        <div id="systems"></div>
+      </div>
+    </section>
+
+    <section class="two">
+      <div class="panel">
+        <div class="sh"><div><h2>Money</h2><p>From the projects board in admin, in Sri Lankan rupees.</p></div></div>
+        <div id="money"></div>
+      </div>
+      <div class="panel">
+        <div class="sh"><div><h2>Lead pipeline</h2><p>Your lead sheet, by status.</p></div></div>
+        <div id="leads"></div>
+      </div>
+    </section>
+
+    <section class="two">
+      <div class="panel">
+        <div class="sh"><div><h2>Coming up</h2><p>Posts in the next 7 days and the next scheduled runs.</p></div></div>
+        <div id="next"></div>
+      </div>
+      <div class="panel">
+        <div class="sh"><div><h2>Latest activity</h2><p>What the team did, newest first.</p></div></div>
+        <div class="log" id="log"></div>
+      </div>
+    </section>
+    <p class="note" style="margin-bottom:2rem">Agents never send email, spend money, change ads or delete anything. Drafts wait in Gmail, concepts wait as pull requests, and you approve what goes out.</p>
+  </main>
+</div>
+
+<script src="/supabase.js"></script>
+<script>
+(function(){
+  const $ = s => document.querySelector(s);
+  const esc = s => String(s == null ? "" : s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+  const D = "/marketing/data/";
+  const TZ = "Asia/Colombo";
+  const colombo = () => new Date(new Date().toLocaleString("en-US",{timeZone:TZ}));
+  const iso = d => d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0");
+  const nice = s => new Date(s+"T12:00:00").toLocaleDateString("en-GB",{weekday:"short",day:"numeric",month:"short"});
+  const when = s => s ? new Date(s).toLocaleString("en-GB",{timeZone:TZ,day:"numeric",month:"short",hour:"2-digit",minute:"2-digit"}) : "Not yet";
+  const rs = n => "Rs. " + Math.round(+n||0).toLocaleString("en-GB");
+
+  /* Who does what. Schedules are Colombo time: days 0=Sun..6=Sat. */
+  const AG = {
+    maya:  {grp:"mkt", av:"CA", col:"#0B2A30", sch:{d:[0],h:17,m:23}, sched:"Sundays 5:23 PM"},
+    kavi:  {grp:"mkt", av:"SW", col:"#B23A48", sch:{d:[0],h:17,m:23}, sched:"Sundays, plus any day an image is missing"},
+    nila:  {grp:"mkt", av:"FA", col:"#158A49", sch:{d:[0,1,2,3,4,5,6],h:18,m:47}, sched:"Every day 6:47 PM"},
+    ravi:  {grp:"mkt", av:"HE", col:"#7A4E12", sch:{d:[0],h:17,m:23}, sched:"Sundays 5:23 PM"},
+    isuri: {grp:"mkt", av:"VI", col:"#0F5B54", sch:{d:[0],h:17,m:23}, sched:"Sundays 5:23 PM"},
+    tara:  {grp:"mkt", av:"CM", col:"#6B3FA0", sch:null, sched:"When you add a video"},
+    dilini:{grp:"biz", av:"BW", col:"#1E1E1E", sch:{d:[1],h:10,m:17}, sched:"Mondays 10:17 AM"},
+    arjun: {grp:"biz", av:"DS", col:"#8C2F1B", sch:{d:[0,1,2,3,4,5,6],h:9,m:23}, sched:"Every day 9:23 AM"},
+    kasun: {grp:"biz", av:"SM", col:"#B4321B", sch:{d:[2,5],h:10,m:43}, sched:"Tuesdays and Fridays 10:43 AM"},
+    sahan: {grp:"biz", av:"IM", col:"#9A2B1A", sch:{d:[3],h:11,m:7}, sched:"Wednesdays 11:07 AM"},
+    oshan: {grp:"biz", av:"WM", col:"#3F4A52", sch:{d:[0,1,2,3,4,5,6],h:8,m:13}, sched:"Every day 8:13 AM"},
+    gaya:  {grp:"biz", av:"BP", col:"#2E1F4F", sch:{d:[0],h:18,m:13}, sched:"Sundays 6:13 PM"}
+  };
+  const LEFT = ["maya","kavi","nila","ravi","isuri","tara"];          // top-left to bottom-left
+  const RIGHT = ["dilini","arjun","kasun","sahan","oshan","gaya"];    // top-right to bottom-right
+  const OLD = {Maya:"maya",Kavi:"kavi",Nila:"nila",Ravi:"ravi",Isuri:"isuri",Tara:"tara",Dilini:"dilini",Arjun:"arjun",Kasun:"kasun",Sahan:"sahan",Oshan:"oshan",Gaya:"gaya"};
+
+  function nextRun(s){
+    if (!s) return null;
+    const now = colombo();
+    for (let i=0;i<8;i++){
+      const d = new Date(now); d.setDate(d.getDate()+i); d.setHours(s.h, s.m, 0, 0);
+      if (s.d.includes(d.getDay()) && d > now) return d;
+    }
+    return null;
+  }
+  const nextTxt = d => d ? d.toLocaleDateString("en-GB",{weekday:"short",day:"numeric",month:"short"}) + ", " + d.toLocaleTimeString("en-GB",{hour:"2-digit",minute:"2-digit"}) : "On demand";
+
+  let S = {};   // all loaded data
+  let pick = null;
+
+  function work(id){
+    const {plan, ads, ins, tr} = S; const today = iso(colombo());
+    const q = (plan && plan.queue) || [];
+    const brand = b => (plan.brands.find(x=>x.id===b)||{name:b}).name;
+    const t = (tr && tr.agents && tr.agents[id]) || {};
+    const wk7 = iso(new Date(colombo().getTime()+7*864e5));
+    switch(id){
+      case "maya": { const up = q.filter(p=>p.date>=today && p.status!=="posted"); const last = up.map(p=>p.date).sort().pop();
+        return {txt: up.length ? `${up.length} posts planned up to ${nice(last)}.` : "No posts planned yet.", st: up.length ? "ok" : "warn", last: plan.updated}; }
+      case "kavi": { const n = q.filter(p=>p.status==="needs_image" && p.date<=wk7 && p.date>=today).length; const all = q.filter(p=>p.status==="needs_image" && p.date>=today).length;
+        return {txt: n ? `${n} images to make for the next 7 days.` : `All images ready for the next 7 days. ${all} later posts still need one.`, st: n ? "warn" : "ok", last: plan.updated}; }
+      case "nila": { const nx = q.filter(p=>p.date>=today && p.status==="ready").sort((a,b)=>a.date<b.date?-1:1)[0]; const posted = q.filter(p=>p.status==="posted").length; const failed = q.filter(p=>p.status==="failed").length;
+        return {txt: (nx ? `Next: ${brand(nx.brand)} "${nx.title}" on ${nice(nx.date)}.` : "Nothing ready to post.") + ` ${posted} posted so far.`, st: failed ? "bad" : "ok", last: null}; }
+      case "ravi": return ads && ads.updated ? {txt:`Ad spend ${ads.summary ? ads.summary.Spend : "–"} in 7 days. ${(ads.recommendations||[]).length} suggestions waiting for you.`, st:"ok", last: ads.updated} : {txt:"First ads report on Sunday.", st:"wait"};
+      case "isuri": return ins && ins.updated ? {txt:(ins.highlights||[])[0] || "Weekly numbers are in.", st:"ok", last: ins.updated} : {txt:"First numbers on Sunday.", st:"wait"};
+      case "tara": { const v = q.filter(p=>p.video).length; return {txt: v ? `${v} videos in the queue.` : "Waiting for your next video for Reels.", st:"wait"}; }
+      default: {
+        let st = t.last_run ? "ok" : "wait";
+        if (id==="oshan" && tr.ops && tr.ops.checked && tr.ops.ok===false) st = "bad";
+        return {txt: t.summary || "Waiting for the first run.", st, last: t.last_run};
+      }
+    }
+  }
+  const PILL = {ok:["p-ok","Working"], wait:["p-wait","Waiting"], warn:["p-warn","Needs you"], bad:["p-bad","Problem"]};
+
+  function nodeHTML(m){
+    const a = AG[m.id], w = work(m.id), [cls,lbl] = PILL[w.st];
+    return `<button class="node" type="button" data-id="${m.id}" aria-pressed="${pick===m.id}" style="border-color:${a.grp==="mkt"?"var(--mkt)":"var(--biz)"}">
+      <div class="hd"><div class="av" style="background:${a.col}">${esc(a.av)}</div><div><div class="nm">${esc(m.name)}</div><div class="rl">${esc(m.role)}</div></div></div>
+      <div class="wk">${esc(w.txt)}</div>
+      <div class="st"><span class="pill ${cls}">${lbl}</span><span>${esc(nextTxt(nextRun(a.sch)).replace(/,.*/,""))}</span></div></button>`;
+  }
+
+  function renderHub(){
+    const team = S.plan.team;
+    const get = id => team.find(t=>t.id===id);
+    const pos = [];
+    LEFT.forEach((id,i)=>{ const ang = (255 - i*30) * Math.PI/180; pos.push({id, x:50+41*Math.cos(ang), y:50+40*Math.sin(ang)}); });
+    RIGHT.forEach((id,i)=>{ const ang = (-75 + i*30) * Math.PI/180; pos.push({id, x:50+41*Math.cos(ang), y:50+40*Math.sin(ang)}); });
+    const lines = pos.map(p => { const w = work(p.id); const c = w.st==="warn"||w.st==="bad" ? "var(--amber)" : w.st==="wait" ? "#B9BEB8" : (AG[p.id].grp==="mkt"?"var(--mkt)":"var(--biz)");
+      return `<line x1="50%" y1="50%" x2="${p.x}%" y2="${p.y}%" stroke="${c}" stroke-width="2.5" ${w.st==="ok"?'class="flow"':''}/>`; }).join("");
+    const tr = S.tr || {}; const leads = S.leadRows ? S.leadRows.length : (tr.pipeline||{}).Leads;
+    const up = S.plan.queue.filter(p=>p.date>=iso(colombo()) && p.status!=="posted").length;
+    const working = team.filter(m=>work(m.id).st==="ok").length;
+    $("#hub").innerHTML = `<svg class="links" aria-hidden="true">${lines}</svg>
+      <span class="side" style="left:16px;background:var(--mkt)">MARKETING</span><span class="side" style="right:16px;background:var(--biz)">BUSINESS</span>
+      <div class="core" role="img" aria-label="TRACE, the master agent">
+        <div class="t">TRACE</div><div class="s">MASTER AGENT</div>
+        <div class="c"><b>${working}</b> of 12 Avengers working<br><b>${up}</b> posts queued · <b>${leads ?? "–"}</b> leads</div>
+      </div>
+      <div class="grp">MARKETING</div>
+      ${pos.filter(p=>AG[p.id].grp==="mkt").map(p=>`<div style="display:contents" data-x="${p.x}" data-y="${p.y}">${nodeHTML(get(p.id))}</div>`).join("")}
+      <div class="grp">BUSINESS</div>
+      ${pos.filter(p=>AG[p.id].grp==="biz").map(p=>`<div style="display:contents" data-x="${p.x}" data-y="${p.y}">${nodeHTML(get(p.id))}</div>`).join("")}`;
+    document.querySelectorAll("#hub [data-x]").forEach(w => { const n = w.firstElementChild; n.style.left = w.dataset.x+"%"; n.style.top = w.dataset.y+"%"; });
+    document.querySelectorAll("#hub .node").forEach(n => n.onclick = () => { pick = n.dataset.id; renderHub(); renderDetail(); });
+  }
+
+  function renderDetail(){
+    const id = pick || "oshan";
+    const m = S.plan.team.find(t=>t.id===id), a = AG[id], w = work(id), [cls,lbl] = PILL[w.st];
+    $("#detail").innerHTML = `<div style="display:flex;align-items:center;gap:.6rem;flex-wrap:wrap"><div class="av" style="width:34px;height:34px;border-radius:9px;background:${a.col};color:#fff;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:.8rem">${a.av}</div><h3>${esc(m.name)} · ${esc(m.role)}</h3><span class="pill ${cls}">${lbl}</span></div>
+      <div class="grid">
+        <div><span>Job</span>${esc(m.does)}</div>
+        <div><span>Latest work</span>${esc(w.txt)}</div>
+        <div><span>Last run</span>${esc(when(w.last))}</div>
+        <div><span>Schedule · next</span>${esc(a.sched)}<br><b>${esc(nextTxt(nextRun(a.sch)))}</b></div>
+      </div>`;
+  }
+
+  function kpis(){
+    const {plan, ads, ins, tr} = S; const today = iso(colombo());
+    const q = plan.queue; const up = q.filter(p=>p.date>=today && p.status!=="posted").length; const posted = q.filter(p=>p.status==="posted").length;
+    const pr = S.projects;
+    const OPEN = ["lead","proposal","design","build","review"];
+    const earned = pr ? pr.reduce((a,p)=>a+(+p.paid||0),0) : null;
+    const pipe = pr ? pr.filter(p=>OPEN.includes(p.stage||"lead")).reduce((a,p)=>a+(+p.value||0),0) : null;
+    const active = pr ? pr.filter(p=>["proposal","design","build","review"].includes(p.stage)).length : null;
+    const live = pr ? pr.filter(p=>p.stage==="live").length : null;
+    const L = S.leadRows; const leadsN = L ? L.length : (tr.pipeline||{}).Leads; const newN = L ? L.filter(r=>r.status==="New").length : (tr.pipeline||{}).New;
+    const fol = ins && ins.pages ? ins.pages.reduce((a,p)=>a+(+p.followers||0),0) : null;
+    const reach = ins && ins.pages ? ins.pages.reduce((a,p)=>a+(+p.reach||0),0) : null;
+    const o = tr.ops || {};
+    const sys = !o.checked ? ["Not checked yet","First check 8:13 AM"] : o.ok ? ["All working", "Checked " + when(o.checked)] : [`${(o.problems||[]).length} problems`, "See Website and systems"];
+    const k = [
+      ["Earned", earned==null?"–":rs(earned), pr?`${live} live sites`:"Sign-in needed to read", true],
+      ["Open pipeline", pipe==null?"–":rs(pipe), pr?`${pr.length} projects on the board`:""],
+      ["Projects in progress", active==null?"–":active, "Proposal, design, build or review"],
+      ["Leads", leadsN ?? "–", `${newN ?? "–"} new, not contacted yet`],
+      ["Posts queued", up, `${posted} posted so far`],
+      ["Followers", fol==null?"–":fol, ins && ins.updated ? `${reach} reach last 7 days` : "First numbers on Sunday"],
+      ["Ad spend, 7 days", ads && ads.summary ? ads.summary.Spend : "–", ads && ads.summary ? `${ads.summary.Results} results` : "First report on Sunday"],
+      ["Systems", sys[0], sys[1]]
+    ];
+    $("#kpis").innerHTML = k.map(([a,b,c,hi])=>`<div class="kpi ${hi?"hi":""}"><div class="mono">${esc(a)}</div><b>${esc(b)}</b><span>${esc(c)}</span></div>`).join("");
+  }
+
+  function pages(){
+    const {plan, ins} = S; const today = iso(colombo());
+    const rows = []; const P = (ins && ins.pages) || [];
+    const find = (brand, ch) => P.find(p => p.name.toLowerCase().includes(ch) && (p.name.toLowerCase().includes(brand.toLowerCase()) || (brand==="Bake Away" && p.name.includes("bake_away"))));
+    plan.brands.forEach(b => {
+      Object.entries(b.channels).forEach(([ch, c]) => {
+        const st = c.active ? ["p-ok","Connected"] : [c.note && /sign in/i.test(c.note) ? "p-warn" : "p-wait", c.note && /sign in/i.test(c.note) ? "Needs sign-in" : "Not connected"];
+        const d = find(b.name, ch === "facebook" ? "facebook" : "instagram");
+        const nx = plan.queue.filter(p=>p.brand===b.id && p.date>=today && p.status!=="posted").sort((x,y)=>x.date<y.date?-1:1)[0];
+        rows.push(`<tr><td><b>${esc(b.name)}</b><br><span style="color:var(--ink-3);font-size:.78rem">${ch==="facebook"?"Facebook":"Instagram"}</span></td><td><span class="pill ${st[0]}">${st[1]}</span></td><td>${d?esc(d.followers):"–"}</td><td>${d?esc(d.reach):"–"}</td><td>${d?esc(d.engagement):"–"}</td><td>${nx&&c.active?esc(nice(nx.date)):"–"}</td></tr>`);
+      });
+    });
+    $("#pages").innerHTML = `<table><tr><th>Page</th><th>Status</th><th>Followers</th><th>Reach</th><th>Engaged</th><th>Next post</th></tr>${rows.join("")}</table>`;
+    $("#pagesNote").textContent = ins && ins.updated ? `Numbers from ${ins.period} (Vision, ${when(ins.updated)}).` : "Vision collects these every Sunday.";
+  }
+
+  function systems(){
+    const o = (S.tr && S.tr.ops) || {};
+    let h = "";
+    if (!o.checked) h += `<p class="empty">War Machine's first check runs at 8:13 AM. After that this shows every website page, demo site, social account and scheduled job.</p>`;
+    else {
+      h += o.ok ? `<p class="pill p-ok" style="font-size:.8rem">Everything is working · ${esc(when(o.checked))}</p>` : `<ul>${(o.problems||[]).map(p=>`<li style="color:var(--red)">${esc(p)}</li>`).join("")}</ul>`;
+      const pg = o.pages || [], ac = o.accounts || [], jb = o.jobs || [];
+      const ST = s => s==="up"||s==="connected"||s==="SUCCEEDED"||s===true ? "p-ok" : s==="unchecked"||s==="not connected" ? "p-wait" : "p-bad";
+      if (pg.length) h += `<h3 style="font-size:.95rem;margin:.8rem 0 .3rem">Website pages</h3><table>${pg.map(p=>`<tr><td><a href="${esc(p.url)}" target="_blank" rel="noopener">${esc(p.name)}</a></td><td><span class="pill ${ST(p.status)}">${esc(p.status)}</span></td><td style="color:var(--ink-3)">${esc(p.note||"")}</td></tr>`).join("")}</table>`;
+      if (jb.length) h += `<h3 style="font-size:.95rem;margin:.8rem 0 .3rem">Scheduled jobs</h3><table>${jb.map(j=>`<tr><td>${esc(j.name)}</td><td><span class="pill ${j.enabled===false?"p-wait":ST(j.last_status||"unchecked")}">${esc(j.enabled===false?"off":(j.last_status||"not run"))}</span></td><td style="color:var(--ink-3)">${esc(when(j.last_run))}</td></tr>`).join("")}</table>`;
+      if (ac.length) h += `<h3 style="font-size:.95rem;margin:.8rem 0 .3rem">Accounts</h3><table>${ac.map(a=>`<tr><td>${esc(a.name)}</td><td>${esc(a.channel)}</td><td><span class="pill ${ST(a.status)}">${esc(a.status)}</span></td></tr>`).join("")}</table>`;
+    }
+    $("#systems").innerHTML = h;
+  }
+
+  function money(){
+    const pr = S.projects;
+    if (!pr) { $("#money").innerHTML = `<p class="empty">Couldn't read the projects board. Make sure you're signed in as an admin.</p>`; return; }
+    const STG = [["lead","Lead"],["proposal","Proposal sent"],["design","Design"],["build","Build"],["review","Review"],["live","Live"],["lost","Lost"]];
+    const paid = pr.reduce((a,p)=>a+(+p.paid||0),0), value = pr.reduce((a,p)=>a+(+p.value||0),0);
+    const rows = STG.map(([id,l])=>{ const ps = pr.filter(p=>(p.stage||"lead")===id); return ps.length ? `<tr><td>${l}</td><td>${ps.length}</td><td>${rs(ps.reduce((a,p)=>a+(+p.value||0),0))}</td><td>${rs(ps.reduce((a,p)=>a+(+p.paid||0),0))}</td></tr>` : ""; }).join("");
+    $("#money").innerHTML = `<div class="kpis" style="grid-template-columns:1fr 1fr 1fr;margin-top:0"><div class="kpi hi"><div class="mono">Received</div><b>${rs(paid)}</b></div><div class="kpi"><div class="mono">Total project value</div><b>${rs(value)}</b></div><div class="kpi"><div class="mono">Still to collect</div><b>${rs(Math.max(0,value-paid))}</b></div></div>
+      <table><tr><th>Stage</th><th>Projects</th><th>Value</th><th>Paid</th></tr>${rows || `<tr><td colspan="4">No projects yet.</td></tr>`}</table>
+      <p class="note">Amounts come from "Project value" and "Paid so far" on each project in admin. Update them there and this page follows.</p>`;
+  }
+
+  function leads(){
+    const L = S.leadRows; const tr = S.tr || {};
+    const order = ["New","Draft ready","Contacted","Called","Replied","Demo ready","Won","Lost","Do not contact"];
+    let counts = {};
+    if (L) L.forEach(r => counts[r.status||"New"] = (counts[r.status||"New"]||0)+1);
+    else counts = Object.fromEntries(Object.entries(tr.pipeline||{}).filter(([k])=>k!=="Leads"));
+    const keys = order.filter(k=>counts[k]).concat(Object.keys(counts).filter(k=>!order.includes(k)));
+    const max = Math.max(1, ...keys.map(k=>counts[k]));
+    const total = keys.reduce((a,k)=>a+counts[k],0);
+    const byWho = L ? L.filter(r=>/TRACE/.test(r.found_by||"")).length : null;
+    $("#leads").innerHTML = total ? `<div class="bars">${keys.map(k=>`<div class="bar"><span>${esc(k)}</span><div class="tr"><i style="width:${counts[k]/max*100}%"></i></div><b>${counts[k]}</b></div>`).join("")}</div>
+      <p class="note">${total} leads in total${byWho!=null?` · ${byWho} found by Black Widow`:""}. Open the Lead sheet in admin to see names and contact details.</p>` : `<p class="empty">No leads yet.</p>`;
+  }
+
+  function next(){
+    const {plan} = S; const today = iso(colombo()); const wk7 = iso(new Date(colombo().getTime()+7*864e5));
+    const brand = b => plan.brands.find(x=>x.id===b) || {name:b,color:"#999"};
+    const posts = plan.queue.filter(p=>p.date>=today && p.date<=wk7 && p.status!=="posted").sort((a,b)=>a.date<b.date?-1:1);
+    const runs = plan.team.map(m=>({m, d: nextRun(AG[m.id].sch)})).filter(r=>r.d).sort((a,b)=>a.d-b.d).slice(0,6);
+    $("#next").innerHTML = `<h3 style="font-size:.95rem;margin-bottom:.3rem">Posts</h3>${posts.length?`<table>${posts.map(p=>`<tr><td style="white-space:nowrap">${esc(nice(p.date))}</td><td><span class="pill" style="background:${brand(p.brand).color};color:#fff">${esc(brand(p.brand).name)}</span></td><td>${esc(p.title)}</td><td>${esc(p.status.replace("_"," "))}</td></tr>`).join("")}</table>`:`<p class="empty">Nothing in the next 7 days.</p>`}
+      <h3 style="font-size:.95rem;margin:.9rem 0 .3rem">Next runs</h3><table>${runs.map(r=>`<tr><td style="white-space:nowrap">${esc(nextTxt(r.d))}</td><td><b>${esc(r.m.name)}</b></td><td style="color:var(--ink-3)">${esc(r.m.role)}</td></tr>`).join("")}</table>`;
+  }
+
+  function log(){
+    const {plan} = S;
+    $("#log").innerHTML = plan.log.slice().reverse().slice(0,12).map(l => {
+      const id = OLD[l.who] || (plan.team.find(t=>t.name===l.who)||{}).id; const m = plan.team.find(t=>t.id===id); const a = AG[id];
+      return `<div class="e"><div class="av" style="background:${a?a.col:"#0B2A30"}">${esc(a?a.av:"T")}</div><div><time>${esc(when(l.when))} · ${esc(m?m.name:l.who)}</time>${esc(l.text)}</div></div>`;
+    }).join("") || `<p class="empty">No activity yet.</p>`;
+  }
+
+  function render(){
+    $("#updated").textContent = "Updated " + when(new Date().toISOString()) + " Colombo";
+    kpis(); renderHub(); renderDetail(); pages(); systems(); money(); leads(); next(); log();
+  }
+
+  async function load(){
+    const bust = "?t=" + Date.now();
+    const get = p => fetch(D + p + bust).then(r => r.ok ? r.json() : null).catch(() => null);
+    const [plan, ads, ins, tr] = await Promise.all([get("plan.json"), get("ads.json"), get("insights.json"), get("trace.json")]);
+    if (!plan) { $("#app").innerHTML = '<p class="gate">TRACE data could not load. Refresh to try again.</p>'; return; }
+    S = {plan, ads, ins, tr: tr || {}};
+    try {
+      let rows;
+      try { rows = await TSDB.rest("rpc/admin_projects", { method:"POST", body:{} }); }
+      catch (e) { rows = await TSDB.rest("projects?select=id,code,data,created_at"); }
+      S.projects = (rows||[]).map(r => ({...(r.data||{}), code:r.code})).filter(p => !/^test|delete me/i.test(p.name||""));
+    } catch (e) { S.projects = null; }
+    try { S.leadRows = await TSDB.rest("saved_leads?select=status,found_by"); } catch (e) { S.leadRows = null; }
+    render();
+  }
+
+  async function allowed(){
+    try {
+      if (!window.TSDB || !TSDB.ready() || !TSDB.session()) return false;
+      return !!(await TSDB.rest("rpc/is_admin", { method:"POST", body:{} }));
+    } catch (e) { return false; }
+  }
+  allowed().then(ok => {
+    if (!ok) { $("#gate").hidden = false; return; }
+    $("#app").hidden = false; load();
+    setInterval(load, 5*60*1000);
+  });
+})();
+</script>
+</body>
+</html>

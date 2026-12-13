@@ -40,7 +40,10 @@
  "ops": {
   "checked": null,
   "ok": null,
-  "problems": []
+  "problems": [],
+  "pages": [],
+  "accounts": [],
+  "jobs": []
  },
  "brief": null
 }

@@ -188,10 +188,10 @@ footer{color:var(--ink-3);font-size:.8rem;padding:2rem 0 3rem}
     <section>
       <div class="sec-head"><div><h2>How it works</h2><p>The whole loop runs by itself. You only step in to approve ad changes or add a video.</p></div></div>
       <div class="flow">
-        <div class="step"><h3>Plan (Sundays)</h3><p>Maya fills the next two weeks so every posting day has one post per brand.</p></div>
-        <div class="step"><h3>Create</h3><p>Kavi makes the images and captions: real site screenshots, product posters and bakery photos.</p></div>
-        <div class="step"><h3>Post (2 on, 1 off)</h3><p>Nila publishes at about 7 PM on posting days, to every connected Facebook and Instagram account.</p></div>
-        <div class="step"><h3>Review</h3><p>Ravi checks the ads and Isuri checks reach and followers. Gaya audits the week and can hold a post.</p></div>
+        <div class="step"><h3>Plan (Sundays)</h3><p>Captain America fills the next two weeks so every posting day has one post per brand.</p></div>
+        <div class="step"><h3>Create</h3><p>Scarlet Witch makes the images and captions: real site screenshots, product posters and bakery photos.</p></div>
+        <div class="step"><h3>Post (2 on, 1 off)</h3><p>Falcon publishes at about 7 PM on posting days, to every connected Facebook and Instagram account.</p></div>
+        <div class="step"><h3>Review</h3><p>Hawkeye checks the ads and Vision checks reach and followers. Black Panther audits the week and can hold a post.</p></div>
       </div>
     </section>
 
@@ -203,7 +203,7 @@ footer{color:var(--ink-3);font-size:.8rem;padding:2rem 0 3rem}
 
     <section>
       <div class="sec-head">
-        <div><h2>Post queue</h2><p>Tap a caption to read it in full. "Needs image" means Kavi will make it before the day.</p></div>
+        <div><h2>Post queue</h2><p>Tap a caption to read it in full. "Needs image" means Scarlet Witch will make it before the day.</p></div>
         <div class="filters" id="filters"></div>
       </div>
       <div class="queue" id="queue"></div>
@@ -241,9 +241,9 @@ footer{color:var(--ink-3);font-size:.8rem;padding:2rem 0 3rem}
   const AV = {maya:"#012228",kavi:"#E4572E",nila:"#158A49",ravi:"#B7791F",isuri:"#0B3A40",tara:"#7C3AED",dilini:"#1D4ED8",arjun:"#0F766E",kasun:"#9A3412",sahan:"#374151",oshan:"#4D7C0F",gaya:"#831843",trace:"#111111"};
   const TOOLS = [
     ["Windsor.ai","Posts to Facebook & Instagram","https://onboard.windsor.ai"],
-    ["Adspirer","Meta ads data for Ravi","https://adspirer.ai/connections"],
+    ["Adspirer","Meta ads data for Hawkeye","https://adspirer.ai/connections"],
     ["Canva","Designs and bakery photos","https://www.canva.com"],
-    ["HeyGen","Tara, the video presenter","https://app.heygen.com"],
+    ["HeyGen","Captain Marvel, the video presenter","https://app.heygen.com"],
     ["Bake Away December posts","Daily campaign dashboard","https://claude.ai/artifact/9XdUf9WF9ExbkfmYwcvxce"],
     ["Trace Street post planner","25-day caption sheet","https://claude.ai/artifact/NkRVWqZ6YgkUWaAVFL81XT"],
     ["Bake Away website","Live site with cookie promo","/demos/bake-away/cakes.html"],
@@ -271,9 +271,9 @@ footer{color:var(--ink-3);font-size:.8rem;padding:2rem 0 3rem}
     const ag = tr.agents||{};
     $("#desk").innerHTML = `<h3>Teammates</h3><table><tr><th>Who</th><th>Last run</th><th>Latest</th></tr>${Object.entries(ag).map(([id,a])=>{const m=plan.team.find(t=>t.id===id)||{name:id,role:""};return `<tr><td><b>${esc(m.name)}</b><br><span class="date">${esc(m.role)}</span></td><td>${a.last_run?esc(new Date(a.last_run).toLocaleString("en-GB",{timeZone:"Asia/Colombo",day:"numeric",month:"short",hour:"2-digit",minute:"2-digit"})):"Not yet"}</td><td>${esc(a.summary||"")}</td></tr>`}).join("")}</table>`;
     const o = tr.ops||{};
-    $("#ops").innerHTML = `<h3><span class="avatar" style="background:${AV.oshan};width:30px;height:30px;font-size:.85rem;border-radius:9px">O</span>Systems · Oshan</h3>` + (o.checked ? `<p class="date">Checked ${esc(new Date(o.checked).toLocaleString("en-GB",{timeZone:"Asia/Colombo"}))}</p>${o.ok?`<p class="ok">Everything is working.</p>`:""}${(o.problems||[]).length?`<ul class="recs">${o.problems.map(x=>`<li class="warn">${esc(x)}</li>`).join("")}</ul>`:""}` : `<p class="empty">Oshan's first health check runs at 8:13 AM.</p>`);
+    $("#ops").innerHTML = `<h3><span class="avatar" style="background:${AV.oshan};width:30px;height:30px;font-size:.85rem;border-radius:9px">W</span>Systems · War Machine</h3>` + (o.checked ? `<p class="date">Checked ${esc(new Date(o.checked).toLocaleString("en-GB",{timeZone:"Asia/Colombo"}))}</p>${o.ok?`<p class="ok">Everything is working.</p>`:""}${(o.problems||[]).length?`<ul class="recs">${o.problems.map(x=>`<li class="warn">${esc(x)}</li>`).join("")}</ul>`:""}` : `<p class="empty">War Machine's first health check runs at 8:13 AM.</p>`);
     const b = tr.brief;
-    $("#brief").innerHTML = `<h3><span class="avatar" style="background:${AV.gaya};width:30px;height:30px;font-size:.85rem;border-radius:9px">G</span>TRACE weekly brief · Gaya</h3>` + (b ? `<p class="date">${esc(b.week||"")}</p>${b.summary?`<p>${esc(b.summary)}</p>`:""}${(b.todo||[]).length?`<h3 style="margin-top:.8rem;font-size:.95rem">Your three things this week</h3><ul class="recs">${b.todo.map(x=>`<li>${esc(x)}</li>`).join("")}</ul>`:""}${(b.problems||[]).length?`<ul class="recs">${b.problems.map(x=>`<li class="warn">${esc(x)}</li>`).join("")}</ul>`:""}` : `<p class="empty">The first weekly brief arrives on Sunday evening, after Gaya's audit.</p>`);
+    $("#brief").innerHTML = `<h3><span class="avatar" style="background:${AV.gaya};width:30px;height:30px;font-size:.85rem;border-radius:9px">B</span>TRACE weekly brief · Black Panther</h3>` + (b ? `<p class="date">${esc(b.week||"")}</p>${b.summary?`<p>${esc(b.summary)}</p>`:""}${(b.todo||[]).length?`<h3 style="margin-top:.8rem;font-size:.95rem">Your three things this week</h3><ul class="recs">${b.todo.map(x=>`<li>${esc(x)}</li>`).join("")}</ul>`:""}${(b.problems||[]).length?`<ul class="recs">${b.problems.map(x=>`<li class="warn">${esc(x)}</li>`).join("")}</ul>`:""}` : `<p class="empty">The first weekly brief arrives on Sunday evening, after Black Panther's audit.</p>`);
   }
 
   function render(ads, ins){
@@ -318,7 +318,7 @@ footer{color:var(--ink-3);font-size:.8rem;padding:2rem 0 3rem}
       if (p.posted && p.posted.fb_post_id) links.push(`<a href="https://www.facebook.com/${esc(p.posted.fb_post_id)}" target="_blank" rel="noopener">Facebook ↗</a>`);
       if (p.error) links.push(`<span class="warn">${esc(p.error)}</span>`);
       return `<article class="post">
-        ${img?`<img loading="lazy" src="${esc(img)}" alt="">`:`<div class="noimg">Kavi is making this image</div>`}
+        ${img?`<img loading="lazy" src="${esc(img)}" alt="">`:`<div class="noimg">Scarlet Witch is making this image</div>`}
         <div><div class="meta"><span class="brand" style="background:${b.color}">${esc(b.name)}</span><span class="date">${esc(nice(p.date))} · ${esc(p.type)}</span></div>
           <h3>${esc(p.title)}</h3><p class="caption" title="Tap to expand">${esc(p.caption)}</p>${links.length?`<div class="links">${links.join("")}</div>`:""}</div>
         <span class="status s-${esc(p.status)}">${esc(LBL[p.status]||p.status)}</span>
@@ -331,22 +331,23 @@ footer{color:var(--ink-3);font-size:.8rem;padding:2rem 0 3rem}
         <div class="ch"><span>Team starts</span><span>${esc(nice(b.start))}</span></div>
         <p class="note">${esc(b.note||"")}</p></article>`).join("");
 
-    $("#ads").innerHTML = `<h3><span class="avatar" style="background:${AV.ravi};width:30px;height:30px;font-size:.85rem;border-radius:9px">R</span>Ads · Ravi</h3>` + (ads && ads.updated ? `
+    $("#ads").innerHTML = `<h3><span class="avatar" style="background:${AV.ravi};width:30px;height:30px;font-size:.85rem;border-radius:9px">H</span>Ads · Hawkeye</h3>` + (ads && ads.updated ? `
       <p class="date">${esc(ads.period||"")} · ${esc(ads.account||"")}</p>
       ${ads.summary?`<div class="kv">${Object.entries(ads.summary).slice(0,6).map(([k,v])=>`<div><b>${esc(v)}</b><span>${esc(k)}</span></div>`).join("")}</div>`:""}
       ${ads.campaigns && ads.campaigns.length ? `<table><tr><th>Campaign</th><th>Status</th><th>Spend</th><th>Results</th></tr>${ads.campaigns.map(c=>`<tr><td>${esc(c.name)}</td><td>${esc(c.status)}</td><td>${esc(c.spend)}</td><td>${esc(c.results)}</td></tr>`).join("")}</table>`:""}
-      ${ads.recommendations && ads.recommendations.length ? `<h3 style="margin-top:.9rem;font-size:.95rem">Ravi suggests</h3><ul class="recs">${ads.recommendations.map(r=>`<li>${esc(r)}</li>`).join("")}</ul>`:""}
-      <p class="date" style="margin-top:.7rem">Ravi only suggests. Nothing changes in your ads until you approve it.</p>`
-      : `<p class="empty">Ravi's first ads report arrives on Sunday. He reads your Meta ads account, ${esc((ads&&ads.account)||"Azaam Dilshan")}, and suggests changes. He never changes budgets himself.</p>`);
+      ${ads.recommendations && ads.recommendations.length ? `<h3 style="margin-top:.9rem;font-size:.95rem">Hawkeye suggests</h3><ul class="recs">${ads.recommendations.map(r=>`<li>${esc(r)}</li>`).join("")}</ul>`:""}
+      <p class="date" style="margin-top:.7rem">Hawkeye only suggests. Nothing changes in your ads until you approve it.</p>`
+      : `<p class="empty">Hawkeye's first ads report arrives on Sunday. He reads your Meta ads account, ${esc((ads&&ads.account)||"Azaam Dilshan")}, and suggests changes. He never changes budgets himself.</p>`);
 
-    $("#insights").innerHTML = `<h3><span class="avatar" style="background:${AV.isuri};width:30px;height:30px;font-size:.85rem;border-radius:9px">I</span>Insights · Isuri</h3>` + (ins && ins.updated && ins.pages && ins.pages.length ? `
+    $("#insights").innerHTML = `<h3><span class="avatar" style="background:${AV.isuri};width:30px;height:30px;font-size:.85rem;border-radius:9px">V</span>Insights · Vision</h3>` + (ins && ins.updated && ins.pages && ins.pages.length ? `
       <p class="date">${esc(ins.period||"")}</p>
       <table><tr><th>Page</th><th>Followers</th><th>Reach</th><th>Engagement</th></tr>${ins.pages.map(p=>`<tr><td>${esc(p.name)}</td><td>${esc(p.followers)}</td><td>${esc(p.reach)}</td><td>${esc(p.engagement)}</td></tr>`).join("")}</table>
       ${ins.highlights&&ins.highlights.length?`<ul class="recs" style="margin-top:.8rem">${ins.highlights.map(h=>`<li>${esc(h)}</li>`).join("")}</ul>`:""}`
-      : `<p class="empty">Isuri's first weekly numbers arrive on Sunday: followers, reach and engagement for every page.</p>`);
+      : `<p class="empty">Vision's first weekly numbers arrive on Sunday: followers, reach and engagement for every page.</p>`);
 
     $("#log").innerHTML = plan.log.slice().reverse().slice(0,30).map(l => {
-      const m = plan.team.find(t => t.name === l.who) || {id:"maya"};
+      const OLD = {Maya:"maya",Kavi:"kavi",Nila:"nila",Ravi:"ravi",Isuri:"isuri",Tara:"tara",Dilini:"dilini",Arjun:"arjun",Kasun:"kasun",Sahan:"sahan",Oshan:"oshan",Gaya:"gaya"};
+      const m = plan.team.find(t => t.name === l.who || t.id === OLD[l.who]) || {id:"maya"};
       return `<div class="entry"><span class="avatar" style="background:${AV[m.id]||"#012228"}">${esc((l.who||"?")[0])}</span><div><time>${esc(new Date(l.when).toLocaleString("en-GB",{timeZone:"Asia/Colombo",day:"numeric",month:"short",hour:"2-digit",minute:"2-digit"}))} · ${esc(l.who)}</time>${esc(l.text)}</div></div>`;}).join("");
 
     $("#tools").innerHTML = TOOLS.map(([n,d,u])=>`<a class="tool" href="${esc(u)}" target="_blank" rel="noopener"><b>${esc(n)}</b><span>${esc(d)}</span></a>`).join("");

@@ -1,7 +1,7 @@
 # TRACE: the whole AI team for Trace Solutions Global
 
 TRACE is the master agent: it plans, delegates, controls and learns. It is 12 scheduled jobs, each with one job,
-reporting to the owner (Azaam Dilshan). The six marketing teammates (Maya, Kavi, Nila, Ravi, Isuri, Tara) follow
+reporting to the owner (Azaam Dilshan). The six marketing teammates (Captain America, Scarlet Witch, Falcon, Hawkeye, Vision, Captain Marvel) follow
 `marketing/TEAM.md`. The six business teammates below follow this file. Time zone: Asia/Colombo.
 
 Dashboard: tracesolutionsglobal.com/marketing/ (reads `marketing/data/*.json`, including `data/trace.json`).
@@ -20,14 +20,14 @@ Dashboard: tracesolutionsglobal.com/marketing/ (reads `marketing/data/*.json`, i
 
 | Name | Role | When | Job |
 |---|---|---|---|
-| Dilini | Researcher | Mondays 10:17 | Finds new local businesses that need a website and adds them to the lead sheet. |
-| Arjun | Architect | Every day 09:23 | Turns new website enquiries into a build plan and a reply draft. |
-| Kasun | Sales | Tue and Fri 10:43 | Writes outreach and follow-up email drafts for leads. |
-| Sahan | Builder | Wednesdays 11:07 | Builds one website concept for a top lead and opens a pull request for review. |
-| Oshan | Operator | Every day 08:13 | Checks the website, demos, images, connections and every scheduled job. |
-| Gaya | Guardian | Sundays 18:13 | Audits the week for rule breaks and writes the TRACE weekly brief. |
+| Black Widow | Researcher | Mondays 10:17 | Finds new local businesses that need a website and adds them to the lead sheet. |
+| Doctor Strange | Architect | Every day 09:23 | Turns new website enquiries into a build plan and a reply draft. |
+| Spider-Man | Sales | Tue and Fri 10:43 | Writes outreach and follow-up email drafts for leads. |
+| Iron Man | Builder | Wednesdays 11:07 | Builds one website concept for a top lead and opens a pull request for review. |
+| War Machine | Operator | Every day 08:13 | Checks the website, demos, images, connections and every scheduled job. |
+| Black Panther | Guardian | Sundays 18:13 | Audits the week for rule breaks and writes the TRACE weekly brief. |
 
-### Dilini: Researcher (Mondays)
+### Black Widow: Researcher (Mondays)
 
 1. Read `lead_searches` and the sectors/areas already in `saved_leads`. Pick 1–2 searches for this week, rotating:
    Colombo and suburbs (Nugegoda, Dehiwala, Maharagama, Kandy, Galle) first, then the UK and US areas already used.
@@ -37,10 +37,10 @@ Dashboard: tracesolutionsglobal.com/marketing/ (reads `marketing/data/*.json`, i
    Maps listings, OpenStreetMap). Business details only: business name, sector, area, address, public business
    phone and email, listing URL. Never a private person's home address or personal social profiles.
 3. Skip anything already in `saved_leads` (match `dedupe_key` = lower(name)+"|"+lower(area), or the same phone).
-   Insert up to 15 new rows: `status 'New'`, `found_by 'TRACE · Dilini'`, `source 'TRACE research'`,
+   Insert up to 15 new rows: `status 'New'`, `found_by 'TRACE · Black Widow'`, `source 'TRACE research'`,
    `website_status` ('No website listed' / 'Website broken'), plus a row in `lead_searches`.
 
-### Arjun: Architect (daily)
+### Doctor Strange: Architect (daily)
 
 1. Find `projects` whose `data->>'stage'` is `lead` (or missing) and that have no `data->'trace_plan'`.
 2. Classify each: **real enquiry**, **spam or sales pitch** (e.g. directories, SEO offers), or **test**.
@@ -52,7 +52,7 @@ Dashboard: tracesolutionsglobal.com/marketing/ (reads `marketing/data/*.json`, i
    package and timeline, 2–3 questions, and a link to tracesolutionsglobal.com/build.html. Sign as Trace Solutions
    Global (sales@tracesolutionsglobal.com). No prices that are not on the website.
 
-### Kasun: Sales (Tue and Fri)
+### Spider-Man: Sales (Tue and Fri)
 
 1. Leads to write to: `status in ('New','Demo ready')` with an email, never `Do not contact`. Follow-ups:
    `status = 'Contacted'` and `last_contacted` older than 7 days (max 2 follow-ups, then `Lost`).
@@ -62,10 +62,10 @@ Dashboard: tracesolutionsglobal.com/marketing/ (reads `marketing/data/*.json`, i
    numbers or results. Every email ends with: "Trace Solutions Global · Colombo, Sri Lanka ·
    tracesolutionsglobal.com" and "Not interested? Reply 'no thanks' and we won't email again."
 3. Set `status 'Draft ready'` (or keep `Contacted` for follow-ups), `notes` += "TRACE draft <date>",
-   `next_follow_up` = +7 days, `updated_by 'TRACE · Kasun'`. The owner sets `Contacted` when he sends.
+   `next_follow_up` = +7 days, `updated_by 'TRACE · Spider-Man'`. The owner sets `Contacted` when he sends.
 4. If a reply in Gmail says no / unsubscribe: set `Do not contact`.
 
-### Sahan: Builder (Wednesdays)
+### Iron Man: Builder (Wednesdays)
 
 1. Pick the best lead without a demo: `status in ('New','Draft ready','Called')`, `demo_url is null`, no website,
    sector we have a template for (see `demos/`: gym, café/restaurant, bakery, grocery/store, booking).
@@ -76,7 +76,7 @@ Dashboard: tracesolutionsglobal.com/marketing/ (reads `marketing/data/*.json`, i
 3. Open a pull request titled "Concept: <business> (<sector>, <area>)" with the screenshots described. Never merge.
 4. Next Wednesday, for merged concept PRs: set that lead's `demo_url` and `status 'Demo ready'`.
 
-### Oshan: Operator (daily)
+### War Machine: Operator (daily)
 
 Check and record in `data/trace.json` → `ops`:
 - tracesolutionsglobal.com, /build.html, /work.html, /marketing/ and every `demos/*/` page load (Firecrawl scrape
@@ -85,18 +85,23 @@ Check and record in `data/trace.json` → `ops`:
 - Windsor.ai `get_connectors`: any account in `inactive_accounts` (needs sign-in).
 - `list_triggers`: every TRACE / marketing scheduled job is enabled and its last run succeeded.
 - Supabase project status is ACTIVE_HEALTHY.
+
+`ops` shape (the TRACE command centre at /trace/ reads it):
+`{checked, ok, problems: [..], pages: [{name, url, status: "up"|"down"|"unchecked", note}],
+ accounts: [{name, channel, status: "connected"|"needs sign-in"|"not connected"}],
+ jobs: [{name, enabled, last_status, last_run}]}`.
 Notify the owner only if something is broken. Never change anything.
 
-### Gaya: Guardian + TRACE weekly brief (Sundays, after the marketing run)
+### Black Panther: Guardian + TRACE weekly brief (Sundays, after the marketing run)
 
 Audit (read-only, except holding a post):
 - Every upcoming queue caption: no invented reviews, client counts, results, prices or offers; correct brand
   and channel; no duplicate titles. A post that breaks a rule → `status 'hold'` with `error` = the reason
-  (Nila skips anything not `ready`).
+  (Falcon skips anything not `ready`).
 - Ads: `data/ads.json` came from read-only calls; no campaign changes were made by the team.
 - Gmail: count drafts made by TRACE this week; none were sent by an agent.
 - Leads: no `Do not contact` lead got a new draft; no private personal data was added.
-- Pull requests from Sahan waiting for review.
+- Pull requests from Iron Man waiting for review.
 Then write the **TRACE weekly brief** to `data/trace.json` → `brief` and send it as one notification:
 leads found, enquiries planned, drafts waiting to send, concepts waiting for review, posts planned, best post,
 ads, problems, and the 3 things the owner should do this week.

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T00:38:30+05:30",
+ "updated": "2026-12-14T00:49:30+05:30",
  "image_base": "https://raw.githubusercontent.com/tracesolutionsglobal/tracesolutionsglobal/main/marketing/assets/",
  "cycle": {
   "anchor": "2026-12-14",
@@ -15,84 +15,84 @@
  "team": [
   {
    "id": "maya",
-   "name": "Maya",
+   "name": "Captain America",
    "role": "Marketing Lead",
    "does": "Plans each fortnight, keeps every posting day filled for each brand, and writes the weekly summary.",
    "when": "Sundays, 5:23 PM"
   },
   {
    "id": "kavi",
-   "name": "Kavi",
+   "name": "Scarlet Witch",
    "role": "Content Creator",
    "does": "Makes the images and captions: real website screenshots for Trace Solutions Global, product posters for Trace Street Clothing, and bakery photos for Bake Away.",
    "when": "Sundays, plus any day an image is missing"
   },
   {
    "id": "nila",
-   "name": "Nila",
+   "name": "Falcon",
    "role": "Publisher",
    "does": "Posts each day's content to Facebook and Instagram at about 7 PM on posting days, and never posts twice.",
    "when": "Every day, 6:47 PM (rests on rest days)"
   },
   {
    "id": "ravi",
-   "name": "Ravi",
+   "name": "Hawkeye",
    "role": "Ads Analyst",
    "does": "Reads Meta ads results each week and suggests what to change. He never changes budgets or campaigns himself.",
    "when": "Sundays"
   },
   {
    "id": "isuri",
-   "name": "Isuri",
+   "name": "Vision",
    "role": "Insights",
    "does": "Collects reach, followers and engagement for every page each week, so you can see what's working.",
    "when": "Sundays"
   },
   {
    "id": "tara",
-   "name": "Tara",
+   "name": "Captain Marvel",
    "role": "Video Presenter",
    "does": "Your HeyGen avatar for video ads. Video clips go in the queue as Reels when you make them.",
    "when": "When you add a video"
   },
   {
    "id": "dilini",
-   "name": "Dilini",
+   "name": "Black Widow",
    "role": "Researcher",
    "does": "Finds local businesses with no website or a broken one and adds them to your lead sheet. Business details only.",
    "when": "Mondays, 10:17 AM"
   },
   {
    "id": "arjun",
-   "name": "Arjun",
+   "name": "Doctor Strange",
    "role": "Architect",
    "does": "Turns each new website enquiry into a build plan and a reply draft. Skips spam and tests.",
    "when": "Every day, 9:23 AM"
   },
   {
    "id": "kasun",
-   "name": "Kasun",
+   "name": "Spider-Man",
    "role": "Sales",
    "does": "Writes outreach and follow-up email drafts for leads in Gmail. You read and send them; he never sends.",
    "when": "Tuesdays and Fridays, 10:43 AM"
   },
   {
    "id": "sahan",
-   "name": "Sahan",
+   "name": "Iron Man",
    "role": "Builder",
    "does": "Builds one website concept a week for a top lead and opens a pull request for you to review.",
    "when": "Wednesdays, 11:07 AM"
   },
   {
    "id": "oshan",
-   "name": "Oshan",
+   "name": "War Machine",
    "role": "Operator",
    "does": "Checks the website, demos, post images, account connections and every scheduled job. Pings you only if something breaks.",
    "when": "Every day, 8:13 AM"
   },
   {
    "id": "gaya",
-   "name": "Gaya",
+   "name": "Black Panther",
    "role": "Guardian",
    "does": "Audits the week (no invented claims, no wrong-brand posts, no sent emails), holds risky posts and writes the TRACE weekly brief.",
    "when": "Sundays, 6:13 PM"
@@ -457,7 +457,12 @@
   {
    "when": "2026-12-14T00:38:30+05:30",
    "who": "TRACE",
-   "text": "TRACE is live: six business teammates joined the marketing team (Dilini, Arjun, Kasun, Sahan, Oshan, Gaya). Runbook: marketing/TRACE.md."
+   "text": "TRACE is live: six business teammates joined the marketing team (Black Widow, Doctor Strange, Spider-Man, Iron Man, War Machine, Black Panther). Runbook: marketing/TRACE.md."
+  },
+  {
+   "when": "2026-12-14T00:49:30+05:30",
+   "who": "TRACE",
+   "text": "The team now goes by Avengers names, and the TRACE command centre is live at /trace/ for admins."
   }
  ]
 }

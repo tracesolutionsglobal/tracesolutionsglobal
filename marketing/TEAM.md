@@ -12,14 +12,14 @@ Time zone: Asia/Colombo for every date and time.
 
 | Name | Role | Job |
 |---|---|---|
-| Maya | Marketing Lead | Sunday planning: keep every posting day for the next 14 days filled with one post per active brand. Writes the weekly log line. |
-| Kavi | Content Creator | Makes images + captions for queue items with `status: "needs_image"`. |
-| Nila | Publisher | Daily: posts today's `ready` items to each active channel, once. |
-| Ravi | Ads Analyst | Sunday: reads Meta ads results (read-only) and writes `data/ads.json`. Never changes campaigns, budgets or bids. |
-| Isuri | Insights | Sunday: reads page/account insights and writes `data/insights.json`. |
-| Tara | Video Presenter | The owner's HeyGen avatar. Videos are added by the owner; Nila posts them as Reels when a queue item has `video`. |
+| Captain America | Marketing Lead | Sunday planning: keep every posting day for the next 14 days filled with one post per active brand. Writes the weekly log line. |
+| Scarlet Witch | Content Creator | Makes images + captions for queue items with `status: "needs_image"`. |
+| Falcon | Publisher | Daily: posts today's `ready` items to each active channel, once. |
+| Hawkeye | Ads Analyst | Sunday: reads Meta ads results (read-only) and writes `data/ads.json`. Never changes campaigns, budgets or bids. |
+| Vision | Insights | Sunday: reads page/account insights and writes `data/insights.json`. |
+| Captain Marvel | Video Presenter | The owner's HeyGen avatar. Videos are added by the owner; Falcon posts them as Reels when a queue item has `video`. |
 
-The six business teammates (Dilini, Arjun, Kasun, Sahan, Oshan, Gaya) and TRACE, the master agent, are in
+The six business teammates (Black Widow, Doctor Strange, Spider-Man, Iron Man, War Machine, Black Panther) and TRACE, the master agent, are in
 `marketing/TRACE.md`.
 
 ## Posting rhythm
@@ -40,13 +40,13 @@ Always confirm account names with `get_connectors` before posting. Never post on
 brand's page. Before using an Instagram account, check it is listed as active (not in `inactive_accounts`);
 if a brand's Instagram becomes active, set `brands[].channels.instagram.active = true` (and the account id).
 
-## Nila: posting (every day)
+## Falcon: posting (every day)
 
-1. Work out today (Colombo). If `cycleDay(today)` is `rest`: add a log line "Rest day." (who: Nila) only if no
+1. Work out today (Colombo). If `cycleDay(today)` is `rest`: add a log line "Rest day." (who: Falcon) only if no
    log line exists for today, commit, push, stop.
 2. For each queue item with `date == today`:
-   - `status == "posted"` → skip. `status == "hold"` → skip (Gaya the Guardian held it; see its `error`).
-   - `status == "needs_image"` → ask Kavi first (section below). If still no image → `status: "skipped"`,
+   - `status == "posted"` → skip. `status == "hold"` → skip (Black Panther the Guardian held it; see its `error`).
+   - `status == "needs_image"` → ask Scarlet Witch first (section below). If still no image → `status: "skipped"`,
      `error: "No image"`, continue.
    - `status == "ready"` → confirm the image URL returns HTTP 200 (curl -I). For each active channel of its brand
      that is not already in `posted`:
@@ -61,10 +61,10 @@ if a brand's Instagram becomes active, set `brands[].channels.instagram.active =
    - When every active channel is done: `status: "posted"`, `posted.at` = Colombo time "YYYY-MM-DD HH:MM".
      If a channel fails: keep the others, set `error` to a short plain reason (e.g. "Instagram needs sign-in"),
      `status: "failed"` only if nothing was posted.
-3. Add one log line (who: Nila) summarising what went out, set `plan.updated`, commit
-   ("Marketing: Nila posts <date>") and push to `main`.
+3. Add one log line (who: Falcon) summarising what went out, set `plan.updated`, commit
+   ("Marketing: Falcon posts <date>") and push to `main`.
 
-## Kavi: making content
+## Scarlet Witch: making content
 
 - **tsg (Trace Solutions Global)**: real website screenshots only. Take screenshots of tracesolutionsglobal.com
   pages or `demos/*` with Playwright from the repo files (1440x900 desktop or 390x844 phone, deviceScaleFactor 2),
@@ -83,19 +83,19 @@ if a brand's Instagram becomes active, set `brands[].channels.instagram.active =
   Save as `marketing/assets/ba/<id>.jpg` (1080x1350, JPEG under 8 MB). No logo or text on photos.
   Captions end with the WhatsApp + address lines used in existing items. No invented prices or offers.
 - Save every image as a 1080x1350 JPEG, set `status: "ready"`, commit, push, and wait until the raw URL
-  returns 200 before Nila posts it.
+  returns 200 before Falcon posts it.
 
-## Maya: Sunday planning
+## Captain America: Sunday planning
 
 1. For each brand, list the posting days in the next 14 days (on/after its `start`). Add a queue item for every
    posting day without one: `{id, brand, date, type, title, image, caption, status: "needs_image" or "ready",
-   made_by: "Kavi", posted: {}}` (+ `photo_prompt` for Bake Away). Mix formats; avoid repeating a topic within
+   made_by: "Scarlet Witch", posted: {}}` (+ `photo_prompt` for Bake Away). Mix formats; avoid repeating a topic within
    a week.
-2. Let Kavi make the images for items due in the next 7 days.
+2. Let Scarlet Witch make the images for items due in the next 7 days.
 3. Keep the queue tidy: leave posted items in place (the dashboard shows history).
-4. Add a log line (who: Maya) summarising the fortnight.
+4. Add a log line (who: Captain America) summarising the fortnight.
 
-## Ravi: ads (read-only)
+## Hawkeye: ads (read-only)
 
 Use Adspirer Social Ads: `meta_ads_read` (list_tools → get_tool_schema → execute) for the active Meta account
 (Azaam Dilshan, 299114322563233), last 7 days: spend, impressions, clicks, CTR, results, cost per result per
@@ -105,7 +105,7 @@ campaigns: [{name, status, spend, results}], recommendations: [3 short suggestio
 Never call `meta_ads_write` or anything that changes ads. If there are no active campaigns, say so in
 `recommendations` and suggest one simple boosted post idea per brand.
 
-## Isuri: insights
+## Vision: insights
 
 Use Windsor.ai `get_data` (call `get_fields` first) for `facebook_organic` (all three pages) and `instagram`
 (active accounts), last 7 days: followers, reach/impressions, engagement. Write `data/insights.json`:

@@ -2,5 +2,7 @@ User-agent: *
 Disallow: /admin/
 Disallow: /admin.html
 Disallow: /developer.html
+Disallow: /trace/
+Disallow: /marketing/
 Disallow: /api/
 Sitemap: https://tracesolutionsglobal.com/sitemap.xml
