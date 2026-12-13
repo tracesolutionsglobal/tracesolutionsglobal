@@ -1,0 +1,46 @@
+{
+ "updated": "2026-12-14T00:38:30+05:30",
+ "name": "TRACE",
+ "note": "Counts and plain summaries only. Names and contact details stay in Supabase and Gmail.",
+ "pipeline": {
+  "Leads": 54,
+  "New": 51,
+  "Draft ready": 0,
+  "Contacted": 0,
+  "Called": 1,
+  "Demo ready": 2,
+  "Won": 0
+ },
+ "agents": {
+  "dilini": {
+   "last_run": null,
+   "summary": "First search on Mon 21 Dec."
+  },
+  "arjun": {
+   "last_run": null,
+   "summary": "First check tomorrow, 9:23 AM. 4 enquiries in the system to review."
+  },
+  "kasun": {
+   "last_run": null,
+   "summary": "First drafts on Tue 15 Dec. 51 leads have an email address."
+  },
+  "sahan": {
+   "last_run": null,
+   "summary": "First concept on Wed 16 Dec."
+  },
+  "oshan": {
+   "last_run": null,
+   "summary": "First health check tomorrow, 8:13 AM."
+  },
+  "gaya": {
+   "last_run": null,
+   "summary": "First audit and weekly brief on Sun 20 Dec."
+  }
+ },
+ "ops": {
+  "checked": null,
+  "ok": null,
+  "problems": []
+ },
+ "brief": null
+}

@@ -19,6 +19,9 @@ Time zone: Asia/Colombo for every date and time.
 | Isuri | Insights | Sunday: reads page/account insights and writes `data/insights.json`. |
 | Tara | Video Presenter | The owner's HeyGen avatar. Videos are added by the owner; Nila posts them as Reels when a queue item has `video`. |
 
+The six business teammates (Dilini, Arjun, Kasun, Sahan, Oshan, Gaya) and TRACE, the master agent, are in
+`marketing/TRACE.md`.
+
 ## Posting rhythm
 
 `plan.cycle`: anchor 2026-12-14, pattern post, post, rest (repeats every 3 days).
@@ -42,7 +45,7 @@ if a brand's Instagram becomes active, set `brands[].channels.instagram.active =
 1. Work out today (Colombo). If `cycleDay(today)` is `rest`: add a log line "Rest day." (who: Nila) only if no
    log line exists for today, commit, push, stop.
 2. For each queue item with `date == today`:
-   - `status == "posted"` → skip.
+   - `status == "posted"` → skip. `status == "hold"` → skip (Gaya the Guardian held it; see its `error`).
    - `status == "needs_image"` → ask Kavi first (section below). If still no image → `status: "skipped"`,
      `error: "No image"`, continue.
    - `status == "ready"` → confirm the image URL returns HTTP 200 (curl -I). For each active channel of its brand

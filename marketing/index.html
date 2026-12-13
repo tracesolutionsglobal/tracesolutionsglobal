@@ -106,6 +106,9 @@ section{margin:2.4rem 0}
 .s-needs_image{background:var(--amber-soft);color:var(--amber)}
 .s-failed{background:var(--coral-soft);color:var(--coral)}
 .s-skipped{background:#EEF0F2;color:var(--ink-2)}
+.s-hold{background:var(--coral-soft);color:var(--coral)}
+#pipeline{grid-template-columns:repeat(7,1fr)}#pipeline div{background:#fff;border:1px solid rgba(0,0,0,.08)}
+@media (max-width:680px){#pipeline{grid-template-columns:repeat(3,1fr)}}
 .links{display:flex;gap:.6rem;margin-top:.35rem;font-size:.82rem;font-weight:600}
 
 /* brands */
@@ -162,9 +165,9 @@ footer{color:var(--ink-3);font-size:.8rem;padding:2rem 0 3rem}
 <main id="app" hidden>
   <header class="hero">
     <div class="wrap">
-      <div class="kicker">Trace marketing team</div>
-      <h1>Six teammates. <em>Three brands.</em> Posting on autopilot.</h1>
-      <p class="lede">Your AI marketing team plans, makes and posts content for Trace Solutions Global, Trace Street Clothing and Bake Away. They post on two days, rest on the third, and repeat, at about 7 PM Colombo time when people are most active.</p>
+      <div class="kicker">TRACE · one intelligence for Trace Solutions Global</div>
+      <h1>Twelve teammates. <em>Three brands.</em> One TRACE.</h1>
+      <p class="lede">Six teammates plan, make and post content for Trace Solutions Global, Trace Street Clothing and Bake Away (two posting days, then a rest day, at about 7 PM Colombo time). Six more find leads, plan enquiries, draft sales emails, build website concepts, watch the systems and guard the rules. You approve anything that goes out or costs money.</p>
       <div class="stats" id="stats"></div>
     </div>
   </header>
@@ -176,12 +179,19 @@ footer{color:var(--ink-3);font-size:.8rem;padding:2rem 0 3rem}
     </section>
 
     <section>
+      <div class="sec-head"><div><h2>TRACE business desk</h2><p>Leads, enquiries, sales drafts, concepts and system health. Names and emails stay in your lead sheet and Gmail, not on this page.</p></div></div>
+      <div class="kv" id="pipeline"></div>
+      <div class="two" style="margin-top:1rem"><div class="panel" id="desk"></div><div class="panel" id="ops"></div></div>
+      <div class="panel" id="brief" style="margin-top:1rem"></div>
+    </section>
+
+    <section>
       <div class="sec-head"><div><h2>How it works</h2><p>The whole loop runs by itself. You only step in to approve ad changes or add a video.</p></div></div>
       <div class="flow">
         <div class="step"><h3>Plan (Sundays)</h3><p>Maya fills the next two weeks so every posting day has one post per brand.</p></div>
         <div class="step"><h3>Create</h3><p>Kavi makes the images and captions: real site screenshots, product posters and bakery photos.</p></div>
         <div class="step"><h3>Post (2 on, 1 off)</h3><p>Nila publishes at about 7 PM on posting days, to every connected Facebook and Instagram account.</p></div>
-        <div class="step"><h3>Review</h3><p>Ravi checks the ads and Isuri checks reach and followers, then this page updates.</p></div>
+        <div class="step"><h3>Review</h3><p>Ravi checks the ads and Isuri checks reach and followers. Gaya audits the week and can hold a post.</p></div>
       </div>
     </section>
 
@@ -228,7 +238,7 @@ footer{color:var(--ink-3);font-size:.8rem;padding:2rem 0 3rem}
 (function(){
   const $ = s => document.querySelector(s);
   const esc = s => String(s == null ? "" : s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
-  const AV = {maya:"#012228",kavi:"#E4572E",nila:"#158A49",ravi:"#B7791F",isuri:"#0B3A40",tara:"#7C3AED"};
+  const AV = {maya:"#012228",kavi:"#E4572E",nila:"#158A49",ravi:"#B7791F",isuri:"#0B3A40",tara:"#7C3AED",dilini:"#1D4ED8",arjun:"#0F766E",kasun:"#9A3412",sahan:"#374151",oshan:"#4D7C0F",gaya:"#831843",trace:"#111111"};
   const TOOLS = [
     ["Windsor.ai","Posts to Facebook & Instagram","https://onboard.windsor.ai"],
     ["Adspirer","Meta ads data for Ravi","https://adspirer.ai/connections"],
@@ -254,6 +264,17 @@ footer{color:var(--ink-3);font-size:.8rem;padding:2rem 0 3rem}
     return plan.cycle.pattern[((n % plan.cycle.pattern.length) + plan.cycle.pattern.length) % plan.cycle.pattern.length];
   }
   const brand = id => plan.brands.find(b => b.id === id) || {name:id,color:"#999"};
+
+  function renderTrace(tr){
+    if (!tr) { $("#pipeline").innerHTML = ""; $("#desk").innerHTML = `<p class="empty">TRACE data has not loaded yet.</p>`; return; }
+    $("#pipeline").innerHTML = Object.entries(tr.pipeline||{}).map(([k,v])=>`<div><b>${esc(v)}</b><span>${esc(k)}</span></div>`).join("");
+    const ag = tr.agents||{};
+    $("#desk").innerHTML = `<h3>Teammates</h3><table><tr><th>Who</th><th>Last run</th><th>Latest</th></tr>${Object.entries(ag).map(([id,a])=>{const m=plan.team.find(t=>t.id===id)||{name:id,role:""};return `<tr><td><b>${esc(m.name)}</b><br><span class="date">${esc(m.role)}</span></td><td>${a.last_run?esc(new Date(a.last_run).toLocaleString("en-GB",{timeZone:"Asia/Colombo",day:"numeric",month:"short",hour:"2-digit",minute:"2-digit"})):"Not yet"}</td><td>${esc(a.summary||"")}</td></tr>`}).join("")}</table>`;
+    const o = tr.ops||{};
+    $("#ops").innerHTML = `<h3><span class="avatar" style="background:${AV.oshan};width:30px;height:30px;font-size:.85rem;border-radius:9px">O</span>Systems · Oshan</h3>` + (o.checked ? `<p class="date">Checked ${esc(new Date(o.checked).toLocaleString("en-GB",{timeZone:"Asia/Colombo"}))}</p>${o.ok?`<p class="ok">Everything is working.</p>`:""}${(o.problems||[]).length?`<ul class="recs">${o.problems.map(x=>`<li class="warn">${esc(x)}</li>`).join("")}</ul>`:""}` : `<p class="empty">Oshan's first health check runs at 8:13 AM.</p>`);
+    const b = tr.brief;
+    $("#brief").innerHTML = `<h3><span class="avatar" style="background:${AV.gaya};width:30px;height:30px;font-size:.85rem;border-radius:9px">G</span>TRACE weekly brief · Gaya</h3>` + (b ? `<p class="date">${esc(b.week||"")}</p>${b.summary?`<p>${esc(b.summary)}</p>`:""}${(b.todo||[]).length?`<h3 style="margin-top:.8rem;font-size:.95rem">Your three things this week</h3><ul class="recs">${b.todo.map(x=>`<li>${esc(x)}</li>`).join("")}</ul>`:""}${(b.problems||[]).length?`<ul class="recs">${b.problems.map(x=>`<li class="warn">${esc(x)}</li>`).join("")}</ul>`:""}` : `<p class="empty">The first weekly brief arrives on Sunday evening, after Gaya's audit.</p>`);
+  }
 
   function render(ads, ins){
     const today = iso(colombo());
@@ -288,7 +309,7 @@ footer{color:var(--ink-3);font-size:.8rem;padding:2rem 0 3rem}
     $("#filters").innerHTML = [["all","All"]].concat(plan.brands.map(b=>[b.id,b.name])).map(([id,n])=>`<button class="chip" data-b="${id}" aria-pressed="${brandF===id}">${esc(n)}</button>`).join("");
     document.querySelectorAll("#filters .chip").forEach(c=>c.onclick=()=>{brandF=c.dataset.b;render(ads,ins)});
 
-    const LBL = {ready:"Ready",posted:"Posted",needs_image:"Needs image",failed:"Failed",skipped:"Skipped"};
+    const LBL = {ready:"Ready",posted:"Posted",needs_image:"Needs image",failed:"Failed",skipped:"Skipped",hold:"On hold"};
     const list = plan.queue.filter(p => brandF==="all" || p.brand===brandF).slice().sort((a,b)=> (a.date<b.date?-1:a.date>b.date?1:0));
     $("#queue").innerHTML = list.map(p => {
       const b = brand(p.brand); const img = p.status!=="needs_image" ? plan.image_base + p.image : "";
@@ -335,9 +356,9 @@ footer{color:var(--ink-3);font-size:.8rem;padding:2rem 0 3rem}
   async function load(){
     const bust = "?t=" + Date.now();
     const get = p => fetch(p + bust).then(r => r.ok ? r.json() : null).catch(() => null);
-    const [p, ads, ins] = await Promise.all([get("data/plan.json"), get("data/ads.json"), get("data/insights.json")]);
+    const [p, ads, ins, tr] = await Promise.all([get("data/plan.json"), get("data/ads.json"), get("data/insights.json"), get("data/trace.json")]);
     if (!p) { $("#app").innerHTML = '<p class="gate">The plan could not load. Refresh to try again.</p>'; return; }
-    plan = p; render(ads, ins);
+    plan = p; render(ads, ins); renderTrace(tr);
   }
 
   async function allowed(){
