@@ -1,6 +1,36 @@
 {
- "updated": null,
- "period": null,
- "pages": [],
- "note": "Isuri fills this in every Sunday."
+ "updated": "2026-12-13T17:40:00+05:30",
+ "period": "2026-12-06 to 2026-12-12",
+ "pages": [
+  {
+   "name": "Trace Street Clothing (Facebook)",
+   "followers": 66,
+   "reach": 6,
+   "engagement": 0
+  },
+  {
+   "name": "Trace Solutions Global (Facebook)",
+   "followers": 1,
+   "reach": 0,
+   "engagement": 0
+  },
+  {
+   "name": "Bake Away (Facebook)",
+   "followers": 31,
+   "reach": 187,
+   "engagement": 22
+  },
+  {
+   "name": "bake_away_sl (Instagram)",
+   "followers": 27,
+   "reach": 19,
+   "engagement": 21
+  }
+ ],
+ "metric_note": "Facebook reach = page impressions; Instagram reach = 7-day profile reach, engagement = total interactions (149 views).",
+ "highlights": [
+  "Bake Away is the only page getting seen: best post was the fudgy brownies (50 Facebook impressions, 4 engagements); the ribbon cake got the best Instagram reach (15).",
+  "Trace Solutions Global's 18 old text-card posts this week reached nobody (0 impressions, 1 follower). Several of them claim reviews and 'dozens of clients' that the team rules don't allow; the new screenshot posts take over on 23 Dec.",
+  "Trace Street Clothing has 66 followers but only 6 impressions and no posts this week; its new poster series starts tomorrow (14 Dec)."
+ ]
 }

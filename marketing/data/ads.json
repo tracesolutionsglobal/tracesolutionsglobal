@@ -1,9 +1,19 @@
 {
- "updated": null,
+ "updated": "2026-12-13T17:40:00+05:30",
  "account": "Azaam Dilshan (299114322563233)",
- "period": null,
- "summary": null,
+ "period": "2026-12-06 to 2026-12-13",
+ "summary": {
+  "Spend": "$0.00",
+  "Results": 0,
+  "Cost per result": "–",
+  "Clicks": 0,
+  "CTR": "–"
+ },
  "campaigns": [],
- "recommendations": [],
- "note": "Ravi fills this in every Sunday."
+ "note": "23 campaigns exist (20 switched on, 3 paused) but Meta reported no spend or delivery in the last 7 days. Most were set up in 2025 for Trace Street Clothing and a December 2025 appeal.",
+ "recommendations": [
+  "No ads delivered this week even though 20 campaigns are switched on: open Meta Ads Manager and check billing / why they are not spending, then turn off the old 2025 campaigns so the account is tidy.",
+  "Trace Street Clothing: boost the 'Red Flag' poster (posts 14 Dec) for 5 days at about $2/day with a Messages goal, aimed at 18–34 in Colombo.",
+  "Bake Away: boost the brownie post (best Facebook reach this week, 50) or the 26 Dec cookie-box post for 3–4 days with a WhatsApp/Messages goal around Nugegoda; Trace Solutions Global: boost the 23 Dec website showcase to local business owners once it is live."
+ ]
 }
