@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T00:38:30+05:30",
+ "updated": "2026-12-14T08:16:06+05:30",
  "name": "TRACE",
  "note": "Counts and plain summaries only. Names and contact details stay in Supabase and Gmail.",
  "pipeline": {
@@ -29,8 +29,8 @@
    "summary": "First concept on Wed 16 Dec."
   },
   "oshan": {
-   "last_run": null,
-   "summary": "First health check today, 8:13 AM."
+   "last_run": "2026-12-14T08:16:06+05:30",
+   "summary": "All 13 pages up, next 3 days' post images in place, Supabase healthy, all 9 jobs enabled. 1 problem: Trace Solutions Global Instagram needs sign-in."
   },
   "gaya": {
    "last_run": null,
@@ -38,12 +38,184 @@
   }
  },
  "ops": {
-  "checked": null,
-  "ok": null,
-  "problems": [],
-  "pages": [],
-  "accounts": [],
-  "jobs": []
+  "checked": "2026-12-14T08:16:06+05:30",
+  "ok": false,
+  "problems": [
+   "Trace Solutions Global Instagram needs to sign in again on Windsor.ai, so nothing can post to it (the old evening Instagram task that posts there until 22 Dec will fail)."
+  ],
+  "pages": [
+   {
+    "name": "Home",
+    "url": "https://tracesolutionsglobal.com/",
+    "status": "up",
+    "note": "HTTP 200 (Firecrawl)"
+   },
+   {
+    "name": "Build",
+    "url": "https://tracesolutionsglobal.com/build.html",
+    "status": "up",
+    "note": "HTTP 200 (Firecrawl)"
+   },
+   {
+    "name": "Work",
+    "url": "https://tracesolutionsglobal.com/work.html",
+    "status": "up",
+    "note": "HTTP 200 (Firecrawl)"
+   },
+   {
+    "name": "Marketing dashboard",
+    "url": "https://tracesolutionsglobal.com/marketing/",
+    "status": "up",
+    "note": "HTTP 200 (Firecrawl)"
+   },
+   {
+    "name": "TRACE command centre",
+    "url": "https://tracesolutionsglobal.com/trace/",
+    "status": "up",
+    "note": "HTTP 200 (Firecrawl)"
+   },
+   {
+    "name": "Demo: bake-away",
+    "url": "https://tracesolutionsglobal.com/demos/bake-away/",
+    "status": "up",
+    "note": "HTTP 200 (Firecrawl)"
+   },
+   {
+    "name": "Demo: forma-gym",
+    "url": "https://tracesolutionsglobal.com/demos/forma-gym/",
+    "status": "up",
+    "note": "HTTP 200 (Firecrawl)"
+   },
+   {
+    "name": "Demo: lamp-login",
+    "url": "https://tracesolutionsglobal.com/demos/lamp-login/",
+    "status": "up",
+    "note": "HTTP 200 (Firecrawl)"
+   },
+   {
+    "name": "Demo: leap-yard",
+    "url": "https://tracesolutionsglobal.com/demos/leap-yard/",
+    "status": "up",
+    "note": "HTTP 200 (Firecrawl)"
+   },
+   {
+    "name": "Demo: mandi-house",
+    "url": "https://tracesolutionsglobal.com/demos/mandi-house/",
+    "status": "up",
+    "note": "HTTP 200 (Firecrawl)"
+   },
+   {
+    "name": "Demo: new-mart",
+    "url": "https://tracesolutionsglobal.com/demos/new-mart/",
+    "status": "up",
+    "note": "HTTP 200 (Firecrawl)"
+   },
+   {
+    "name": "Demo: sample-store",
+    "url": "https://tracesolutionsglobal.com/demos/sample-store/",
+    "status": "up",
+    "note": "HTTP 200 (Firecrawl)"
+   },
+   {
+    "name": "Demo: team-dashboard",
+    "url": "https://tracesolutionsglobal.com/demos/team-dashboard/",
+    "status": "up",
+    "note": "HTTP 200 (Firecrawl)"
+   }
+  ],
+  "accounts": [
+   {
+    "name": "Trace Solutions Global",
+    "channel": "Facebook",
+    "status": "connected"
+   },
+   {
+    "name": "Trace Solutions Global",
+    "channel": "Instagram",
+    "status": "needs sign-in"
+   },
+   {
+    "name": "Trace Street Clothing",
+    "channel": "Facebook",
+    "status": "connected"
+   },
+   {
+    "name": "Trace Street Clothing",
+    "channel": "Instagram",
+    "status": "not connected"
+   },
+   {
+    "name": "Bake Away",
+    "channel": "Facebook",
+    "status": "connected"
+   },
+   {
+    "name": "Bake Away",
+    "channel": "Instagram",
+    "status": "connected"
+   },
+   {
+    "name": "Supabase (leads database)",
+    "channel": "Supabase",
+    "status": "connected"
+   }
+  ],
+  "jobs": [
+   {
+    "name": "Falcon daily posting (7 PM)",
+    "enabled": true,
+    "last_status": "succeeded",
+    "last_run": "2026-12-13T18:47:19+05:30"
+   },
+   {
+    "name": "Marketing team Sundays (Captain America, Scarlet Witch, Hawkeye, Vision)",
+    "enabled": true,
+    "last_status": "succeeded",
+    "last_run": "2026-12-13T17:23:17+05:30"
+   },
+   {
+    "name": "War Machine daily health check",
+    "enabled": true,
+    "last_status": "running",
+    "last_run": "2026-12-14T08:14:39+05:30"
+   },
+   {
+    "name": "Doctor Strange new enquiries",
+    "enabled": true,
+    "last_status": "not run yet",
+    "last_run": null
+   },
+   {
+    "name": "Black Widow weekly leads",
+    "enabled": true,
+    "last_status": "not run yet",
+    "last_run": null
+   },
+   {
+    "name": "Christmas outreach (Black Widow + Spider-Man)",
+    "enabled": true,
+    "last_status": "not run yet",
+    "last_run": null
+   },
+   {
+    "name": "Spider-Man sales drafts",
+    "enabled": true,
+    "last_status": "not run yet",
+    "last_run": null
+   },
+   {
+    "name": "Iron Man weekly website concept",
+    "enabled": true,
+    "last_status": "not run yet",
+    "last_run": null
+   },
+   {
+    "name": "Black Panther guardian + weekly brief",
+    "enabled": true,
+    "last_status": "not run yet",
+    "last_run": null
+   }
+  ]
  },
  "brief": null
 }
