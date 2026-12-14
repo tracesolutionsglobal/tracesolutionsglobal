@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T09:24:12+05:30",
+ "updated": "2026-12-14T17:05:00+05:30",
  "image_base": "https://raw.githubusercontent.com/tracesolutionsglobal/tracesolutionsglobal/main/marketing/assets/",
  "cycle": {
   "anchor": "2026-12-14",
@@ -478,6 +478,16 @@
    "when": "2026-12-14T10:55:00+05:30",
    "who": "Black Widow",
    "text": "Weekly leads: 15 new estate agents with no website (Nugegoda 8, Dehiwala 7) added to the lead sheet. Lead sheet now 69 (66 New)."
+  },
+  {
+   "when": "2026-12-14T17:05:00+05:30",
+   "who": "Black Widow",
+   "text": "Christmas campaign day 1 (gyms): 48 gyms with no website found in Colombo, Gampaha, Negombo and Kandy and added to the lead sheet (14 with email, 34 to call)."
+  },
+  {
+   "when": "2026-12-14T17:05:00+05:30",
+   "who": "Spider-Man",
+   "text": "Christmas campaign day 1: 14 Christmas offer emails sent to gyms (Rs. 35,000, normal Rs. 65,000). Follow-ups due 19 Dec."
   }
  ]
 }

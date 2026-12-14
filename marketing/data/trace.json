@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-14T10:55:00+05:30",
+ "updated": "2026-12-14T17:05:00+05:30",
  "name": "TRACE",
  "note": "Counts and plain summaries only. Names and contact details stay in Supabase and Gmail.",
  "pipeline": {
-  "Leads": 69,
-  "New": 66,
+  "Leads": 117,
+  "New": 100,
+  "Contacted": 14,
   "Draft ready": 0,
-  "Contacted": 0,
   "Called": 1,
   "Demo ready": 2,
   "Won": 0
  },
  "agents": {
   "dilini": {
-   "last_run": "2026-12-14T10:55:00+05:30",
-   "summary": "Weekly search: estate agents in Nugegoda and Dehiwala. 80 Google Maps listings checked, 15 new leads with no website of their own added (8 Nugegoda, 7 Dehiwala), each double-checked on Google. No duplicates. Note: the lead sheet only accepts source finder/manual/harvey/import and statuses without 'Email ready'/'Contacted', so rows were saved as source 'import' with 'TRACE research' in the notes."
+   "last_run": "2026-12-14T17:05:00+05:30",
+   "summary": "Christmas campaign day 1 (gyms): 80 Google Maps listings checked in Colombo, Gampaha, Negombo and Kandy. 48 gyms with no website of their own (each double-checked on Google) added to the lead sheet; 14 have a public business email, 34 are saved for calling or WhatsApp. 23 skipped because they already have a website."
   },
   "arjun": {
    "last_run": "2026-12-14T09:24:12+05:30",
@@ -25,8 +25,8 @@
    "test": 2
   },
   "kasun": {
-   "last_run": null,
-   "summary": "First drafts on Tue 15 Dec. 51 leads have an email address."
+   "last_run": "2026-12-14T17:05:00+05:30",
+   "summary": "Christmas campaign day 1: sent 14 Christmas offer emails to gyms from sales@ via Resend (Rs. 65,000 crossed out, Rs. 35,000 Christmas price). Follow-ups due 19 Dec. The lead sheet does not allow status 'Contacted', so emailed leads stay 'New' with last_contacted set."
   },
   "sahan": {
    "last_run": null,

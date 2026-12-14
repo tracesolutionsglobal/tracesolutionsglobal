@@ -122,7 +122,23 @@
    "search": "pet shop"
   }
  ],
- "days": [],
+ "days": [
+  {
+   "date": "2026-12-14",
+   "niche": "Gyms & fitness centres",
+   "cities": [
+    "Colombo",
+    "Gampaha",
+    "Negombo",
+    "Kandy"
+   ],
+   "found": 80,
+   "no_website": 48,
+   "with_email": 14,
+   "emailed": 14,
+   "skipped_have_website": 23
+  }
+ ],
  "price_html": "<p style=\"font-size:18px;margin:16px 0\">Our normal price: <s style=\"color:#888\">Rs. 65,000</s><br><b style=\"font-size:24px;color:#158A49\">Christmas price: Rs. 35,000</b></p>",
  "price_plain": "Our normal price: Rs. 65,000. Christmas price: Rs. 35,000."
 }
