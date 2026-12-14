@@ -215,7 +215,9 @@
       ],
       "image_ready": true,
       "type": "poster",
-      "canva_design_id": "DAHdrv0yays"
+      "canva_design_id": "DAHdrv0yays",
+      "fb_post_id": "102582758877183_1203849525661035",
+      "ig_error": "Instagram API error twice at 06:13/06:14 UTC (retry later); retrying"
     },
     {
       "type": "photo",
