@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T08:16:06+05:30",
+ "updated": "2026-12-14T09:24:12+05:30",
  "name": "TRACE",
  "note": "Counts and plain summaries only. Names and contact details stay in Supabase and Gmail.",
  "pipeline": {
@@ -17,8 +17,12 @@
    "summary": "First search today (Mon 14 Dec), 10:17 AM."
   },
   "arjun": {
-   "last_run": null,
-   "summary": "First check today, 9:23 AM. 4 enquiries in the system to review."
+   "last_run": "2026-12-14T09:24:12+05:30",
+   "summary": "Reviewed 4 open enquiries: 1 real enquiry planned (Business package suggested) with a reply draft waiting in Gmail, 2 tests and 1 directory sales pitch marked and skipped.",
+   "planned": 1,
+   "drafts": 1,
+   "spam": 1,
+   "test": 2
   },
   "kasun": {
    "last_run": null,
