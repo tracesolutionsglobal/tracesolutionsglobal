@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-14T09:24:12+05:30",
+ "updated": "2026-12-14T10:55:00+05:30",
  "name": "TRACE",
  "note": "Counts and plain summaries only. Names and contact details stay in Supabase and Gmail.",
  "pipeline": {
-  "Leads": 54,
-  "New": 51,
+  "Leads": 69,
+  "New": 66,
   "Draft ready": 0,
   "Contacted": 0,
   "Called": 1,
@@ -13,8 +13,8 @@
  },
  "agents": {
   "dilini": {
-   "last_run": null,
-   "summary": "First search today (Mon 14 Dec), 10:17 AM."
+   "last_run": "2026-12-14T10:55:00+05:30",
+   "summary": "Weekly search: estate agents in Nugegoda and Dehiwala. 80 Google Maps listings checked, 15 new leads with no website of their own added (8 Nugegoda, 7 Dehiwala), each double-checked on Google. No duplicates. Note: the lead sheet only accepts source finder/manual/harvey/import and statuses without 'Email ready'/'Contacted', so rows were saved as source 'import' with 'TRACE research' in the notes."
   },
   "arjun": {
    "last_run": "2026-12-14T09:24:12+05:30",
