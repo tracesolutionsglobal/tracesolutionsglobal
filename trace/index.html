@@ -440,9 +440,26 @@ tr:last-child td{border-bottom:0}
     }).join("") || `<p class="empty">No activity yet.</p>`;
   }
 
+  function voice(){
+    const team = (S.plan && S.plan.team) || [];
+    const lines = team.filter(m=>AG[m.id]).map(m=>{ const w = work(m.id); return `${m.name} (${m.role}): ${PILL[w.st][1]}. ${w.txt} To do: ${todo(m.id)}.`; });
+    const stat = `Time in Colombo: ${colombo().toISOString().slice(0,16).replace("T"," ")}.\n` + lines.join("\n");
+    let el = document.querySelector("elevenlabs-convai");
+    if (!el) {
+      el = document.createElement("elevenlabs-convai");
+      el.setAttribute("agent-id", "agent_8701m9v0mqxefw99mjmh7r388sgh");
+      document.body.appendChild(el);
+      const sc = document.createElement("script");
+      sc.src = "https://unpkg.com/@elevenlabs/convai-widget-embed"; sc.async = true; sc.type = "text/javascript";
+      document.body.appendChild(sc);
+    }
+    el.setAttribute("dynamic-variables", JSON.stringify({team_status: stat.slice(0, 6000)}));
+  }
+
   function render(){
     $("#updated").textContent = "Updated " + when(new Date().toISOString()) + " Colombo";
     kpis(); renderHub(); renderDetail(); pages(); systems(); money(); leads(); next(); log();
+    try { voice(); } catch (e) {}
   }
 
   async function load(){
