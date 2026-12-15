@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T10:44:27+05:30",
+  "updated": "2026-12-15T10:50:12+05:30",
   "image_base": "https://raw.githubusercontent.com/tracesolutionsglobal/tracesolutionsglobal/main/marketing/assets/",
   "cycle": {
     "anchor": "2026-12-14",
@@ -506,6 +506,16 @@
       "when": "2026-12-15T10:44:27+05:30",
       "who": "Spider-Man",
       "text": "Sales run: 0 drafts. No eligible lead has an email outside the Christmas campaign. No lead replies in Gmail, but the sales@ mailbox could not be checked; 2 of 14 Christmas emails bounced."
+    },
+    {
+      "when": "2026-12-15T10:50:12+05:30",
+      "who": "Black Widow",
+      "text": "Christmas campaign day 2 (bakeries & cake shops): 69 new leads without a website from Kurunegala, Galle, Matara and Nugegoda; 33 with a public email, 36 to call or WhatsApp."
+    },
+    {
+      "when": "2026-12-15T10:50:12+05:30",
+      "who": "Spider-Man",
+      "text": "Christmas campaign day 2: 15 Christmas offer emails sent to bakeries and cake shops (Rs. 35,000, normal Rs. 65,000), all delivered. Follow-ups due 20 Dec."
     }
   ]
 }

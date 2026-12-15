@@ -137,6 +137,21 @@
    "with_email": 14,
    "emailed": 14,
    "skipped_have_website": 23
+  },
+  {
+   "date": "2026-12-15",
+   "niche": "Bakeries & cake shops",
+   "cities": [
+    "Kurunegala",
+    "Galle",
+    "Matara",
+    "Nugegoda"
+   ],
+   "found": 108,
+   "no_website": 69,
+   "with_email": 33,
+   "emailed": 15,
+   "skipped_have_website": 32
   }
  ],
  "price_html": "<p style=\"font-size:18px;margin:16px 0\">Our normal price: <s style=\"color:#888\">Rs. 65,000</s><br><b style=\"font-size:24px;color:#158A49\">Christmas price: Rs. 35,000</b></p>",
