@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T10:50:12+05:30",
+  "updated": "2026-12-15T18:48:09+05:30",
   "image_base": "https://raw.githubusercontent.com/tracesolutionsglobal/tracesolutionsglobal/main/marketing/assets/",
   "cycle": {
     "anchor": "2026-12-14",
@@ -177,9 +177,12 @@
       "title": "Star Girl",
       "image": "tsc/star-girl.jpg",
       "caption": "St★r girl energy only. ✨\nOur Star Girl oversized tee: clean, simple and loud in all the right ways. Stand Out capsule.\n\nDM us to order 📩\n\n#TraceStreetClothing #TraceStreet #StreetwearSriLanka #OversizedTee #MadeInSriLanka",
-      "status": "ready",
+      "status": "posted",
       "made_by": "Kavi",
-      "posted": {}
+      "posted": {
+        "fb_post_id": "549538418231809_122191801916676703",
+        "at": "2026-12-15 18:48"
+      }
     },
     {
       "id": "tsc-03",
@@ -516,6 +519,11 @@
       "when": "2026-12-15T10:50:12+05:30",
       "who": "Spider-Man",
       "text": "Christmas campaign day 2: 15 Christmas offer emails sent to bakeries and cake shops (Rs. 35,000, normal Rs. 65,000), all delivered. Follow-ups due 20 Dec."
+    },
+    {
+      "when": "2026-12-15T18:48:09+05:30",
+      "who": "Falcon",
+      "text": "Posted Trace Street Clothing \"Star Girl\" to Facebook (post 549538418231809_122191801916676703). No other brand due today."
     }
   ]
 }
