@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T10:51:45+05:30",
+ "updated": "2026-12-16T11:10:30+05:30",
  "name": "TRACE",
  "note": "Counts and plain summaries only. Names and contact details stay in Supabase and Gmail.",
  "pipeline": {
@@ -29,8 +29,8 @@
    "summary": "Christmas campaign day 3: sent 5 Christmas offer emails to salons from sales@ via Resend (Rs. 65,000 crossed out, Rs. 35,000 Christmas price); all 5 delivered. Follow-ups due 21 Dec. Fewer than usual because the Firecrawl credits ran out during the search. 1 more lead has an email but is on hold until its website is checked. Emailed leads stay 'New' in the lead sheet with last_contacted set, because it does not allow 'Contacted'."
   },
   "sahan": {
-   "last_run": null,
-   "summary": "First concept on Wed 16 Dec."
+   "last_run": "2026-12-16T11:10:30+05:30",
+   "summary": "First website concept built: a gym in Rajagiriya. The pull request is open and waiting for review. No earlier concepts had been merged, so no leads were moved to Demo ready."
   },
   "oshan": {
    "last_run": "2026-12-16T08:15:03+05:30",
