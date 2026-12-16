@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T08:15:03+05:30",
+ "updated": "2026-12-16T09:23:46+05:30",
  "name": "TRACE",
  "note": "Counts and plain summaries only. Names and contact details stay in Supabase and Gmail.",
  "pipeline": {
@@ -17,7 +17,7 @@
    "summary": "Christmas campaign day 2 (bakeries & cake shops): 108 Google Maps listings checked in Kurunegala, Galle, Matara and Nugegoda. 69 with no website of their own found on Google added to the lead sheet; 33 have a public business email, 36 are saved for calling or WhatsApp. 32 skipped because they already have a website."
   },
   "arjun": {
-   "last_run": "2026-12-15T09:23:51+05:30",
+   "last_run": "2026-12-16T09:23:46+05:30",
    "summary": "No new enquiries today. All 4 open enquiries were already reviewed (1 planned, 2 tests, 1 sales pitch).",
    "planned": 0,
    "drafts": 0,
