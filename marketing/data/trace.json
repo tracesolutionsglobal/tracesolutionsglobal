@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T10:50:12+05:30",
+ "updated": "2026-12-16T08:15:03+05:30",
  "name": "TRACE",
  "note": "Counts and plain summaries only. Names and contact details stay in Supabase and Gmail.",
  "pipeline": {
@@ -33,8 +33,8 @@
    "summary": "First concept on Wed 16 Dec."
   },
   "oshan": {
-   "last_run": "2026-12-15T08:15:02+05:30",
-   "summary": "All 13 pages up, next 3 days' post images in place, Supabase healthy, all 9 jobs enabled and no failed runs. 1 problem, same as yesterday: Trace Solutions Global Instagram needs sign-in."
+   "last_run": "2026-12-16T08:15:03+05:30",
+   "summary": "All 13 pages up, next 3 days' post images in place, Supabase healthy, all 9 jobs enabled and no failed runs (2 have their first run still to come). 1 problem, same as yesterday: Trace Solutions Global Instagram needs sign-in."
   },
   "gaya": {
    "last_run": null,
@@ -42,10 +42,10 @@
   }
  },
  "ops": {
-  "checked": "2026-12-15T08:15:02+05:30",
+  "checked": "2026-12-16T08:15:03+05:30",
   "ok": false,
   "problems": [
-   "Trace Solutions Global Instagram still needs to sign in again on Windsor.ai, so nothing can post to it (the old evening Instagram task that posts there until 22 Dec will fail)."
+   "Trace Solutions Global Instagram still needs to sign in again on Windsor.ai, so nothing can post to it (the old evening Instagram task that posts there until 22 Dec will fail, and the team's own posts for it start 23 Dec)."
   ],
   "pages": [
    {
@@ -169,7 +169,7 @@
     "name": "Falcon daily posting (7 PM)",
     "enabled": true,
     "last_status": "succeeded",
-    "last_run": "2026-12-14T18:47:26+05:30"
+    "last_run": "2026-12-15T18:47:33+05:30"
    },
    {
     "name": "Marketing team Sundays (Captain America, Scarlet Witch, Hawkeye, Vision)",
@@ -181,13 +181,13 @@
     "name": "War Machine daily health check",
     "enabled": true,
     "last_status": "running",
-    "last_run": "2026-12-15T08:14:01+05:30"
+    "last_run": "2026-12-16T08:13:58+05:30"
    },
    {
     "name": "Doctor Strange new enquiries",
     "enabled": true,
     "last_status": "succeeded",
-    "last_run": "2026-12-14T09:23:22+05:30"
+    "last_run": "2026-12-15T09:23:26+05:30"
    },
    {
     "name": "Black Widow weekly leads",
@@ -199,13 +199,13 @@
     "name": "Christmas outreach (Black Widow + Spider-Man)",
     "enabled": true,
     "last_status": "succeeded",
-    "last_run": "2026-12-14T10:41:03+05:30"
+    "last_run": "2026-12-15T10:39:57+05:30"
    },
    {
     "name": "Spider-Man sales drafts",
     "enabled": true,
-    "last_status": "not run yet",
-    "last_run": null
+    "last_status": "succeeded",
+    "last_run": "2026-12-15T10:43:30+05:30"
    },
    {
     "name": "Iron Man weekly website concept",
