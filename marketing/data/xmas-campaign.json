@@ -152,6 +152,22 @@
    "with_email": 33,
    "emailed": 15,
    "skipped_have_website": 32
+  },
+  {
+   "date": "2026-12-16",
+   "niche": "Salons & barbers",
+   "cities": [
+    "Moratuwa",
+    "Maharagama",
+    "Jaffna",
+    "Panadura"
+   ],
+   "found": 160,
+   "no_website": 17,
+   "with_email": 6,
+   "emailed": 5,
+   "skipped_have_website": 23,
+   "not_checked": 120
   }
  ],
  "price_html": "<p style=\"font-size:18px;margin:16px 0\">Our normal price: <s style=\"color:#888\">Rs. 65,000</s><br><b style=\"font-size:24px;color:#158A49\">Christmas price: Rs. 35,000</b></p>",
