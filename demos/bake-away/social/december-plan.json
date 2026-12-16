@@ -244,9 +244,10 @@
         "MAHcYF1geNA",
         "MAHcYHjJ9hM"
       ],
-      "image_ready": false,
+      "image_ready": true,
       "n": 16,
-      "type": "poster"
+      "type": "poster",
+      "canva_design_id": "DAHd3qWffJA"
     },
     {
       "n": 17,
