@@ -51,6 +51,11 @@ Dashboard: tracesolutionsglobal.com/marketing/ (reads `marketing/data/*.json`, i
 4. Create a Gmail **draft** reply to the enquirer: thank them, restate what they want in one line, the suggested
    package and timeline, 2–3 questions, and a link to tracesolutionsglobal.com/build.html. Sign as Trace Solutions
    Global (sales@tracesolutionsglobal.com). No prices that are not on the website.
+5. **Owner alert** (owner's request, 16 Dec 2026): when step 1 finds any new enquiry (real, spam or test), send ONE
+   email with Gmail to the owner only (azaamdilshan@gmail.com): when it came in, name, business, contact details, a
+   short quote of their message, the classification with one line why, and for real enquiries the suggested
+   package and that a reply draft is waiting. This alert to the owner is the only email any agent may send by itself
+   outside the Christmas campaign; it never goes to the enquirer. Nothing new = no email.
 
 ### Spider-Man: Sales (Tue and Fri)
 
