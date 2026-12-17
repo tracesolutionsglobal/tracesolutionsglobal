@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T08:15:21+05:30",
+  "updated": "2026-12-17T10:49:16+05:30",
   "image_base": "https://raw.githubusercontent.com/tracesolutionsglobal/tracesolutionsglobal/main/marketing/assets/",
   "cycle": {
     "anchor": "2026-12-14",
@@ -554,6 +554,16 @@
       "when": "2026-12-17T08:15:21+05:30",
       "who": "War Machine",
       "text": "Health check: two new sign-in problems. Bake Away Instagram stopped after a password change (the 16 Dec post went to Facebook only), and Gmail needs reconnecting in Claude. Trace Solutions Global Instagram still needs sign-in. Website, images, database and all jobs are fine."
+    },
+    {
+      "when": "2026-12-17T10:49:16+05:30",
+      "who": "Black Widow",
+      "text": "Christmas campaign day 4 (tyre shops): 11 new leads without a website from Anuradhapura, Ratnapura and Kalutara; 4 with a public email, 7 to call or WhatsApp. 61 more listings, including all of Kegalle's, were not checked because the Firecrawl credits ran out."
+    },
+    {
+      "when": "2026-12-17T10:49:16+05:30",
+      "who": "Spider-Man",
+      "text": "Christmas campaign day 4: 4 Christmas offer emails sent to tyre shops (Rs. 35,000, normal Rs. 65,000), all delivered. Follow-ups due 22 Dec."
     }
   ]
 }

@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-17T09:23:59+05:30",
+ "updated": "2026-12-17T10:49:16+05:30",
  "name": "TRACE",
  "note": "Counts and plain summaries only. Names and contact details stay in Supabase and Gmail.",
  "pipeline": {
-  "Leads": 203,
-  "New": 166,
-  "Contacted": 34,
+  "Leads": 214,
+  "New": 173,
+  "Contacted": 38,
   "Draft ready": 0,
   "Called": 1,
   "Demo ready": 2,
@@ -13,8 +13,8 @@
  },
  "agents": {
   "dilini": {
-   "last_run": "2026-12-16T10:51:45+05:30",
-   "summary": "Christmas campaign day 3 (salons & barbers): 160 Google Maps listings found in Moratuwa, Maharagama, Jaffna and Panadura. 17 with no website of their own found on Google added to the lead sheet; 6 have a public business email, 11 are saved for calling or WhatsApp. 23 skipped because they already have a website. 120 could not be checked because the Firecrawl credits ran out, so they were not added."
+   "last_run": "2026-12-17T10:49:16+05:30",
+   "summary": "Christmas campaign day 4 (tyre shops): 80 Google Maps listings found in Anuradhapura, Ratnapura, Kalutara and Kegalle. 11 with no website of their own found on Google added to the lead sheet; 4 have a public business email, 7 are saved for calling or WhatsApp. 8 skipped because they already have a website. 61 not checked (including all of Kegalle) because the Firecrawl credits ran out, so they were not added."
   },
   "arjun": {
    "last_run": "2026-12-17T09:23:59+05:30",
@@ -25,8 +25,8 @@
    "test": 0
   },
   "kasun": {
-   "last_run": "2026-12-16T10:51:45+05:30",
-   "summary": "Christmas campaign day 3: sent 5 Christmas offer emails to salons from sales@ via Resend (Rs. 65,000 crossed out, Rs. 35,000 Christmas price); all 5 delivered. Follow-ups due 21 Dec. Fewer than usual because the Firecrawl credits ran out during the search. 1 more lead has an email but is on hold until its website is checked. Emailed leads stay 'New' in the lead sheet with last_contacted set, because it does not allow 'Contacted'."
+   "last_run": "2026-12-17T10:49:16+05:30",
+   "summary": "Christmas campaign day 4: sent 4 Christmas offer emails to tyre shops from sales@ via Resend (Rs. 65,000 crossed out, Rs. 35,000 Christmas price); all 4 delivered. Follow-ups due 22 Dec. Fewer than the 10-15 target because the Firecrawl credits ran out during the search. Emailed leads stay 'New' in the lead sheet with last_contacted set, because it does not allow 'Contacted'."
   },
   "sahan": {
    "last_run": "2026-12-16T11:10:30+05:30",
