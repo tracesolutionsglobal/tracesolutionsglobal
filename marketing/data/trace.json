@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T08:15:21+05:30",
+ "updated": "2026-12-17T09:23:59+05:30",
  "name": "TRACE",
  "note": "Counts and plain summaries only. Names and contact details stay in Supabase and Gmail.",
  "pipeline": {
@@ -17,8 +17,8 @@
    "summary": "Christmas campaign day 3 (salons & barbers): 160 Google Maps listings found in Moratuwa, Maharagama, Jaffna and Panadura. 17 with no website of their own found on Google added to the lead sheet; 6 have a public business email, 11 are saved for calling or WhatsApp. 23 skipped because they already have a website. 120 could not be checked because the Firecrawl credits ran out, so they were not added."
   },
   "arjun": {
-   "last_run": "2026-12-16T09:23:46+05:30",
-   "summary": "No new enquiries today. All 4 open enquiries were already reviewed (1 planned, 2 tests, 1 sales pitch).",
+   "last_run": "2026-12-17T09:23:59+05:30",
+   "summary": "No new enquiries today. All 4 open enquiries were already reviewed (1 planned, 2 tests, 1 sales pitch). Gmail needs to be reconnected in Claude: until then, enquiry alerts and reply drafts cannot be created.",
    "planned": 0,
    "drafts": 0,
    "spam": 0,
