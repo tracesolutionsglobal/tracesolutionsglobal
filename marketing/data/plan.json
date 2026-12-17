@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T10:49:16+05:30",
+  "updated": "2026-12-17T18:50:29+05:30",
   "image_base": "https://raw.githubusercontent.com/tracesolutionsglobal/tracesolutionsglobal/main/marketing/assets/",
   "cycle": {
     "anchor": "2026-12-14",
@@ -192,9 +192,12 @@
       "title": "Samurai Code",
       "image": "tsc/samurai-code.jpg",
       "caption": "A blade sharpened by discipline, a soul forged in honour. ⚔️\nSamurai Code from our Art of Living capsule.\n\nDM us to order 📩\n\n#TraceStreetClothing #TraceStreet #StreetwearSriLanka #OversizedTee #MadeInSriLanka",
-      "status": "ready",
+      "status": "posted",
       "made_by": "Kavi",
-      "posted": {}
+      "posted": {
+        "fb_post_id": "549538418231809_122192038214676703",
+        "at": "2026-12-17 18:50"
+      }
     },
     {
       "id": "tsc-04",
@@ -564,6 +567,11 @@
       "when": "2026-12-17T10:49:16+05:30",
       "who": "Spider-Man",
       "text": "Christmas campaign day 4: 4 Christmas offer emails sent to tyre shops (Rs. 35,000, normal Rs. 65,000), all delivered. Follow-ups due 22 Dec."
+    },
+    {
+      "when": "2026-12-17T18:50:29+05:30",
+      "who": "Falcon",
+      "text": "Posted Trace Street Clothing \"Samurai Code\" to Facebook (post 549538418231809_122192038214676703). No other brand due today."
     }
   ]
 }
