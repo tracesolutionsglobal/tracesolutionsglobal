@@ -263,7 +263,9 @@
         "MAHcYAp2ARo"
       ],
       "image_ready": false,
-      "type": "poster"
+      "type": "poster",
+      "canva_design_id": "DAHd9ju5HNM",
+      "note": "poster made 17 Dec, not posted (session interrupted)"
     },
     {
       "type": "photo",
@@ -284,9 +286,10 @@
       "references": [
         "MAHcYF1geNA"
       ],
-      "image_ready": false,
+      "image_ready": true,
       "n": 19,
-      "type": "poster"
+      "type": "poster",
+      "canva_design_id": "DAHeJu1ylSE"
     },
     {
       "date": "2026-12-20",
