@@ -184,6 +184,22 @@
    "emailed": 4,
    "skipped_have_website": 8,
    "not_checked": 61
+  },
+  {
+   "date": "2026-12-19",
+   "niche": "Dental clinics",
+   "cities": [
+    "Badulla",
+    "Batticaloa",
+    "Trincomalee",
+    "Nuwara Eliya"
+   ],
+   "found": 54,
+   "no_website": 23,
+   "with_email": 0,
+   "emailed": 0,
+   "skipped_have_website": 7,
+   "not_checked": 6
   }
  ],
  "price_html": "<p style=\"font-size:18px;margin:16px 0\">Our normal price: <s style=\"color:#888\">Rs. 65,000</s><br><b style=\"font-size:24px;color:#158A49\">Christmas price: Rs. 35,000</b></p>",
