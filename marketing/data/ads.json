@@ -1,19 +1,19 @@
 {
- "updated": "2026-12-13T17:40:00+05:30",
- "account": "Azaam Dilshan (299114322563233)",
- "period": "2026-12-06 to 2026-12-13",
- "summary": {
-  "Spend": "$0.00",
-  "Results": 0,
-  "Cost per result": "–",
-  "Clicks": 0,
-  "CTR": "–"
- },
- "campaigns": [],
- "note": "23 campaigns exist (20 switched on, 3 paused) but Meta reported no spend or delivery in the last 7 days. Most were set up in 2025 for Trace Street Clothing and a December 2025 appeal.",
- "recommendations": [
-  "No ads delivered this week even though 20 campaigns are switched on: open Meta Ads Manager and check billing / why they are not spending, then turn off the old 2025 campaigns so the account is tidy.",
-  "Trace Street Clothing: boost the 'Red Flag' poster (posts 14 Dec) for 5 days at about $2/day with a Messages goal, aimed at 18–34 in Colombo.",
-  "Bake Away: boost the brownie post (best Facebook reach this week, 50) or the 26 Dec cookie-box post for 3–4 days with a WhatsApp/Messages goal around Nugegoda; Trace Solutions Global: boost the 23 Dec website showcase to local business owners once it is live."
- ]
+  "updated": "2026-12-20T17:45:00+05:30",
+  "account": "Azaam Dilshan (299114322563233)",
+  "period": "2026-12-13 to 2026-12-19",
+  "summary": {
+    "Spend": "$0.00",
+    "Results": 0,
+    "Cost per result": "–",
+    "Clicks": 0,
+    "CTR": "–"
+  },
+  "campaigns": [],
+  "note": "20 campaigns are switched on (set up between May 2025 and May 2026, mostly Trace Street Clothing and the December 2025 appeal) but Meta reported no spend or delivery for 13–19 Dec, the second week in a row.",
+  "recommendations": [
+    "Second week with 20 campaigns switched on and $0 delivered: check billing/payment method in Meta Ads Manager, then switch off the old 2025 campaigns so a fresh boost isn't mixed up with them.",
+    "Trace Street Clothing: boost one poster post (e.g. 'All We Need Is Love' on 23 Dec or 'No Filter' on 24 Dec) for 5 days at about $2/day with a Messages goal, 18–34 in Colombo.",
+    "Bake Away: boost the 26 Dec cookie-box post for 3–4 days around Nugegoda with a WhatsApp/Messages goal; Trace Solutions Global: boost the 23 Dec business-websites post to local business owners once it is live."
+  ]
 }

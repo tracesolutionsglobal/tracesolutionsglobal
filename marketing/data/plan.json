@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T18:51:00+05:30",
+  "updated": "2026-12-20T17:45:00+05:30",
   "image_base": "https://raw.githubusercontent.com/tracesolutionsglobal/tracesolutionsglobal/main/marketing/assets/",
   "cycle": {
     "anchor": "2026-12-14",
@@ -147,7 +147,8 @@
         },
         "instagram": {
           "account": "17841458645761958",
-          "active": true
+          "active": false,
+          "note": "Needs to sign in again on Windsor.ai (password changed)"
         }
       },
       "note": "The December daily campaign keeps posting until 25 Dec; the team takes over on 26 Dec."
@@ -284,19 +285,6 @@
       "posted": {}
     },
     {
-      "id": "ba-01",
-      "brand": "ba",
-      "date": "2026-12-26",
-      "type": "product photo",
-      "title": "Cookie box after Christmas",
-      "image": "ba/ba-01.jpg",
-      "photo_prompt": "Overhead home-kitchen phone photo of a dozen thick chocolate chip cookies in an open white paper box on a light wooden table, soft daylight, a few crumbs, no text",
-      "caption": "Still craving something sweet after Christmas? 🍪\nFresh chocolate chip cookies, baked every morning and packed in our Bake Away bags.\n\n📲 WhatsApp 077 648 0144 to order\n📍 22/5A Shramadana Mawatha, Pagoda Road, Nugegoda\n\n#BakeAway #NugegodaBakery #SriLankaBakery #HomeBaked",
-      "status": "needs_image",
-      "made_by": "Kavi",
-      "posted": {}
-    },
-    {
       "id": "tsc-09",
       "brand": "tsc",
       "date": "2026-12-26",
@@ -321,17 +309,18 @@
       "posted": {}
     },
     {
-      "id": "ba-02",
+      "id": "ba-01",
       "brand": "ba",
-      "date": "2026-12-27",
+      "date": "2026-12-26",
       "type": "product photo",
-      "title": "Brownie squares",
-      "image": "ba/ba-02.jpg",
-      "photo_prompt": "Close-up home-kitchen phone photo of fudgy chocolate brownie squares with crackly tops stacked on baking paper, warm daylight, no text",
-      "caption": "Fudgy, crackly-topped brownies, cut fresh today. 🍫\nPerfect with tea, perfect for sharing (or not).\n\n📲 WhatsApp 077 648 0144 to order\n📍 22/5A Shramadana Mawatha, Pagoda Road, Nugegoda\n\n#BakeAway #NugegodaBakery #SriLankaBakery #HomeBaked",
+      "title": "Cookie box after Christmas",
+      "image": "ba/ba-01.jpg",
+      "photo_prompt": "Overhead home-kitchen phone photo of a dozen thick chocolate chip cookies in an open white paper box on a light wooden table, soft daylight, a few crumbs, no text",
+      "caption": "Still craving something sweet after Christmas? 🍪\nFresh chocolate chip cookies, baked every morning and packed in our Bake Away bags.\n\n📲 WhatsApp 077 648 0144 to order\n📍 22/5A Shramadana Mawatha, Pagoda Road, Nugegoda\n\n#BakeAway #NugegodaBakery #SriLankaBakery #HomeBaked",
       "status": "needs_image",
       "made_by": "Kavi",
-      "posted": {}
+      "posted": {},
+      "error": "Photo made in Canva (design 'Bake Away photo exports', pages 12–13) but the cloud runner can't download Canva exports, so it is not in the repo yet."
     },
     {
       "id": "tsc-10",
@@ -358,17 +347,18 @@
       "posted": {}
     },
     {
-      "id": "ba-03",
+      "id": "ba-02",
       "brand": "ba",
-      "date": "2026-12-29",
+      "date": "2026-12-27",
       "type": "product photo",
-      "title": "Cupcake half-dozen",
-      "image": "ba/ba-03.jpg",
-      "photo_prompt": "Home-kitchen phone photo of six assorted frosted cupcakes in a white box, natural window light, slightly angled, no text",
-      "caption": "A box of six, every one different. 🧁\nRed velvet, chocolate, vanilla and more, piped fresh to order.\n\n📲 WhatsApp 077 648 0144 to order\n📍 22/5A Shramadana Mawatha, Pagoda Road, Nugegoda\n\n#BakeAway #NugegodaBakery #SriLankaBakery #HomeBaked",
+      "title": "Brownie squares",
+      "image": "ba/ba-02.jpg",
+      "photo_prompt": "Close-up home-kitchen phone photo of fudgy chocolate brownie squares with crackly tops stacked on baking paper, warm daylight, no text",
+      "caption": "Fudgy, crackly-topped brownies, cut fresh today. 🍫\nPerfect with tea, perfect for sharing (or not).\n\n📲 WhatsApp 077 648 0144 to order\n📍 22/5A Shramadana Mawatha, Pagoda Road, Nugegoda\n\n#BakeAway #NugegodaBakery #SriLankaBakery #HomeBaked",
       "status": "needs_image",
       "made_by": "Kavi",
-      "posted": {}
+      "posted": {},
+      "error": "Photo made in Canva (design 'Bake Away photo exports', pages 12–13) but the cloud runner can't download Canva exports, so it is not in the repo yet."
     },
     {
       "id": "tsc-11",
@@ -395,14 +385,14 @@
       "posted": {}
     },
     {
-      "id": "ba-04",
+      "id": "ba-03",
       "brand": "ba",
-      "date": "2026-12-30",
+      "date": "2026-12-29",
       "type": "product photo",
-      "title": "New Year cake orders",
-      "image": "ba/ba-04.jpg",
-      "photo_prompt": "Home-kitchen phone photo of a two-tier chocolate celebration cake with simple gold sprinkles on a cake stand, soft daylight, no text",
-      "caption": "New Year plans? Let us bring the cake. 🎉\nPre-order your celebration cake now and pick it up fresh.\n\n📲 WhatsApp 077 648 0144 to order\n📍 22/5A Shramadana Mawatha, Pagoda Road, Nugegoda\n\n#BakeAway #NugegodaBakery #SriLankaBakery #HomeBaked",
+      "title": "Cupcake half-dozen",
+      "image": "ba/ba-03.jpg",
+      "photo_prompt": "Home-kitchen phone photo of six assorted frosted cupcakes in a white box, natural window light, slightly angled, no text",
+      "caption": "A box of six, every one different. 🧁\nRed velvet, chocolate, vanilla and more, piped fresh to order.\n\n📲 WhatsApp 077 648 0144 to order\n📍 22/5A Shramadana Mawatha, Pagoda Road, Nugegoda\n\n#BakeAway #NugegodaBakery #SriLankaBakery #HomeBaked",
       "status": "needs_image",
       "made_by": "Kavi",
       "posted": {}
@@ -429,6 +419,93 @@
       "caption": "Free trials booked while you sleep. 🌙\nA fitness studio concept we designed, with programs, coaches and online booking that works around the clock.\n\nBuild a free concept of your website in 2 minutes 👉 tracesolutionsglobal.com\n\n#TraceSolutionsGlobal #WebDesign #SmallBusiness #WebsiteDesign #SriLankaBusiness",
       "status": "ready",
       "made_by": "Kavi",
+      "posted": {}
+    },
+    {
+      "id": "ba-04",
+      "brand": "ba",
+      "date": "2026-12-30",
+      "type": "product photo",
+      "title": "New Year cake orders",
+      "image": "ba/ba-04.jpg",
+      "photo_prompt": "Home-kitchen phone photo of a two-tier chocolate celebration cake with simple gold sprinkles on a cake stand, soft daylight, no text",
+      "caption": "New Year plans? Let us bring the cake. 🎉\nPre-order your celebration cake now and pick it up fresh.\n\n📲 WhatsApp 077 648 0144 to order\n📍 22/5A Shramadana Mawatha, Pagoda Road, Nugegoda\n\n#BakeAway #NugegodaBakery #SriLankaBakery #HomeBaked",
+      "status": "needs_image",
+      "made_by": "Kavi",
+      "posted": {}
+    },
+    {
+      "id": "tsc-13",
+      "brand": "tsc",
+      "date": "2027-01-01",
+      "type": "product poster",
+      "title": "Red Flag (New Year)",
+      "image": "tsc/red-flag.jpg",
+      "caption": "New year, same red flags. 🚩\nStart 2027 in the Red Flag oversized tee from our Stand Out capsule.\n\nDM us to order 📩\n\n#TraceStreetClothing #TraceStreet #StreetwearSriLanka #OversizedTee #MadeInSriLanka",
+      "status": "ready",
+      "made_by": "Scarlet Witch",
+      "posted": {}
+    },
+    {
+      "id": "tsg-07",
+      "brand": "tsg",
+      "date": "2027-01-01",
+      "type": "website showcase",
+      "title": "Social media management",
+      "image": "tsg/tsg-07-social.jpg",
+      "caption": "New year, a page that posts itself. 📅\nWe plan, design and post your Facebook and Instagram content every week, so your business stays visible while you run it.\n\nBuild a free concept of your website in 2 minutes 👉 tracesolutionsglobal.com\n\n#TraceSolutionsGlobal #WebDesign #SmallBusiness #WebsiteDesign #SriLankaBusiness",
+      "status": "needs_image",
+      "made_by": "Scarlet Witch",
+      "posted": {}
+    },
+    {
+      "id": "ba-05",
+      "brand": "ba",
+      "date": "2027-01-01",
+      "type": "product photo",
+      "title": "New Year cupcakes",
+      "image": "ba/ba-05.jpg",
+      "photo_prompt": "Home-kitchen phone photo of four red velvet cupcakes with swirls of cream cheese frosting on a white plate on a wooden table, soft morning daylight, no text",
+      "caption": "Happy New Year from Bake Away! 🎆\nStart 2027 sweet with red velvet cupcakes, piped fresh to order.\n\n📲 WhatsApp 077 648 0144 to order\n📍 22/5A Shramadana Mawatha, Pagoda Road, Nugegoda\n\n#BakeAway #NugegodaBakery #SriLankaBakery #HomeBaked",
+      "status": "needs_image",
+      "made_by": "Scarlet Witch",
+      "posted": {}
+    },
+    {
+      "id": "tsc-14",
+      "brand": "tsc",
+      "date": "2027-01-02",
+      "type": "product poster",
+      "title": "Star Girl",
+      "image": "tsc/star-girl.jpg",
+      "caption": "Main character energy for 2027. ✨\nThe Star Girl oversized tee from our Stand Out capsule: clean, simple, loud in all the right ways.\n\nDM us to order 📩\n\n#TraceStreetClothing #TraceStreet #StreetwearSriLanka #OversizedTee #MadeInSriLanka",
+      "status": "ready",
+      "made_by": "Scarlet Witch",
+      "posted": {}
+    },
+    {
+      "id": "tsg-08",
+      "brand": "tsg",
+      "date": "2027-01-02",
+      "type": "website showcase",
+      "title": "Google & Meta ads",
+      "image": "tsg/tsg-08-ads.jpg",
+      "caption": "Ads that send people to a page that works. 🎯\nWe set up and look after your Google and Meta ads, pointed at a website built to turn visitors into enquiries.\n\nBuild a free concept of your website in 2 minutes 👉 tracesolutionsglobal.com\n\n#TraceSolutionsGlobal #WebDesign #SmallBusiness #WebsiteDesign #SriLankaBusiness",
+      "status": "needs_image",
+      "made_by": "Scarlet Witch",
+      "posted": {}
+    },
+    {
+      "id": "ba-06",
+      "brand": "ba",
+      "date": "2027-01-02",
+      "type": "product photo",
+      "title": "Black forest gâteau slice",
+      "image": "ba/ba-06.jpg",
+      "photo_prompt": "Close-up home-kitchen phone photo of a slice of black forest gâteau with cream and cherries on a small plate, a fork beside it, warm daylight, no text",
+      "caption": "Cream, cherries and chocolate sponge. 🍒\nOur black forest gâteau, by the slice or whole cake to order.\n\n📲 WhatsApp 077 648 0144 to order\n📍 22/5A Shramadana Mawatha, Pagoda Road, Nugegoda\n\n#BakeAway #NugegodaBakery #SriLankaBakery #HomeBaked",
+      "status": "needs_image",
+      "made_by": "Scarlet Witch",
       "posted": {}
     }
   ],
@@ -602,6 +679,26 @@
       "when": "2026-12-20T16:35:00+05:30",
       "who": "Spider-Man",
       "text": "Christmas campaign day 7: 2 emails sent. 31 tuition leads have no public email, saved for calling or WhatsApp."
+    },
+    {
+      "when": "2026-12-20T17:45:00+05:30",
+      "who": "Captain America",
+      "text": "Fortnight 20 Dec–2 Jan planned. Added 6 posts for 1–2 Jan. Posting days in the window: Trace Street Clothing 10 (20, 21, 23, 24, 26, 27, 29, 30 Dec, 1, 2 Jan), Trace Solutions Global 8 (from 23 Dec), Bake Away 6 (from 26 Dec). Note: the 18 Dec Trace Street Clothing post (Amore Mio) never went out; Falcon has no log for that day."
+    },
+    {
+      "when": "2026-12-20T17:45:00+05:30",
+      "who": "Scarlet Witch",
+      "text": "Bake Away photos for 26 Dec (cookie box) and 27 Dec (brownies) generated and checked in Canva, but the download from Canva is blocked from the cloud runner, so both stay 'needs_image'. The owner can download pages 12–13 of 'Bake Away photo exports' into marketing/assets/ba/ as ba-01.jpg and ba-02.jpg. Everything else due by 27 Dec is ready."
+    },
+    {
+      "when": "2026-12-20T17:45:00+05:30",
+      "who": "Hawkeye",
+      "text": "No Meta ad delivery 13–19 Dec ($0 spend) even though 20 old campaigns are still switched on. Three suggestions written to the ads card."
+    },
+    {
+      "when": "2026-12-20T17:45:00+05:30",
+      "who": "Vision",
+      "text": "No numbers this week: Windsor.ai paused reads because the free plan allows 1 connected account and 4 are connected. Bake Away Instagram now also needs to sign in again (password changed)."
     }
   ]
 }
