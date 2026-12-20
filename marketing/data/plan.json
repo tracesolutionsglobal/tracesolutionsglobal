@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T18:40:00+05:30",
+  "updated": "2026-12-20T18:52:00+05:30",
   "image_base": "https://raw.githubusercontent.com/tracesolutionsglobal/tracesolutionsglobal/main/marketing/assets/",
   "cycle": {
     "anchor": "2026-12-14",
@@ -220,9 +220,12 @@
       "title": "Plot Twist",
       "image": "tsc/plot-twist.jpg",
       "caption": "Born to be a plot twist in a world of predictable stories.\nThe Plot Twist tee: layer it under a bomber or wear it loud on its own.\n\nDM us to order 📩\n\n#TraceStreetClothing #TraceStreet #StreetwearSriLanka #OversizedTee #MadeInSriLanka",
-      "status": "ready",
+      "status": "posted",
       "made_by": "Kavi",
-      "posted": {}
+      "posted": {
+        "fb_post_id": "549538418231809_122192363042676703",
+        "at": "2026-12-20 18:52"
+      }
     },
     {
       "id": "tsc-06",
@@ -705,6 +708,11 @@
       "when": "2026-12-20T18:40:00+05:30",
       "who": "Black Panther",
       "text": "Weekly audit 14–20 Dec: 1 post held (Trace Street Clothing 2 Jan, duplicate title 'Star Girl'). No invented reviews, prices or offers found in the other 23 upcoming posts. Ads were read-only. Gmail could not be checked (needs reconnecting). Lead sheet: 40 leads emailed by the Christmas campaign still show 'New' instead of 'Contacted'. Weekly brief written."
+    },
+    {
+      "when": "2026-12-20T18:52:00+05:30",
+      "who": "Falcon",
+      "text": "Posted Trace Street Clothing 'Plot Twist' to Facebook. Instagram accounts (Bake Away, Trace Solutions Global) still need to sign in again on Windsor.ai; no other brand was due today."
     }
   ]
 }
