@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T10:49:16+05:30",
+ "updated": "2026-12-20T18:40:00+05:30",
  "name": "TRACE",
  "note": "Counts and plain summaries only. Names and contact details stay in Supabase and Gmail.",
  "pipeline": {
@@ -37,8 +37,8 @@
    "summary": "All 13 pages up, next 3 days' post images in place, Supabase healthy, all 9 jobs enabled. 2 runs failed on the Claude usage limit (Spider-Man 18 Dec, Doctor Strange 19 Dec). Still waiting on 3 sign-ins: Bake Away Instagram, Trace Solutions Global Instagram and Gmail."
   },
   "gaya": {
-   "last_run": null,
-   "summary": "First audit and weekly brief on Sun 20 Dec."
+   "last_run": "2026-12-20T18:40:00+05:30",
+   "summary": "Weekly audit 14–20 Dec: 24 upcoming posts checked, 1 held (duplicate title). Ads were read-only, no 'Do not contact' leads were written to, and no private personal data found in the lead sheet. Gmail could not be checked (needs reconnecting). Found 40 emailed leads still marked 'New'. Weekly brief written."
   }
  },
  "ops": {
@@ -231,5 +231,24 @@
    }
   ]
  },
- "brief": null
+ "brief": {
+  "week": "14–20 Dec 2026",
+  "written": "2026-12-20T18:40:00+05:30",
+  "summary": "216 new leads were found this week by the Christmas campaign (gyms, bakeries, salons, tyre shops, dental clinics, tuition classes and estate agents); 40 of them got the Christmas offer email and 176 have no public email and are waiting to be called or WhatsApped. 1 real website enquiry, 1 spam and 2 tests were planned; no sales drafts are confirmed waiting because Gmail is disconnected, and 1 website concept (a gym in Rajagiriya) has waited 4 days for your review. 23 posts are planned for 20 Dec–2 Jan (Trace Street Clothing 9, Trace Solutions Global 8, Bake Away 6) and 1 more is on hold; 8 of them still need an image. There is no best post this week because Windsor.ai paused the numbers, and Meta ads delivered nothing ($0) for the second week even though 20 old campaigns are switched on.",
+  "todo": [
+   "Reconnect Gmail in Claude: until then the enquiry alerts, the reply draft for this week's real enquiry and all sales drafts can't be made (and Black Panther can't check them).",
+   "Call or WhatsApp the 176 Christmas leads that have no email (they're in the lead sheet with phone numbers). The Rs. 35,000 offer ends 31 Dec.",
+   "Review the gym concept pull request #15 (Rajagiriya) and merge it if you like it, so Iron Man can mark that lead 'Demo ready' on Wednesday."
+  ],
+  "problems": [
+   "Gmail needs reconnecting in Claude, so this week's Gmail drafts could not be audited and the reply draft for the 1 real enquiry may not exist.",
+   "Lead sheet: the 40 leads emailed by the Christmas campaign still show status 'New' and source 'import' (they should be 'Contacted' and 'TRACE xmas-2026'), so the dashboard's 40 Contacted does not match the sheet and Spider-Man could write to them again. Their notes and last-contacted dates are correct.",
+   "Held 1 post: Trace Street Clothing on 2 Jan reuses the title 'Star Girl' (already posted 15 Dec). Rename it and set it back to ready.",
+   "Bake Away photos for 26 and 27 Dec are made in Canva but can't be downloaded by the cloud runner: download pages 12–13 of 'Bake Away photo exports' into marketing/assets/ba/ as ba-01.jpg and ba-02.jpg, or those posts will be skipped.",
+   "The Trace Street Clothing post 'Amore Mio' for 18 Dec never went out, and Spider-Man (18 Dec) and Doctor Strange (19 Dec) runs failed on the Claude usage limit.",
+   "Windsor.ai free plan allows 1 connected account and 4 are connected, so no page numbers this week; Bake Away and Trace Solutions Global Instagram both need to sign in again.",
+   "Meta: 20 campaigns switched on but $0 spend two weeks running; check billing and switch the old 2025 campaigns off.",
+   "The weekly Black Widow research task is still switched on during the Christmas campaign (TRACE.md expects it to resume on 1 Jan), so it will also run on Mon 21 Dec. Firecrawl credits also ran out on 19 and 20 Dec."
+  ]
+ }
 }

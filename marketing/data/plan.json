@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T17:45:00+05:30",
+  "updated": "2026-12-20T18:40:00+05:30",
   "image_base": "https://raw.githubusercontent.com/tracesolutionsglobal/tracesolutionsglobal/main/marketing/assets/",
   "cycle": {
     "anchor": "2026-12-14",
@@ -479,9 +479,10 @@
       "title": "Star Girl",
       "image": "tsc/star-girl.jpg",
       "caption": "Main character energy for 2027. ✨\nThe Star Girl oversized tee from our Stand Out capsule: clean, simple, loud in all the right ways.\n\nDM us to order 📩\n\n#TraceStreetClothing #TraceStreet #StreetwearSriLanka #OversizedTee #MadeInSriLanka",
-      "status": "ready",
+      "status": "hold",
       "made_by": "Scarlet Witch",
-      "posted": {}
+      "posted": {},
+      "error": "Held by Black Panther: duplicate title. \"Star Girl\" was already posted on 15 Dec. Give it a new title (and check the design) and set status back to \"ready\" to post it."
     },
     {
       "id": "tsg-08",
@@ -699,6 +700,11 @@
       "when": "2026-12-20T17:45:00+05:30",
       "who": "Vision",
       "text": "No numbers this week: Windsor.ai paused reads because the free plan allows 1 connected account and 4 are connected. Bake Away Instagram now also needs to sign in again (password changed)."
+    },
+    {
+      "when": "2026-12-20T18:40:00+05:30",
+      "who": "Black Panther",
+      "text": "Weekly audit 14–20 Dec: 1 post held (Trace Street Clothing 2 Jan, duplicate title 'Star Girl'). No invented reviews, prices or offers found in the other 23 upcoming posts. Ads were read-only. Gmail could not be checked (needs reconnecting). Lead sheet: 40 leads emailed by the Christmas campaign still show 'New' instead of 'Contacted'. Weekly brief written."
     }
   ]
 }
