@@ -200,6 +200,22 @@
    "emailed": 0,
    "skipped_have_website": 7,
    "not_checked": 6
+  },
+  {
+   "date": "2026-12-20",
+   "niche": "Tuition classes & institutes",
+   "cities": [
+    "Kiribathgoda",
+    "Matale",
+    "Homagama",
+    "Dehiwala"
+   ],
+   "found": 61,
+   "no_website": 33,
+   "with_email": 2,
+   "emailed": 2,
+   "skipped_have_website": 17,
+   "not_checked": 4
   }
  ],
  "price_html": "<p style=\"font-size:18px;margin:16px 0\">Our normal price: <s style=\"color:#888\">Rs. 65,000</s><br><b style=\"font-size:24px;color:#158A49\">Christmas price: Rs. 35,000</b></p>",
