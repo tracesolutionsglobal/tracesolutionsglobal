@@ -587,6 +587,11 @@
       "when": "2026-12-19T18:51:00+05:30",
       "who": "Falcon",
       "text": "Rest day."
+    },
+    {
+      "when": "2026-12-20T08:22:00+05:30",
+      "who": "War Machine",
+      "text": "Health check: site, demos, images and Supabase all fine. Spider-Man (18 Dec) and Doctor Strange (19 Dec) runs failed on the Claude usage limit. Bake Away Instagram, Trace Solutions Global Instagram and Gmail still need to sign in again."
     }
   ]
 }
