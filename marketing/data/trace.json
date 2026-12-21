@@ -1,20 +1,20 @@
 {
-  "updated": "2026-12-20T18:40:00+05:30",
+  "updated": "2026-12-21T10:45:00+05:30",
   "name": "TRACE",
   "note": "Counts and plain summaries only. Names and contact details stay in Supabase and Gmail.",
   "pipeline": {
-    "Leads": 270,
-    "New": 227,
-    "Contacted": 40,
+    "Leads": 283,
+    "New": 280,
     "Draft ready": 0,
+    "Contacted": 0,
     "Called": 1,
     "Demo ready": 2,
     "Won": 0
   },
   "agents": {
     "dilini": {
-      "last_run": "2026-12-20T16:35:00+05:30",
-      "summary": "Christmas campaign day 7 (tuition classes): 61 Google Maps listings found in Kiribathgoda, Matale, Homagama and Dehiwala (the 20 cities in the campaign file were all used, so 4 new towns were picked). 33 tuition classes and institutes with no website of their own (some have only Facebook or Instagram) added to the lead sheet; 2 show a public business email on their Facebook page, the other 31 are saved for calling or WhatsApp. 17 skipped because they already have a website; the rest were closed, not tuition classes, or private tutors with no business contact. Firecrawl credits ran out part-way: 7 leads were double-checked with a backup web search and 4 could not be double-checked (noted on each lead)."
+      "last_run": "2026-12-21T10:45:00+05:30",
+      "summary": "Weekly research (clinics & doctors): 40 Google Maps listings checked in Maharagama and Kandy. 13 clinics with no website of their own (7 have only a Facebook page) were double-checked on Google and added to the lead sheet as New, with their public business phone. Skipped: hospitals and clinics that already have a website, public/government clinics, and listings with a generic name or no phone. No duplicates found. Note: 40 leads have a 'Christmas email sent' note but their status shows New, not Contacted, so the Contacted count reads 0."
     },
     "arjun": {
       "last_run": "2026-12-21T09:23:00+05:30",
