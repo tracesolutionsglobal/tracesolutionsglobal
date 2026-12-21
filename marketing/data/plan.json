@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T18:52:00+05:30",
+  "updated": "2026-12-21T18:50:40+05:30",
   "image_base": "https://raw.githubusercontent.com/tracesolutionsglobal/tracesolutionsglobal/main/marketing/assets/",
   "cycle": {
     "anchor": "2026-12-14",
@@ -235,9 +235,12 @@
       "title": "NYC 1978 Athletics",
       "image": "tsc/nyc-1978-athletics.jpg",
       "caption": "NYC 1978 Athletics. Vintage energy, Trace Street build. 🗽\nOversized fit, heavyweight cotton.\n\nDM us to order 📩\n\n#TraceStreetClothing #TraceStreet #StreetwearSriLanka #OversizedTee #MadeInSriLanka",
-      "status": "ready",
+      "status": "posted",
       "made_by": "Kavi",
-      "posted": {}
+      "posted": {
+        "fb_post_id": "549538418231809_122192470292676703",
+        "at": "2026-12-21 18:50"
+      }
     },
     {
       "id": "tsc-07",
@@ -733,6 +736,11 @@
       "when": "2026-12-21T10:55:00+05:30",
       "who": "Spider-Man",
       "text": "Christmas campaign: no emails sent today (no new leads to write to)."
+    },
+    {
+      "when": "2026-12-21T18:50:40+05:30",
+      "who": "Falcon",
+      "text": "Posted Trace Street Clothing 'NYC 1978 Athletics' to Facebook. Instagram accounts (Bake Away, Trace Solutions Global) still need to sign in again on Windsor.ai; no other brand was due today."
     }
   ]
 }
