@@ -1,254 +1,253 @@
 {
- "updated": "2026-12-20T18:40:00+05:30",
- "name": "TRACE",
- "note": "Counts and plain summaries only. Names and contact details stay in Supabase and Gmail.",
- "pipeline": {
-  "Leads": 270,
-  "New": 227,
-  "Contacted": 40,
-  "Draft ready": 0,
-  "Called": 1,
-  "Demo ready": 2,
-  "Won": 0
- },
- "agents": {
-  "dilini": {
-   "last_run": "2026-12-20T16:35:00+05:30",
-   "summary": "Christmas campaign day 7 (tuition classes): 61 Google Maps listings found in Kiribathgoda, Matale, Homagama and Dehiwala (the 20 cities in the campaign file were all used, so 4 new towns were picked). 33 tuition classes and institutes with no website of their own (some have only Facebook or Instagram) added to the lead sheet; 2 show a public business email on their Facebook page, the other 31 are saved for calling or WhatsApp. 17 skipped because they already have a website; the rest were closed, not tuition classes, or private tutors with no business contact. Firecrawl credits ran out part-way: 7 leads were double-checked with a backup web search and 4 could not be double-checked (noted on each lead)."
+  "updated": "2026-12-20T18:40:00+05:30",
+  "name": "TRACE",
+  "note": "Counts and plain summaries only. Names and contact details stay in Supabase and Gmail.",
+  "pipeline": {
+    "Leads": 270,
+    "New": 227,
+    "Contacted": 40,
+    "Draft ready": 0,
+    "Called": 1,
+    "Demo ready": 2,
+    "Won": 0
   },
-  "arjun": {
-   "last_run": "2026-12-20T09:23:00+05:30",
-   "summary": "No new enquiries today. Every open enquiry had already been reviewed, so nothing was planned and no email was needed.",
-   "planned": 0,
-   "drafts": 0,
-   "spam": 0,
-   "test": 0
+  "agents": {
+    "dilini": {
+      "last_run": "2026-12-20T16:35:00+05:30",
+      "summary": "Christmas campaign day 7 (tuition classes): 61 Google Maps listings found in Kiribathgoda, Matale, Homagama and Dehiwala (the 20 cities in the campaign file were all used, so 4 new towns were picked). 33 tuition classes and institutes with no website of their own (some have only Facebook or Instagram) added to the lead sheet; 2 show a public business email on their Facebook page, the other 31 are saved for calling or WhatsApp. 17 skipped because they already have a website; the rest were closed, not tuition classes, or private tutors with no business contact. Firecrawl credits ran out part-way: 7 leads were double-checked with a backup web search and 4 could not be double-checked (noted on each lead)."
+    },
+    "arjun": {
+      "last_run": "2026-12-20T09:23:00+05:30",
+      "summary": "No new enquiries today. Every open enquiry had already been reviewed, so nothing was planned and no email was needed.",
+      "planned": 0,
+      "drafts": 0,
+      "spam": 0,
+      "test": 0
+    },
+    "kasun": {
+      "last_run": "2026-12-20T16:35:00+05:30",
+      "summary": "Christmas campaign day 7: 2 Christmas emails sent from sales@ to the tuition institutes that show a public business email. The other 31 new tuition class leads have no public email and are in the lead sheet with their phone numbers for the owner to call or WhatsApp."
+    },
+    "sahan": {
+      "last_run": "2026-12-16T11:10:30+05:30",
+      "summary": "First website concept built: a gym in Rajagiriya. The pull request is open and waiting for review. No earlier concepts had been merged, so no leads were moved to Demo ready."
+    },
+    "oshan": {
+      "last_run": "2026-12-21T08:16:01+05:30",
+      "summary": "All 13 pages up, next 3 days' 5 post images in place, Supabase healthy, all 9 jobs enabled. Doctor Strange and Black Panther ran fine on 20 Dec. Spider-Man's last run (18 Dec) is still the failed one; it runs again 22 Dec. Still waiting on 3 sign-ins: Bake Away Instagram, Trace Solutions Global Instagram and Gmail."
+    },
+    "gaya": {
+      "last_run": "2026-12-20T18:40:00+05:30",
+      "summary": "Weekly audit 14–20 Dec: 24 upcoming posts checked, 1 held (duplicate title). Ads were read-only, no 'Do not contact' leads were written to, and no private personal data found in the lead sheet. Gmail could not be checked (needs reconnecting). Found 40 emailed leads still marked 'New'. Weekly brief written."
+    }
   },
-  "kasun": {
-   "last_run": "2026-12-20T16:35:00+05:30",
-   "summary": "Christmas campaign day 7: 2 Christmas emails sent from sales@ to the tuition institutes that show a public business email. The other 31 new tuition class leads have no public email and are in the lead sheet with their phone numbers for the owner to call or WhatsApp."
+  "ops": {
+    "checked": "2026-12-21T08:16:01+05:30",
+    "ok": false,
+    "problems": [
+      "Spider-Man's last run (18 Dec) failed on the Claude usage limit, so no sales drafts were written. It runs again tomorrow, Tue 22 Dec, at 10:43.",
+      "Bake Away Instagram (bake_away_sl) still needs to sign in again on Windsor.ai (password changed). Bake Away posts go to Facebook only until then.",
+      "Trace Solutions Global Instagram still needs to sign in again on Windsor.ai. Its team posts start 23 Dec (Facebook will still go out).",
+      "Gmail still needs to be reconnected in Claude. Until then Doctor Strange cannot send enquiry alerts or write reply drafts, and Spider-Man cannot write sales drafts.",
+      "Vision reported on 20 Dec that Windsor.ai paused data reads because the free plan allows 1 connected account and 4 are connected, so there were no insights numbers this week."
+    ],
+    "pages": [
+      {
+        "name": "Home",
+        "url": "https://tracesolutionsglobal.com/",
+        "status": "up",
+        "note": "HTTP 200 (Firecrawl)"
+      },
+      {
+        "name": "Build",
+        "url": "https://tracesolutionsglobal.com/build.html",
+        "status": "up",
+        "note": "HTTP 200 (Firecrawl)"
+      },
+      {
+        "name": "Work",
+        "url": "https://tracesolutionsglobal.com/work.html",
+        "status": "up",
+        "note": "HTTP 200 (Firecrawl)"
+      },
+      {
+        "name": "Marketing dashboard",
+        "url": "https://tracesolutionsglobal.com/marketing/",
+        "status": "up",
+        "note": "HTTP 200 (Firecrawl)"
+      },
+      {
+        "name": "TRACE command centre",
+        "url": "https://tracesolutionsglobal.com/trace/",
+        "status": "up",
+        "note": "HTTP 200 (Firecrawl)"
+      },
+      {
+        "name": "Demo: bake-away",
+        "url": "https://tracesolutionsglobal.com/demos/bake-away/",
+        "status": "up",
+        "note": "HTTP 200 (Firecrawl)"
+      },
+      {
+        "name": "Demo: forma-gym",
+        "url": "https://tracesolutionsglobal.com/demos/forma-gym/",
+        "status": "up",
+        "note": "HTTP 200 (Firecrawl)"
+      },
+      {
+        "name": "Demo: lamp-login",
+        "url": "https://tracesolutionsglobal.com/demos/lamp-login/",
+        "status": "up",
+        "note": "HTTP 200 (Firecrawl)"
+      },
+      {
+        "name": "Demo: leap-yard",
+        "url": "https://tracesolutionsglobal.com/demos/leap-yard/",
+        "status": "up",
+        "note": "HTTP 200 (Firecrawl)"
+      },
+      {
+        "name": "Demo: mandi-house",
+        "url": "https://tracesolutionsglobal.com/demos/mandi-house/",
+        "status": "up",
+        "note": "HTTP 200 (Firecrawl)"
+      },
+      {
+        "name": "Demo: new-mart",
+        "url": "https://tracesolutionsglobal.com/demos/new-mart/",
+        "status": "up",
+        "note": "HTTP 200 (Firecrawl)"
+      },
+      {
+        "name": "Demo: sample-store",
+        "url": "https://tracesolutionsglobal.com/demos/sample-store/",
+        "status": "up",
+        "note": "HTTP 200 (Firecrawl)"
+      },
+      {
+        "name": "Demo: team-dashboard",
+        "url": "https://tracesolutionsglobal.com/demos/team-dashboard/",
+        "status": "up",
+        "note": "HTTP 200 (Firecrawl)"
+      }
+    ],
+    "accounts": [
+      {
+        "name": "Trace Solutions Global",
+        "channel": "Facebook",
+        "status": "connected"
+      },
+      {
+        "name": "Trace Solutions Global",
+        "channel": "Instagram",
+        "status": "needs sign-in"
+      },
+      {
+        "name": "Trace Street Clothing",
+        "channel": "Facebook",
+        "status": "connected"
+      },
+      {
+        "name": "Trace Street Clothing",
+        "channel": "Instagram",
+        "status": "not connected"
+      },
+      {
+        "name": "Bake Away",
+        "channel": "Facebook",
+        "status": "connected"
+      },
+      {
+        "name": "Bake Away",
+        "channel": "Instagram",
+        "status": "needs sign-in"
+      },
+      {
+        "name": "Supabase (leads database)",
+        "channel": "Supabase",
+        "status": "connected"
+      },
+      {
+        "name": "Gmail (enquiry alerts and drafts)",
+        "channel": "Gmail",
+        "status": "needs sign-in"
+      }
+    ],
+    "jobs": [
+      {
+        "name": "Falcon daily posting (7 PM)",
+        "enabled": true,
+        "last_status": "succeeded",
+        "last_run": "2026-12-20T18:49:48+05:30"
+      },
+      {
+        "name": "Marketing team Sundays (Captain America, Scarlet Witch, Hawkeye, Vision)",
+        "enabled": true,
+        "last_status": "succeeded",
+        "last_run": "2026-12-20T17:23:17+05:30"
+      },
+      {
+        "name": "War Machine daily health check",
+        "enabled": true,
+        "last_status": "running",
+        "last_run": "2026-12-21T08:14:03+05:30"
+      },
+      {
+        "name": "Doctor Strange new enquiries",
+        "enabled": true,
+        "last_status": "succeeded",
+        "last_run": "2026-12-20T09:23:30+05:30"
+      },
+      {
+        "name": "Black Widow weekly leads",
+        "enabled": true,
+        "last_status": "succeeded",
+        "last_run": "2026-12-14T10:19:16+05:30"
+      },
+      {
+        "name": "Christmas outreach (Black Widow + Spider-Man)",
+        "enabled": true,
+        "last_status": "succeeded",
+        "last_run": "2026-12-20T10:39:55+05:30"
+      },
+      {
+        "name": "Spider-Man sales drafts",
+        "enabled": true,
+        "last_status": "failed (usage limit)",
+        "last_run": "2026-12-18T10:43:29+05:30"
+      },
+      {
+        "name": "Iron Man weekly website concept",
+        "enabled": true,
+        "last_status": "succeeded",
+        "last_run": "2026-12-16T11:07:35+05:30"
+      },
+      {
+        "name": "Black Panther guardian + weekly brief",
+        "enabled": true,
+        "last_status": "succeeded",
+        "last_run": "2026-12-20T18:15:22+05:30"
+      }
+    ]
   },
-  "sahan": {
-   "last_run": "2026-12-16T11:10:30+05:30",
-   "summary": "First website concept built: a gym in Rajagiriya. The pull request is open and waiting for review. No earlier concepts had been merged, so no leads were moved to Demo ready."
-  },
-  "oshan": {
-   "last_run": "2026-12-20T08:22:00+05:30",
-   "summary": "All 13 pages up, next 3 days' post images in place, Supabase healthy, all 9 jobs enabled. 2 runs failed on the Claude usage limit (Spider-Man 18 Dec, Doctor Strange 19 Dec). Still waiting on 3 sign-ins: Bake Away Instagram, Trace Solutions Global Instagram and Gmail."
-  },
-  "gaya": {
-   "last_run": "2026-12-20T18:40:00+05:30",
-   "summary": "Weekly audit 14–20 Dec: 24 upcoming posts checked, 1 held (duplicate title). Ads were read-only, no 'Do not contact' leads were written to, and no private personal data found in the lead sheet. Gmail could not be checked (needs reconnecting). Found 40 emailed leads still marked 'New'. Weekly brief written."
+  "brief": {
+    "week": "14–20 Dec 2026",
+    "written": "2026-12-20T18:40:00+05:30",
+    "summary": "216 new leads were found this week by the Christmas campaign (gyms, bakeries, salons, tyre shops, dental clinics, tuition classes and estate agents); 40 of them got the Christmas offer email and 176 have no public email and are waiting to be called or WhatsApped. 1 real website enquiry, 1 spam and 2 tests were planned; no sales drafts are confirmed waiting because Gmail is disconnected, and 1 website concept (a gym in Rajagiriya) has waited 4 days for your review. 23 posts are planned for 20 Dec–2 Jan (Trace Street Clothing 9, Trace Solutions Global 8, Bake Away 6) and 1 more is on hold; 8 of them still need an image. There is no best post this week because Windsor.ai paused the numbers, and Meta ads delivered nothing ($0) for the second week even though 20 old campaigns are switched on.",
+    "todo": [
+      "Reconnect Gmail in Claude: until then the enquiry alerts, the reply draft for this week's real enquiry and all sales drafts can't be made (and Black Panther can't check them).",
+      "Call or WhatsApp the 176 Christmas leads that have no email (they're in the lead sheet with phone numbers). The Rs. 35,000 offer ends 31 Dec.",
+      "Review the gym concept pull request #15 (Rajagiriya) and merge it if you like it, so Iron Man can mark that lead 'Demo ready' on Wednesday."
+    ],
+    "problems": [
+      "Gmail needs reconnecting in Claude, so this week's Gmail drafts could not be audited and the reply draft for the 1 real enquiry may not exist.",
+      "Lead sheet: the 40 leads emailed by the Christmas campaign still show status 'New' and source 'import' (they should be 'Contacted' and 'TRACE xmas-2026'), so the dashboard's 40 Contacted does not match the sheet and Spider-Man could write to them again. Their notes and last-contacted dates are correct.",
+      "Held 1 post: Trace Street Clothing on 2 Jan reuses the title 'Star Girl' (already posted 15 Dec). Rename it and set it back to ready.",
+      "Bake Away photos for 26 and 27 Dec are made in Canva but can't be downloaded by the cloud runner: download pages 12–13 of 'Bake Away photo exports' into marketing/assets/ba/ as ba-01.jpg and ba-02.jpg, or those posts will be skipped.",
+      "The Trace Street Clothing post 'Amore Mio' for 18 Dec never went out, and Spider-Man (18 Dec) and Doctor Strange (19 Dec) runs failed on the Claude usage limit.",
+      "Windsor.ai free plan allows 1 connected account and 4 are connected, so no page numbers this week; Bake Away and Trace Solutions Global Instagram both need to sign in again.",
+      "Meta: 20 campaigns switched on but $0 spend two weeks running; check billing and switch the old 2025 campaigns off.",
+      "The weekly Black Widow research task is still switched on during the Christmas campaign (TRACE.md expects it to resume on 1 Jan), so it will also run on Mon 21 Dec. Firecrawl credits also ran out on 19 and 20 Dec."
+    ]
   }
- },
- "ops": {
-  "checked": "2026-12-20T08:22:00+05:30",
-  "ok": false,
-  "problems": [
-   "Doctor Strange's run on 19 Dec failed because the Claude usage limit was reached, so new website enquiries from that day were not checked. It runs again today at 09:23.",
-   "Spider-Man's run on 18 Dec failed because the Claude usage limit was reached, so no sales drafts were written. Next run Tue 22 Dec.",
-   "War Machine's health checks on 18 and 19 Dec did not record anything (most likely the same usage limit).",
-   "Bake Away Instagram (bake_away_sl) still needs to sign in again on Windsor.ai (password changed). Bake Away posts go to Facebook only until then.",
-   "Trace Solutions Global Instagram still needs to sign in again on Windsor.ai. Its team posts start 23 Dec.",
-   "Gmail still needs to be reconnected in Claude. Until then Doctor Strange cannot send enquiry alerts or write reply drafts, and Spider-Man cannot write sales drafts."
-  ],
-  "pages": [
-   {
-    "name": "Home",
-    "url": "https://tracesolutionsglobal.com/",
-    "status": "up",
-    "note": "HTTP 200 (Firecrawl)"
-   },
-   {
-    "name": "Build",
-    "url": "https://tracesolutionsglobal.com/build.html",
-    "status": "up",
-    "note": "HTTP 200 (Firecrawl)"
-   },
-   {
-    "name": "Work",
-    "url": "https://tracesolutionsglobal.com/work.html",
-    "status": "up",
-    "note": "HTTP 200 (Firecrawl)"
-   },
-   {
-    "name": "Marketing dashboard",
-    "url": "https://tracesolutionsglobal.com/marketing/",
-    "status": "up",
-    "note": "HTTP 200 (Firecrawl)"
-   },
-   {
-    "name": "TRACE command centre",
-    "url": "https://tracesolutionsglobal.com/trace/",
-    "status": "up",
-    "note": "HTTP 200 (Firecrawl)"
-   },
-   {
-    "name": "Demo: bake-away",
-    "url": "https://tracesolutionsglobal.com/demos/bake-away/",
-    "status": "up",
-    "note": "HTTP 200 (Firecrawl)"
-   },
-   {
-    "name": "Demo: forma-gym",
-    "url": "https://tracesolutionsglobal.com/demos/forma-gym/",
-    "status": "up",
-    "note": "HTTP 200 (Firecrawl)"
-   },
-   {
-    "name": "Demo: lamp-login",
-    "url": "https://tracesolutionsglobal.com/demos/lamp-login/",
-    "status": "up",
-    "note": "HTTP 200 (Firecrawl)"
-   },
-   {
-    "name": "Demo: leap-yard",
-    "url": "https://tracesolutionsglobal.com/demos/leap-yard/",
-    "status": "up",
-    "note": "HTTP 200 (Firecrawl)"
-   },
-   {
-    "name": "Demo: mandi-house",
-    "url": "https://tracesolutionsglobal.com/demos/mandi-house/",
-    "status": "up",
-    "note": "HTTP 200 (Firecrawl)"
-   },
-   {
-    "name": "Demo: new-mart",
-    "url": "https://tracesolutionsglobal.com/demos/new-mart/",
-    "status": "up",
-    "note": "HTTP 200 (Firecrawl)"
-   },
-   {
-    "name": "Demo: sample-store",
-    "url": "https://tracesolutionsglobal.com/demos/sample-store/",
-    "status": "up",
-    "note": "HTTP 200 (Firecrawl)"
-   },
-   {
-    "name": "Demo: team-dashboard",
-    "url": "https://tracesolutionsglobal.com/demos/team-dashboard/",
-    "status": "up",
-    "note": "HTTP 200 (Firecrawl)"
-   }
-  ],
-  "accounts": [
-   {
-    "name": "Trace Solutions Global",
-    "channel": "Facebook",
-    "status": "connected"
-   },
-   {
-    "name": "Trace Solutions Global",
-    "channel": "Instagram",
-    "status": "needs sign-in"
-   },
-   {
-    "name": "Trace Street Clothing",
-    "channel": "Facebook",
-    "status": "connected"
-   },
-   {
-    "name": "Trace Street Clothing",
-    "channel": "Instagram",
-    "status": "not connected"
-   },
-   {
-    "name": "Bake Away",
-    "channel": "Facebook",
-    "status": "connected"
-   },
-   {
-    "name": "Bake Away",
-    "channel": "Instagram",
-    "status": "needs sign-in"
-   },
-   {
-    "name": "Supabase (leads database)",
-    "channel": "Supabase",
-    "status": "connected"
-   },
-   {
-    "name": "Gmail (enquiry alerts and drafts)",
-    "channel": "Gmail",
-    "status": "needs sign-in"
-   }
-  ],
-  "jobs": [
-   {
-    "name": "Falcon daily posting (7 PM)",
-    "enabled": true,
-    "last_status": "succeeded",
-    "last_run": "2026-12-19T18:49:52+05:30"
-   },
-   {
-    "name": "Marketing team Sundays (Captain America, Scarlet Witch, Hawkeye, Vision)",
-    "enabled": true,
-    "last_status": "succeeded",
-    "last_run": "2026-12-13T17:23:17+05:30"
-   },
-   {
-    "name": "War Machine daily health check",
-    "enabled": true,
-    "last_status": "running",
-    "last_run": "2026-12-20T08:14:07+05:30"
-   },
-   {
-    "name": "Doctor Strange new enquiries",
-    "enabled": true,
-    "last_status": "failed (usage limit)",
-    "last_run": "2026-12-19T09:23:48+05:30"
-   },
-   {
-    "name": "Black Widow weekly leads",
-    "enabled": true,
-    "last_status": "succeeded",
-    "last_run": "2026-12-14T10:19:16+05:30"
-   },
-   {
-    "name": "Christmas outreach (Black Widow + Spider-Man)",
-    "enabled": true,
-    "last_status": "succeeded",
-    "last_run": "2026-12-19T10:39:53+05:30"
-   },
-   {
-    "name": "Spider-Man sales drafts",
-    "enabled": true,
-    "last_status": "failed (usage limit)",
-    "last_run": "2026-12-18T10:43:29+05:30"
-   },
-   {
-    "name": "Iron Man weekly website concept",
-    "enabled": true,
-    "last_status": "succeeded",
-    "last_run": "2026-12-16T11:07:35+05:30"
-   },
-   {
-    "name": "Black Panther guardian + weekly brief",
-    "enabled": true,
-    "last_status": "not run yet",
-    "last_run": null
-   }
-  ]
- },
- "brief": {
-  "week": "14–20 Dec 2026",
-  "written": "2026-12-20T18:40:00+05:30",
-  "summary": "216 new leads were found this week by the Christmas campaign (gyms, bakeries, salons, tyre shops, dental clinics, tuition classes and estate agents); 40 of them got the Christmas offer email and 176 have no public email and are waiting to be called or WhatsApped. 1 real website enquiry, 1 spam and 2 tests were planned; no sales drafts are confirmed waiting because Gmail is disconnected, and 1 website concept (a gym in Rajagiriya) has waited 4 days for your review. 23 posts are planned for 20 Dec–2 Jan (Trace Street Clothing 9, Trace Solutions Global 8, Bake Away 6) and 1 more is on hold; 8 of them still need an image. There is no best post this week because Windsor.ai paused the numbers, and Meta ads delivered nothing ($0) for the second week even though 20 old campaigns are switched on.",
-  "todo": [
-   "Reconnect Gmail in Claude: until then the enquiry alerts, the reply draft for this week's real enquiry and all sales drafts can't be made (and Black Panther can't check them).",
-   "Call or WhatsApp the 176 Christmas leads that have no email (they're in the lead sheet with phone numbers). The Rs. 35,000 offer ends 31 Dec.",
-   "Review the gym concept pull request #15 (Rajagiriya) and merge it if you like it, so Iron Man can mark that lead 'Demo ready' on Wednesday."
-  ],
-  "problems": [
-   "Gmail needs reconnecting in Claude, so this week's Gmail drafts could not be audited and the reply draft for the 1 real enquiry may not exist.",
-   "Lead sheet: the 40 leads emailed by the Christmas campaign still show status 'New' and source 'import' (they should be 'Contacted' and 'TRACE xmas-2026'), so the dashboard's 40 Contacted does not match the sheet and Spider-Man could write to them again. Their notes and last-contacted dates are correct.",
-   "Held 1 post: Trace Street Clothing on 2 Jan reuses the title 'Star Girl' (already posted 15 Dec). Rename it and set it back to ready.",
-   "Bake Away photos for 26 and 27 Dec are made in Canva but can't be downloaded by the cloud runner: download pages 12–13 of 'Bake Away photo exports' into marketing/assets/ba/ as ba-01.jpg and ba-02.jpg, or those posts will be skipped.",
-   "The Trace Street Clothing post 'Amore Mio' for 18 Dec never went out, and Spider-Man (18 Dec) and Doctor Strange (19 Dec) runs failed on the Claude usage limit.",
-   "Windsor.ai free plan allows 1 connected account and 4 are connected, so no page numbers this week; Bake Away and Trace Solutions Global Instagram both need to sign in again.",
-   "Meta: 20 campaigns switched on but $0 spend two weeks running; check billing and switch the old 2025 campaigns off.",
-   "The weekly Black Widow research task is still switched on during the Christmas campaign (TRACE.md expects it to resume on 1 Jan), so it will also run on Mon 21 Dec. Firecrawl credits also ran out on 19 and 20 Dec."
-  ]
- }
 }
