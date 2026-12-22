@@ -1,776 +1,780 @@
 {
-  "updated": "2026-12-22T18:50:00+05:30",
-  "image_base": "https://raw.githubusercontent.com/tracesolutionsglobal/tracesolutionsglobal/main/marketing/assets/",
-  "cycle": {
-    "anchor": "2026-12-14",
-    "pattern": [
-      "post",
-      "post",
-      "rest"
-    ],
-    "post_time": "19:00",
-    "timezone": "Asia/Colombo",
-    "note": "Two posting days, then one rest day, repeating."
+ "updated": "2026-12-22T18:50:00+05:30",
+ "image_base": "https://raw.githubusercontent.com/tracesolutionsglobal/tracesolutionsglobal/main/marketing/assets/",
+ "cycle": {
+  "anchor": "2026-12-14",
+  "pattern": [
+   "post",
+   "post",
+   "rest"
+  ],
+  "post_time": "19:00",
+  "timezone": "Asia/Colombo",
+  "note": "Two posting days, then one rest day, repeating."
+ },
+ "team": [
+  {
+   "id": "maya",
+   "name": "Captain America",
+   "role": "Marketing Lead",
+   "does": "Plans each fortnight, keeps every posting day filled for each brand, and writes the weekly summary.",
+   "when": "Sundays, 5:23 PM"
   },
-  "team": [
-    {
-      "id": "maya",
-      "name": "Captain America",
-      "role": "Marketing Lead",
-      "does": "Plans each fortnight, keeps every posting day filled for each brand, and writes the weekly summary.",
-      "when": "Sundays, 5:23 PM"
+  {
+   "id": "kavi",
+   "name": "Scarlet Witch",
+   "role": "Content Creator",
+   "does": "Makes the images and captions: real website screenshots for Trace Solutions Global, product posters for Trace Street Clothing, and bakery photos for Bake Away.",
+   "when": "Sundays, plus any day an image is missing"
+  },
+  {
+   "id": "nila",
+   "name": "Falcon",
+   "role": "Publisher",
+   "does": "Posts each day's content to Facebook and Instagram at about 7 PM on posting days, and never posts twice.",
+   "when": "Every day, 6:47 PM (rests on rest days)"
+  },
+  {
+   "id": "ravi",
+   "name": "Hawkeye",
+   "role": "Ads Analyst",
+   "does": "Reads Meta ads results each week and suggests what to change. He never changes budgets or campaigns himself.",
+   "when": "Sundays"
+  },
+  {
+   "id": "isuri",
+   "name": "Vision",
+   "role": "Insights",
+   "does": "Collects reach, followers and engagement for every page each week, so you can see what's working.",
+   "when": "Sundays"
+  },
+  {
+   "id": "tara",
+   "name": "Captain Marvel",
+   "role": "Video Presenter",
+   "does": "Your HeyGen avatar for video ads. Video clips go in the queue as Reels when you make them.",
+   "when": "When you add a video"
+  },
+  {
+   "id": "dilini",
+   "name": "Black Widow",
+   "role": "Researcher",
+   "does": "Finds local businesses with no website or a broken one and adds them to your lead sheet. Business details only.",
+   "when": "Mondays, 10:17 AM"
+  },
+  {
+   "id": "arjun",
+   "name": "Doctor Strange",
+   "role": "Architect",
+   "does": "Turns each new website enquiry into a build plan and a reply draft. Skips spam and tests.",
+   "when": "Every day, 9:23 AM"
+  },
+  {
+   "id": "kasun",
+   "name": "Spider-Man",
+   "role": "Sales",
+   "does": "Writes outreach and follow-up email drafts for leads in Gmail. You read and send them; he never sends.",
+   "when": "Tuesdays and Fridays, 10:43 AM"
+  },
+  {
+   "id": "sahan",
+   "name": "Iron Man",
+   "role": "Builder",
+   "does": "Builds one website concept a week for a top lead and opens a pull request for you to review.",
+   "when": "Wednesdays, 11:07 AM"
+  },
+  {
+   "id": "oshan",
+   "name": "War Machine",
+   "role": "Operator",
+   "does": "Checks the website, demos, post images, account connections and every scheduled job. Pings you only if something breaks.",
+   "when": "Every day, 8:13 AM"
+  },
+  {
+   "id": "gaya",
+   "name": "Black Panther",
+   "role": "Guardian",
+   "does": "Audits the week (no invented claims, no wrong-brand posts, no sent emails), holds risky posts and writes the TRACE weekly brief.",
+   "when": "Sundays, 6:13 PM"
+  }
+ ],
+ "brands": [
+  {
+   "id": "tsg",
+   "name": "Trace Solutions Global",
+   "color": "#158A49",
+   "start": "2026-12-23",
+   "channels": {
+    "facebook": {
+     "account": "1443664422160330",
+     "active": true
     },
-    {
-      "id": "kavi",
-      "name": "Scarlet Witch",
-      "role": "Content Creator",
-      "does": "Makes the images and captions: real website screenshots for Trace Solutions Global, product posters for Trace Street Clothing, and bakery photos for Bake Away.",
-      "when": "Sundays, plus any day an image is missing"
-    },
-    {
-      "id": "nila",
-      "name": "Falcon",
-      "role": "Publisher",
-      "does": "Posts each day's content to Facebook and Instagram at about 7 PM on posting days, and never posts twice.",
-      "when": "Every day, 6:47 PM (rests on rest days)"
-    },
-    {
-      "id": "ravi",
-      "name": "Hawkeye",
-      "role": "Ads Analyst",
-      "does": "Reads Meta ads results each week and suggests what to change. He never changes budgets or campaigns himself.",
-      "when": "Sundays"
-    },
-    {
-      "id": "isuri",
-      "name": "Vision",
-      "role": "Insights",
-      "does": "Collects reach, followers and engagement for every page each week, so you can see what's working.",
-      "when": "Sundays"
-    },
-    {
-      "id": "tara",
-      "name": "Captain Marvel",
-      "role": "Video Presenter",
-      "does": "Your HeyGen avatar for video ads. Video clips go in the queue as Reels when you make them.",
-      "when": "When you add a video"
-    },
-    {
-      "id": "dilini",
-      "name": "Black Widow",
-      "role": "Researcher",
-      "does": "Finds local businesses with no website or a broken one and adds them to your lead sheet. Business details only.",
-      "when": "Mondays, 10:17 AM"
-    },
-    {
-      "id": "arjun",
-      "name": "Doctor Strange",
-      "role": "Architect",
-      "does": "Turns each new website enquiry into a build plan and a reply draft. Skips spam and tests.",
-      "when": "Every day, 9:23 AM"
-    },
-    {
-      "id": "kasun",
-      "name": "Spider-Man",
-      "role": "Sales",
-      "does": "Writes outreach and follow-up email drafts for leads in Gmail. You read and send them; he never sends.",
-      "when": "Tuesdays and Fridays, 10:43 AM"
-    },
-    {
-      "id": "sahan",
-      "name": "Iron Man",
-      "role": "Builder",
-      "does": "Builds one website concept a week for a top lead and opens a pull request for you to review.",
-      "when": "Wednesdays, 11:07 AM"
-    },
-    {
-      "id": "oshan",
-      "name": "War Machine",
-      "role": "Operator",
-      "does": "Checks the website, demos, post images, account connections and every scheduled job. Pings you only if something breaks.",
-      "when": "Every day, 8:13 AM"
-    },
-    {
-      "id": "gaya",
-      "name": "Black Panther",
-      "role": "Guardian",
-      "does": "Audits the week (no invented claims, no wrong-brand posts, no sent emails), holds risky posts and writes the TRACE weekly brief.",
-      "when": "Sundays, 6:13 PM"
+    "instagram": {
+     "account": "17841466676522127",
+     "active": true
     }
-  ],
-  "brands": [
-    {
-      "id": "tsg",
-      "name": "Trace Solutions Global",
-      "color": "#158A49",
-      "start": "2026-12-23",
-      "channels": {
-        "facebook": {
-          "account": "1443664422160330",
-          "active": true
-        },
-        "instagram": {
-          "account": "17841466676522127",
-          "active": false,
-          "note": "Needs to sign in again on Windsor.ai"
-        }
-      },
-      "note": "Starts 23 Dec, after the old text-card posts already scheduled on Facebook finish on 22 Dec."
+   },
+   "note": "Starts 23 Dec, after the old text-card posts already scheduled on Facebook finish on 22 Dec."
+  },
+  {
+   "id": "tsc",
+   "name": "Trace Street Clothing",
+   "color": "#6B1515",
+   "start": "2026-12-14",
+   "channels": {
+    "facebook": {
+     "account": "549538418231809",
+     "active": true
     },
-    {
-      "id": "tsc",
-      "name": "Trace Street Clothing",
-      "color": "#6B1515",
-      "start": "2026-12-14",
-      "channels": {
-        "facebook": {
-          "account": "549538418231809",
-          "active": true
-        },
-        "instagram": {
-          "account": "",
-          "active": false,
-          "note": "Instagram not connected yet"
-        }
-      },
-      "note": "Facebook only until Instagram is connected."
-    },
-    {
-      "id": "ba",
-      "name": "Bake Away",
-      "color": "#B4643A",
-      "start": "2026-12-26",
-      "channels": {
-        "facebook": {
-          "account": "102582758877183",
-          "active": true
-        },
-        "instagram": {
-          "account": "17841458645761958",
-          "active": false,
-          "note": "Needs to sign in again on Windsor.ai (password changed)"
-        }
-      },
-      "note": "The December daily campaign keeps posting until 25 Dec; the team takes over on 26 Dec."
+    "instagram": {
+     "account": "",
+     "active": false,
+     "note": "Instagram not connected yet"
     }
-  ],
-  "queue": [
-    {
-      "id": "tsc-01",
-      "brand": "tsc",
-      "date": "2026-12-14",
-      "type": "product poster",
-      "title": "Red Flag",
-      "image": "tsc/red-flag.jpg",
-      "caption": "Red flag? Wear it proudly. 🚩\nThe Red Flag oversized tee from our Stand Out capsule. Heavyweight cotton, relaxed fit, made to be lived in.\n\nDM us to order 📩\n\n#TraceStreetClothing #TraceStreet #StreetwearSriLanka #OversizedTee #MadeInSriLanka",
-      "status": "posted",
-      "made_by": "Kavi",
-      "posted": {
-        "fb_post_id": "549538418231809_122191660730676703",
-        "at": "2026-12-14 18:48"
-      }
+   },
+   "note": "Facebook only until Instagram is connected."
+  },
+  {
+   "id": "ba",
+   "name": "Bake Away",
+   "color": "#B4643A",
+   "start": "2026-12-26",
+   "channels": {
+    "facebook": {
+     "account": "102582758877183",
+     "active": true
     },
-    {
-      "id": "tsc-02",
-      "brand": "tsc",
-      "date": "2026-12-15",
-      "type": "product poster",
-      "title": "Star Girl",
-      "image": "tsc/star-girl.jpg",
-      "caption": "St★r girl energy only. ✨\nOur Star Girl oversized tee: clean, simple and loud in all the right ways. Stand Out capsule.\n\nDM us to order 📩\n\n#TraceStreetClothing #TraceStreet #StreetwearSriLanka #OversizedTee #MadeInSriLanka",
-      "status": "posted",
-      "made_by": "Kavi",
-      "posted": {
-        "fb_post_id": "549538418231809_122191801916676703",
-        "at": "2026-12-15 18:48"
-      }
-    },
-    {
-      "id": "tsc-03",
-      "brand": "tsc",
-      "date": "2026-12-17",
-      "type": "product poster",
-      "title": "Samurai Code",
-      "image": "tsc/samurai-code.jpg",
-      "caption": "A blade sharpened by discipline, a soul forged in honour. ⚔️\nSamurai Code from our Art of Living capsule.\n\nDM us to order 📩\n\n#TraceStreetClothing #TraceStreet #StreetwearSriLanka #OversizedTee #MadeInSriLanka",
-      "status": "posted",
-      "made_by": "Kavi",
-      "posted": {
-        "fb_post_id": "549538418231809_122192038214676703",
-        "at": "2026-12-17 18:50"
-      }
-    },
-    {
-      "id": "tsc-04",
-      "brand": "tsc",
-      "date": "2026-12-18",
-      "type": "product poster",
-      "title": "Amore Mio",
-      "image": "tsc/amore-mio.jpg",
-      "caption": "Amore Mio. Say it with your chest. ❤️\nNew from the Trace Street Clothing Stand Out capsule.\n\nDM us to order 📩\n\n#TraceStreetClothing #TraceStreet #StreetwearSriLanka #OversizedTee #MadeInSriLanka",
-      "status": "ready",
-      "made_by": "Kavi",
-      "posted": {}
-    },
-    {
-      "id": "tsc-05",
-      "brand": "tsc",
-      "date": "2026-12-20",
-      "type": "product poster",
-      "title": "Plot Twist",
-      "image": "tsc/plot-twist.jpg",
-      "caption": "Born to be a plot twist in a world of predictable stories.\nThe Plot Twist tee: layer it under a bomber or wear it loud on its own.\n\nDM us to order 📩\n\n#TraceStreetClothing #TraceStreet #StreetwearSriLanka #OversizedTee #MadeInSriLanka",
-      "status": "posted",
-      "made_by": "Kavi",
-      "posted": {
-        "fb_post_id": "549538418231809_122192363042676703",
-        "at": "2026-12-20 18:52"
-      }
-    },
-    {
-      "id": "tsc-06",
-      "brand": "tsc",
-      "date": "2026-12-21",
-      "type": "product poster",
-      "title": "NYC 1978 Athletics",
-      "image": "tsc/nyc-1978-athletics.jpg",
-      "caption": "NYC 1978 Athletics. Vintage energy, Trace Street build. 🗽\nOversized fit, heavyweight cotton.\n\nDM us to order 📩\n\n#TraceStreetClothing #TraceStreet #StreetwearSriLanka #OversizedTee #MadeInSriLanka",
-      "status": "posted",
-      "made_by": "Kavi",
-      "posted": {
-        "fb_post_id": "549538418231809_122192470292676703",
-        "at": "2026-12-21 18:50"
-      }
-    },
-    {
-      "id": "tsc-07",
-      "brand": "tsc",
-      "date": "2026-12-23",
-      "type": "product poster",
-      "title": "All We Need Is Love",
-      "image": "tsc/all-we-need-is-love.jpg",
-      "caption": "Soft season, loud statement. 💌\nAll We Need Is Love, from our Stand Out capsule.\n\nDM us to order 📩\n\n#TraceStreetClothing #TraceStreet #StreetwearSriLanka #OversizedTee #MadeInSriLanka",
-      "status": "ready",
-      "made_by": "Kavi",
-      "posted": {}
-    },
-    {
-      "id": "tsg-01",
-      "brand": "tsg",
-      "date": "2026-12-23",
-      "type": "website showcase",
-      "title": "Business websites",
-      "image": "tsg/tsg-01-websites.jpg",
-      "caption": "Your website, live in days. ⚡\nWe build clean, mobile-first websites for restaurants, clinics, salons, gyms and shops, and you can see your concept before you pay anything.\n\nBuild a free concept of your website in 2 minutes 👉 tracesolutionsglobal.com\n\n#TraceSolutionsGlobal #WebDesign #SmallBusiness #WebsiteDesign #SriLankaBusiness",
-      "status": "ready",
-      "made_by": "Kavi",
-      "posted": {}
-    },
-    {
-      "id": "tsc-08",
-      "brand": "tsc",
-      "date": "2026-12-24",
-      "type": "product poster",
-      "title": "No Filter",
-      "image": "tsc/no-filter.jpg",
-      "caption": "#NoFilter. Do your own thing, be yourself.\nThe No Filter tee from our Art of Living capsule.\n\nDM us to order 📩\n\n#TraceStreetClothing #TraceStreet #StreetwearSriLanka #OversizedTee #MadeInSriLanka",
-      "status": "ready",
-      "made_by": "Kavi",
-      "posted": {}
-    },
-    {
-      "id": "tsg-02",
-      "brand": "tsg",
-      "date": "2026-12-24",
-      "type": "website showcase",
-      "title": "Everything in one place",
-      "image": "tsg/tsg-02-services.jpg",
-      "caption": "Websites. Social media. Ads. Automations. 🧩\nOne team, one plan, one point of contact: business websites, online stores, booking apps, social media management, Google & Meta ads, lead generation, email marketing, WhatsApp chatbots and hosting.\n\nBuild a free concept of your website in 2 minutes 👉 tracesolutionsglobal.com\n\n#TraceSolutionsGlobal #WebDesign #SmallBusiness #WebsiteDesign #SriLankaBusiness",
-      "status": "ready",
-      "made_by": "Kavi",
-      "posted": {}
-    },
-    {
-      "id": "tsc-09",
-      "brand": "tsc",
-      "date": "2026-12-26",
-      "type": "product poster",
-      "title": "La Vita é Bella",
-      "image": "tsc/la-vita-e-bella.jpg",
-      "caption": "La vita é bella. Life is beautiful, dress like it. 🌹\nOversized fit, cargo pants, chunky sneakers. Weekend sorted.\n\nDM us to order 📩\n\n#TraceStreetClothing #TraceStreet #StreetwearSriLanka #OversizedTee #MadeInSriLanka",
-      "status": "ready",
-      "made_by": "Kavi",
-      "posted": {}
-    },
-    {
-      "id": "tsg-03",
-      "brand": "tsg",
-      "date": "2026-12-26",
-      "type": "website showcase",
-      "title": "Gym website concept",
-      "image": "tsg/tsg-03-gym.jpg",
-      "caption": "Members book a free visit in a tap. 💪\nA gym website concept we designed: class times, prices and a big \"Book a free visit\" button, built for phones first.\n\nBuild a free concept of your website in 2 minutes 👉 tracesolutionsglobal.com\n\n#TraceSolutionsGlobal #WebDesign #SmallBusiness #WebsiteDesign #SriLankaBusiness",
-      "status": "ready",
-      "made_by": "Kavi",
-      "posted": {}
-    },
-    {
-      "id": "ba-01",
-      "brand": "ba",
-      "date": "2026-12-26",
-      "type": "product photo",
-      "title": "Cookie box after Christmas",
-      "image": "ba/ba-01.jpg",
-      "photo_prompt": "Overhead home-kitchen phone photo of a dozen thick chocolate chip cookies in an open white paper box on a light wooden table, soft daylight, a few crumbs, no text",
-      "caption": "Still craving something sweet after Christmas? 🍪\nFresh chocolate chip cookies, baked every morning and packed in our Bake Away bags.\n\n📲 WhatsApp 077 648 0144 to order\n📍 22/5A Shramadana Mawatha, Pagoda Road, Nugegoda\n\n#BakeAway #NugegodaBakery #SriLankaBakery #HomeBaked",
-      "status": "needs_image",
-      "made_by": "Kavi",
-      "posted": {},
-      "error": "Photo made in Canva (design 'Bake Away photo exports', pages 12–13) but the cloud runner can't download Canva exports, so it is not in the repo yet."
-    },
-    {
-      "id": "tsc-10",
-      "brand": "tsc",
-      "date": "2026-12-27",
-      "type": "product poster",
-      "title": "More Spaghetti",
-      "image": "tsc/more-spaghetti.jpg",
-      "caption": "More spaghetti, less upsetti. 🍝\nComfort food energy, streetwear fit.\n\nDM us to order 📩\n\n#TraceStreetClothing #TraceStreet #StreetwearSriLanka #OversizedTee #MadeInSriLanka",
-      "status": "ready",
-      "made_by": "Kavi",
-      "posted": {}
-    },
-    {
-      "id": "tsg-04",
-      "brand": "tsg",
-      "date": "2026-12-27",
-      "type": "website showcase",
-      "title": "Online store concept",
-      "image": "tsg/tsg-04-grocery.jpg",
-      "caption": "Your shop, open 24 hours a day. 🛒\nA grocery store concept we designed, with deals, delivery slots and rewards. Online stores with secure checkout, built for Sri Lanka and beyond.\n\nBuild a free concept of your website in 2 minutes 👉 tracesolutionsglobal.com\n\n#TraceSolutionsGlobal #WebDesign #SmallBusiness #WebsiteDesign #SriLankaBusiness",
-      "status": "ready",
-      "made_by": "Kavi",
-      "posted": {}
-    },
-    {
-      "id": "ba-02",
-      "brand": "ba",
-      "date": "2026-12-27",
-      "type": "product photo",
-      "title": "Brownie squares",
-      "image": "ba/ba-02.jpg",
-      "photo_prompt": "Close-up home-kitchen phone photo of fudgy chocolate brownie squares with crackly tops stacked on baking paper, warm daylight, no text",
-      "caption": "Fudgy, crackly-topped brownies, cut fresh today. 🍫\nPerfect with tea, perfect for sharing (or not).\n\n📲 WhatsApp 077 648 0144 to order\n📍 22/5A Shramadana Mawatha, Pagoda Road, Nugegoda\n\n#BakeAway #NugegodaBakery #SriLankaBakery #HomeBaked",
-      "status": "needs_image",
-      "made_by": "Kavi",
-      "posted": {},
-      "error": "Photo made in Canva (design 'Bake Away photo exports', pages 12–13) but the cloud runner can't download Canva exports, so it is not in the repo yet."
-    },
-    {
-      "id": "tsc-11",
-      "brand": "tsc",
-      "date": "2026-12-29",
-      "type": "product poster",
-      "title": "Love",
-      "image": "tsc/love.jpg",
-      "caption": "Love, loud and clear. ❤️\nThe Love tee from our Stand Out capsule. Heavyweight cotton, oversized cut.\n\nDM us to order 📩\n\n#TraceStreetClothing #TraceStreet #StreetwearSriLanka #OversizedTee #MadeInSriLanka",
-      "status": "ready",
-      "made_by": "Kavi",
-      "posted": {}
-    },
-    {
-      "id": "tsg-05",
-      "brand": "tsg",
-      "date": "2026-12-29",
-      "type": "website showcase",
-      "title": "Restaurant website concept",
-      "image": "tsg/tsg-05-restaurant.jpg",
-      "caption": "Bookings and orders straight to WhatsApp. 🍽️\nA restaurant concept we designed: menu, gallery and one-tap WhatsApp reservations.\n\nBuild a free concept of your website in 2 minutes 👉 tracesolutionsglobal.com\n\n#TraceSolutionsGlobal #WebDesign #SmallBusiness #WebsiteDesign #SriLankaBusiness",
-      "status": "ready",
-      "made_by": "Kavi",
-      "posted": {}
-    },
-    {
-      "id": "ba-03",
-      "brand": "ba",
-      "date": "2026-12-29",
-      "type": "product photo",
-      "title": "Cupcake half-dozen",
-      "image": "ba/ba-03.jpg",
-      "photo_prompt": "Home-kitchen phone photo of six assorted frosted cupcakes in a white box, natural window light, slightly angled, no text",
-      "caption": "A box of six, every one different. 🧁\nRed velvet, chocolate, vanilla and more, piped fresh to order.\n\n📲 WhatsApp 077 648 0144 to order\n📍 22/5A Shramadana Mawatha, Pagoda Road, Nugegoda\n\n#BakeAway #NugegodaBakery #SriLankaBakery #HomeBaked",
-      "status": "needs_image",
-      "made_by": "Kavi",
-      "posted": {}
-    },
-    {
-      "id": "tsc-12",
-      "brand": "tsc",
-      "date": "2026-12-30",
-      "type": "product poster",
-      "title": "Color Instinct",
-      "image": "tsc/color-instinct.jpg",
-      "caption": "Colour instinct. Trust it. 🌿\nThe Color Instinct tee from our Art of Living capsule.\n\nDM us to order 📩\n\n#TraceStreetClothing #TraceStreet #StreetwearSriLanka #OversizedTee #MadeInSriLanka",
-      "status": "ready",
-      "made_by": "Kavi",
-      "posted": {}
-    },
-    {
-      "id": "tsg-06",
-      "brand": "tsg",
-      "date": "2026-12-30",
-      "type": "website showcase",
-      "title": "Booking app concept",
-      "image": "tsg/tsg-06-fitness.jpg",
-      "caption": "Free trials booked while you sleep. 🌙\nA fitness studio concept we designed, with programs, coaches and online booking that works around the clock.\n\nBuild a free concept of your website in 2 minutes 👉 tracesolutionsglobal.com\n\n#TraceSolutionsGlobal #WebDesign #SmallBusiness #WebsiteDesign #SriLankaBusiness",
-      "status": "ready",
-      "made_by": "Kavi",
-      "posted": {}
-    },
-    {
-      "id": "ba-04",
-      "brand": "ba",
-      "date": "2026-12-30",
-      "type": "product photo",
-      "title": "New Year cake orders",
-      "image": "ba/ba-04.jpg",
-      "photo_prompt": "Home-kitchen phone photo of a two-tier chocolate celebration cake with simple gold sprinkles on a cake stand, soft daylight, no text",
-      "caption": "New Year plans? Let us bring the cake. 🎉\nPre-order your celebration cake now and pick it up fresh.\n\n📲 WhatsApp 077 648 0144 to order\n📍 22/5A Shramadana Mawatha, Pagoda Road, Nugegoda\n\n#BakeAway #NugegodaBakery #SriLankaBakery #HomeBaked",
-      "status": "needs_image",
-      "made_by": "Kavi",
-      "posted": {}
-    },
-    {
-      "id": "tsc-13",
-      "brand": "tsc",
-      "date": "2027-01-01",
-      "type": "product poster",
-      "title": "Red Flag (New Year)",
-      "image": "tsc/red-flag.jpg",
-      "caption": "New year, same red flags. 🚩\nStart 2027 in the Red Flag oversized tee from our Stand Out capsule.\n\nDM us to order 📩\n\n#TraceStreetClothing #TraceStreet #StreetwearSriLanka #OversizedTee #MadeInSriLanka",
-      "status": "ready",
-      "made_by": "Scarlet Witch",
-      "posted": {}
-    },
-    {
-      "id": "tsg-07",
-      "brand": "tsg",
-      "date": "2027-01-01",
-      "type": "website showcase",
-      "title": "Social media management",
-      "image": "tsg/tsg-07-social.jpg",
-      "caption": "New year, a page that posts itself. 📅\nWe plan, design and post your Facebook and Instagram content every week, so your business stays visible while you run it.\n\nBuild a free concept of your website in 2 minutes 👉 tracesolutionsglobal.com\n\n#TraceSolutionsGlobal #WebDesign #SmallBusiness #WebsiteDesign #SriLankaBusiness",
-      "status": "needs_image",
-      "made_by": "Scarlet Witch",
-      "posted": {}
-    },
-    {
-      "id": "ba-05",
-      "brand": "ba",
-      "date": "2027-01-01",
-      "type": "product photo",
-      "title": "New Year cupcakes",
-      "image": "ba/ba-05.jpg",
-      "photo_prompt": "Home-kitchen phone photo of four red velvet cupcakes with swirls of cream cheese frosting on a white plate on a wooden table, soft morning daylight, no text",
-      "caption": "Happy New Year from Bake Away! 🎆\nStart 2027 sweet with red velvet cupcakes, piped fresh to order.\n\n📲 WhatsApp 077 648 0144 to order\n📍 22/5A Shramadana Mawatha, Pagoda Road, Nugegoda\n\n#BakeAway #NugegodaBakery #SriLankaBakery #HomeBaked",
-      "status": "needs_image",
-      "made_by": "Scarlet Witch",
-      "posted": {}
-    },
-    {
-      "id": "tsc-14",
-      "brand": "tsc",
-      "date": "2027-01-02",
-      "type": "product poster",
-      "title": "Star Girl",
-      "image": "tsc/star-girl.jpg",
-      "caption": "Main character energy for 2027. ✨\nThe Star Girl oversized tee from our Stand Out capsule: clean, simple, loud in all the right ways.\n\nDM us to order 📩\n\n#TraceStreetClothing #TraceStreet #StreetwearSriLanka #OversizedTee #MadeInSriLanka",
-      "status": "hold",
-      "made_by": "Scarlet Witch",
-      "posted": {},
-      "error": "Held by Black Panther: duplicate title. \"Star Girl\" was already posted on 15 Dec. Give it a new title (and check the design) and set status back to \"ready\" to post it."
-    },
-    {
-      "id": "tsg-08",
-      "brand": "tsg",
-      "date": "2027-01-02",
-      "type": "website showcase",
-      "title": "Google & Meta ads",
-      "image": "tsg/tsg-08-ads.jpg",
-      "caption": "Ads that send people to a page that works. 🎯\nWe set up and look after your Google and Meta ads, pointed at a website built to turn visitors into enquiries.\n\nBuild a free concept of your website in 2 minutes 👉 tracesolutionsglobal.com\n\n#TraceSolutionsGlobal #WebDesign #SmallBusiness #WebsiteDesign #SriLankaBusiness",
-      "status": "needs_image",
-      "made_by": "Scarlet Witch",
-      "posted": {}
-    },
-    {
-      "id": "ba-06",
-      "brand": "ba",
-      "date": "2027-01-02",
-      "type": "product photo",
-      "title": "Black forest gâteau slice",
-      "image": "ba/ba-06.jpg",
-      "photo_prompt": "Close-up home-kitchen phone photo of a slice of black forest gâteau with cream and cherries on a small plate, a fork beside it, warm daylight, no text",
-      "caption": "Cream, cherries and chocolate sponge. 🍒\nOur black forest gâteau, by the slice or whole cake to order.\n\n📲 WhatsApp 077 648 0144 to order\n📍 22/5A Shramadana Mawatha, Pagoda Road, Nugegoda\n\n#BakeAway #NugegodaBakery #SriLankaBakery #HomeBaked",
-      "status": "needs_image",
-      "made_by": "Scarlet Witch",
-      "posted": {}
+    "instagram": {
+     "account": "17841458645761958",
+     "active": false,
+     "note": "Needs to sign in again on Windsor.ai (password changed)"
     }
-  ],
-  "log": [
-    {
-      "when": "2026-12-13T16:30:00+05:30",
-      "who": "Maya",
-      "text": "Marketing team set up. 22 posts planned for 14–30 Dec across Trace Street Clothing, Trace Solutions Global and Bake Away."
-    },
-    {
-      "when": "2026-12-13T17:40:00+05:30",
-      "who": "Maya",
-      "text": "Weekly check: every posting day to 27 Dec is filled (Trace Street Clothing 10, Trace Solutions Global 4, Bake Away 2); the queue already runs to 30 Dec with 22 posts. Nothing new needed."
-    },
-    {
-      "when": "2026-12-13T17:40:00+05:30",
-      "who": "Kavi",
-      "text": "No images needed this week: all posts due 14–20 Dec (Trace Street Clothing posters) are ready. Bake Away photos (from 26 Dec) will be made next Sunday."
-    },
-    {
-      "when": "2026-12-13T17:40:00+05:30",
-      "who": "Ravi",
-      "text": "No Meta ad delivery in the last 7 days ($0 spend) although 20 old campaigns are switched on. Suggested checking billing and three small boosts."
-    },
-    {
-      "when": "2026-12-13T17:40:00+05:30",
-      "who": "Isuri",
-      "text": "Bake Away led with 187 Facebook impressions and 22 engagements; Trace Solutions Global and Trace Street Clothing reached almost nobody this week."
-    },
-    {
-      "when": "2026-12-13T18:48:00+05:30",
-      "who": "Nila",
-      "text": "Rest day."
-    },
-    {
-      "when": "2026-12-14T00:38:30+05:30",
-      "who": "TRACE",
-      "text": "TRACE is live: six business teammates joined the marketing team (Black Widow, Doctor Strange, Spider-Man, Iron Man, War Machine, Black Panther). Runbook: marketing/TRACE.md."
-    },
-    {
-      "when": "2026-12-14T00:49:30+05:30",
-      "who": "TRACE",
-      "text": "The team now goes by Avengers names, and the TRACE command centre is live at /trace/ for admins."
-    },
-    {
-      "when": "2026-12-14T08:16:06+05:30",
-      "who": "War Machine",
-      "text": "First health check: all 13 pages up, the next 3 days' images are in place, Supabase healthy, all TRACE and marketing jobs enabled. Trace Solutions Global Instagram needs to sign in again on Windsor.ai."
-    },
-    {
-      "when": "2026-12-14T09:24:12+05:30",
-      "who": "Doctor Strange",
-      "text": "Planned 1 new website enquiry (a salon, Business package suggested) and left a reply draft in Gmail for the owner. 2 tests and 1 sales pitch marked, no reply."
-    },
-    {
-      "when": "2026-12-14T10:55:00+05:30",
-      "who": "Black Widow",
-      "text": "Weekly leads: 15 new estate agents with no website (Nugegoda 8, Dehiwala 7) added to the lead sheet. Lead sheet now 69 (66 New)."
-    },
-    {
-      "when": "2026-12-14T17:05:00+05:30",
-      "who": "Black Widow",
-      "text": "Christmas campaign day 1 (gyms): 48 gyms with no website found in Colombo, Gampaha, Negombo and Kandy and added to the lead sheet (14 with email, 34 to call)."
-    },
-    {
-      "when": "2026-12-14T17:05:00+05:30",
-      "who": "Spider-Man",
-      "text": "Christmas campaign day 1: 14 Christmas offer emails sent to gyms (Rs. 35,000, normal Rs. 65,000). Follow-ups due 19 Dec."
-    },
-    {
-      "when": "2026-12-14T18:48:12+05:30",
-      "who": "Falcon",
-      "text": "Posted Trace Street Clothing \"Red Flag\" to Facebook (post 549538418231809_122191660730676703). No other brand due today."
-    },
-    {
-      "when": "2026-12-15T08:15:02+05:30",
-      "who": "War Machine",
-      "text": "Daily check: all 13 pages, post images, the leads database and all 9 scheduled jobs are fine. Trace Solutions Global Instagram still needs to sign in again on Windsor.ai."
-    },
-    {
-      "when": "2026-12-15T10:44:27+05:30",
-      "who": "Spider-Man",
-      "text": "Sales run: 0 drafts. No eligible lead has an email outside the Christmas campaign. No lead replies in Gmail, but the sales@ mailbox could not be checked; 2 of 14 Christmas emails bounced."
-    },
-    {
-      "when": "2026-12-15T10:50:12+05:30",
-      "who": "Black Widow",
-      "text": "Christmas campaign day 2 (bakeries & cake shops): 69 new leads without a website from Kurunegala, Galle, Matara and Nugegoda; 33 with a public email, 36 to call or WhatsApp."
-    },
-    {
-      "when": "2026-12-15T10:50:12+05:30",
-      "who": "Spider-Man",
-      "text": "Christmas campaign day 2: 15 Christmas offer emails sent to bakeries and cake shops (Rs. 35,000, normal Rs. 65,000), all delivered. Follow-ups due 20 Dec."
-    },
-    {
-      "when": "2026-12-15T18:48:09+05:30",
-      "who": "Falcon",
-      "text": "Posted Trace Street Clothing \"Star Girl\" to Facebook (post 549538418231809_122191801916676703). No other brand due today."
-    },
-    {
-      "when": "2026-12-16T08:15:03+05:30",
-      "who": "War Machine",
-      "text": "Daily check: all 13 pages, post images, the leads database and all 9 scheduled jobs are fine. Trace Solutions Global Instagram still needs to sign in again on Windsor.ai (its team posts start 23 Dec)."
-    },
-    {
-      "when": "2026-12-16T10:51:45+05:30",
-      "who": "Black Widow",
-      "text": "Christmas campaign day 3 (salons & barbers): 17 new leads without a website from Moratuwa, Maharagama and Panadura; 6 with a public email, 11 to call or WhatsApp. 120 more listings, including all of Jaffna's without a website link, were not checked because the Firecrawl credits ran out."
-    },
-    {
-      "when": "2026-12-16T10:51:45+05:30",
-      "who": "Spider-Man",
-      "text": "Christmas campaign day 3: 5 Christmas offer emails sent to salons (Rs. 35,000, normal Rs. 65,000), all delivered. Follow-ups due 21 Dec."
-    },
-    {
-      "when": "2026-12-16T11:10:30+05:30",
-      "who": "Iron Man",
-      "text": "Built a website concept for a gym in Rajagiriya, checked on phone and desktop. The pull request is waiting for review."
-    },
-    {
-      "when": "2026-12-16T18:47:48+05:30",
-      "who": "Falcon",
-      "text": "Rest day."
-    },
-    {
-      "when": "2026-12-17T08:15:21+05:30",
-      "who": "War Machine",
-      "text": "Health check: two new sign-in problems. Bake Away Instagram stopped after a password change (the 16 Dec post went to Facebook only), and Gmail needs reconnecting in Claude. Trace Solutions Global Instagram still needs sign-in. Website, images, database and all jobs are fine."
-    },
-    {
-      "when": "2026-12-17T10:49:16+05:30",
-      "who": "Black Widow",
-      "text": "Christmas campaign day 4 (tyre shops): 11 new leads without a website from Anuradhapura, Ratnapura and Kalutara; 4 with a public email, 7 to call or WhatsApp. 61 more listings, including all of Kegalle's, were not checked because the Firecrawl credits ran out."
-    },
-    {
-      "when": "2026-12-17T10:49:16+05:30",
-      "who": "Spider-Man",
-      "text": "Christmas campaign day 4: 4 Christmas offer emails sent to tyre shops (Rs. 35,000, normal Rs. 65,000), all delivered. Follow-ups due 22 Dec."
-    },
-    {
-      "when": "2026-12-17T18:50:29+05:30",
-      "who": "Falcon",
-      "text": "Posted Trace Street Clothing \"Samurai Code\" to Facebook (post 549538418231809_122192038214676703). No other brand due today."
-    },
-    {
-      "when": "2026-12-19T10:44:59+05:30",
-      "who": "Black Widow",
-      "text": "Christmas campaign day 6 (dental clinics): 23 clinics with no website found in Badulla, Batticaloa, Trincomalee and Nuwara Eliya and added to the lead sheet for calling. 7 skipped (have a website). Firecrawl credits ran out before every check was done."
-    },
-    {
-      "when": "2026-12-19T10:44:59+05:30",
-      "who": "Spider-Man",
-      "text": "Christmas campaign day 6: 0 emails sent, none of today's dental clinics shows a public business email. 23 saved for calling or WhatsApp."
-    },
-    {
-      "when": "2026-12-19T18:51:00+05:30",
-      "who": "Falcon",
-      "text": "Rest day."
-    },
-    {
-      "when": "2026-12-20T08:22:00+05:30",
-      "who": "War Machine",
-      "text": "Health check: site, demos, images and Supabase all fine. Spider-Man (18 Dec) and Doctor Strange (19 Dec) runs failed on the Claude usage limit. Bake Away Instagram, Trace Solutions Global Instagram and Gmail still need to sign in again."
-    },
-    {
-      "when": "2026-12-20T16:35:00+05:30",
-      "who": "Black Widow",
-      "text": "Christmas campaign day 7 (tuition classes): 61 listings in Kiribathgoda, Matale, Homagama and Dehiwala, 33 with no website saved to the lead sheet, 17 skipped (have a website). Firecrawl credits ran out part-way."
-    },
-    {
-      "when": "2026-12-20T16:35:00+05:30",
-      "who": "Spider-Man",
-      "text": "Christmas campaign day 7: 2 emails sent. 31 tuition leads have no public email, saved for calling or WhatsApp."
-    },
-    {
-      "when": "2026-12-20T17:45:00+05:30",
-      "who": "Captain America",
-      "text": "Fortnight 20 Dec–2 Jan planned. Added 6 posts for 1–2 Jan. Posting days in the window: Trace Street Clothing 10 (20, 21, 23, 24, 26, 27, 29, 30 Dec, 1, 2 Jan), Trace Solutions Global 8 (from 23 Dec), Bake Away 6 (from 26 Dec). Note: the 18 Dec Trace Street Clothing post (Amore Mio) never went out; Falcon has no log for that day."
-    },
-    {
-      "when": "2026-12-20T17:45:00+05:30",
-      "who": "Scarlet Witch",
-      "text": "Bake Away photos for 26 Dec (cookie box) and 27 Dec (brownies) generated and checked in Canva, but the download from Canva is blocked from the cloud runner, so both stay 'needs_image'. The owner can download pages 12–13 of 'Bake Away photo exports' into marketing/assets/ba/ as ba-01.jpg and ba-02.jpg. Everything else due by 27 Dec is ready."
-    },
-    {
-      "when": "2026-12-20T17:45:00+05:30",
-      "who": "Hawkeye",
-      "text": "No Meta ad delivery 13–19 Dec ($0 spend) even though 20 old campaigns are still switched on. Three suggestions written to the ads card."
-    },
-    {
-      "when": "2026-12-20T17:45:00+05:30",
-      "who": "Vision",
-      "text": "No numbers this week: Windsor.ai paused reads because the free plan allows 1 connected account and 4 are connected. Bake Away Instagram now also needs to sign in again (password changed)."
-    },
-    {
-      "when": "2026-12-20T18:40:00+05:30",
-      "who": "Black Panther",
-      "text": "Weekly audit 14–20 Dec: 1 post held (Trace Street Clothing 2 Jan, duplicate title 'Star Girl'). No invented reviews, prices or offers found in the other 23 upcoming posts. Ads were read-only. Gmail could not be checked (needs reconnecting). Lead sheet: 40 leads emailed by the Christmas campaign still show 'New' instead of 'Contacted'. Weekly brief written."
-    },
-    {
-      "when": "2026-12-20T18:52:00+05:30",
-      "who": "Falcon",
-      "text": "Posted Trace Street Clothing 'Plot Twist' to Facebook. Instagram accounts (Bake Away, Trace Solutions Global) still need to sign in again on Windsor.ai; no other brand was due today."
-    },
-    {
-      "when": "2026-12-21T08:16:01+05:30",
-      "who": "War Machine",
-      "text": "Health check: all 13 pages up, post images for 21–24 Dec in place, Supabase healthy, all 9 jobs enabled. Doctor Strange is running again (fixed since yesterday). Still needed: Gmail reconnect and Instagram sign-ins for Bake Away and Trace Solutions Global on Windsor.ai."
-    },
-    {
-      "when": "2026-12-21T10:45:00+05:30",
-      "who": "Black Widow",
-      "text": "Weekly research: 13 new clinic leads with no website (Maharagama 9, Kandy 4) added to the lead sheet."
-    },
-    {
-      "when": "2026-12-21T10:55:00+05:30",
-      "who": "Black Widow",
-      "text": "Christmas campaign (guest houses): Google Maps search could not run because Firecrawl is out of credits. No leads added today."
-    },
-    {
-      "when": "2026-12-21T10:55:00+05:30",
-      "who": "Spider-Man",
-      "text": "Christmas campaign: no emails sent today (no new leads to write to)."
-    },
-    {
-      "when": "2026-12-21T18:50:40+05:30",
-      "who": "Falcon",
-      "text": "Posted Trace Street Clothing 'NYC 1978 Athletics' to Facebook. Instagram accounts (Bake Away, Trace Solutions Global) still need to sign in again on Windsor.ai; no other brand was due today."
-    },
-    {
-      "when": "2026-12-22T08:22:00+05:30",
-      "who": "War Machine",
-      "text": "Daily check: all 13 pages up, 4 post images for the next 3 days in place, Supabase healthy, all 9 jobs enabled. Gmail is connected again. Still to do: sign Bake Away and Trace Solutions Global Instagram in again on Windsor.ai (TSG posts start tomorrow)."
-    },
-    {
-      "when": "2026-12-22T09:23:00+05:30",
-      "who": "Doctor Strange",
-      "text": "1 new website enquiry (real): build plan saved, Business package suggested, reply draft waiting in Gmail, owner alerted by email."
-    },
-    {
-      "when": "2026-12-22T10:50:00+05:30",
-      "who": "Spider-Man",
-      "text": "Sales run: 0 new drafts. Every lead with an email is in the Christmas campaign (skipped until 31 Dec); no follow-ups due; no lead replies found in Gmail."
-    },
-    {
-      "when": "2026-12-22T11:05:00+05:30",
-      "who": "Black Widow",
-      "text": "Christmas day 9, car rentals & tour operators (Hikkaduwa, Bentota, Dambulla, Ella): 80 found, 57 new no-website leads saved, 0 with a public email. Firecrawl credits ran out, 35 not double-checked on Google."
-    },
-    {
-      "when": "2026-12-22T11:05:00+05:30",
-      "who": "Spider-Man",
-      "text": "Christmas day 9: 0 emails sent (no lead had a public email). 57 car-rental leads saved for calling."
-    },
-    {
-      "when": "2026-12-22T18:50:00+05:30",
-      "who": "Falcon",
-      "text": "Rest day."
-    }
-  ]
+   },
+   "note": "The December daily campaign keeps posting until 25 Dec; the team takes over on 26 Dec."
+  }
+ ],
+ "queue": [
+  {
+   "id": "tsc-01",
+   "brand": "tsc",
+   "date": "2026-12-14",
+   "type": "product poster",
+   "title": "Red Flag",
+   "image": "tsc/red-flag.jpg",
+   "caption": "Red flag? Wear it proudly. 🚩\nThe Red Flag oversized tee from our Stand Out capsule. Heavyweight cotton, relaxed fit, made to be lived in.\n\nDM us to order 📩\n\n#TraceStreetClothing #TraceStreet #StreetwearSriLanka #OversizedTee #MadeInSriLanka",
+   "status": "posted",
+   "made_by": "Kavi",
+   "posted": {
+    "fb_post_id": "549538418231809_122191660730676703",
+    "at": "2026-12-14 18:48"
+   }
+  },
+  {
+   "id": "tsc-02",
+   "brand": "tsc",
+   "date": "2026-12-15",
+   "type": "product poster",
+   "title": "Star Girl",
+   "image": "tsc/star-girl.jpg",
+   "caption": "St★r girl energy only. ✨\nOur Star Girl oversized tee: clean, simple and loud in all the right ways. Stand Out capsule.\n\nDM us to order 📩\n\n#TraceStreetClothing #TraceStreet #StreetwearSriLanka #OversizedTee #MadeInSriLanka",
+   "status": "posted",
+   "made_by": "Kavi",
+   "posted": {
+    "fb_post_id": "549538418231809_122191801916676703",
+    "at": "2026-12-15 18:48"
+   }
+  },
+  {
+   "id": "tsc-03",
+   "brand": "tsc",
+   "date": "2026-12-17",
+   "type": "product poster",
+   "title": "Samurai Code",
+   "image": "tsc/samurai-code.jpg",
+   "caption": "A blade sharpened by discipline, a soul forged in honour. ⚔️\nSamurai Code from our Art of Living capsule.\n\nDM us to order 📩\n\n#TraceStreetClothing #TraceStreet #StreetwearSriLanka #OversizedTee #MadeInSriLanka",
+   "status": "posted",
+   "made_by": "Kavi",
+   "posted": {
+    "fb_post_id": "549538418231809_122192038214676703",
+    "at": "2026-12-17 18:50"
+   }
+  },
+  {
+   "id": "tsc-04",
+   "brand": "tsc",
+   "date": "2026-12-18",
+   "type": "product poster",
+   "title": "Amore Mio",
+   "image": "tsc/amore-mio.jpg",
+   "caption": "Amore Mio. Say it with your chest. ❤️\nNew from the Trace Street Clothing Stand Out capsule.\n\nDM us to order 📩\n\n#TraceStreetClothing #TraceStreet #StreetwearSriLanka #OversizedTee #MadeInSriLanka",
+   "status": "ready",
+   "made_by": "Kavi",
+   "posted": {}
+  },
+  {
+   "id": "tsc-05",
+   "brand": "tsc",
+   "date": "2026-12-20",
+   "type": "product poster",
+   "title": "Plot Twist",
+   "image": "tsc/plot-twist.jpg",
+   "caption": "Born to be a plot twist in a world of predictable stories.\nThe Plot Twist tee: layer it under a bomber or wear it loud on its own.\n\nDM us to order 📩\n\n#TraceStreetClothing #TraceStreet #StreetwearSriLanka #OversizedTee #MadeInSriLanka",
+   "status": "posted",
+   "made_by": "Kavi",
+   "posted": {
+    "fb_post_id": "549538418231809_122192363042676703",
+    "at": "2026-12-20 18:52"
+   }
+  },
+  {
+   "id": "tsc-06",
+   "brand": "tsc",
+   "date": "2026-12-21",
+   "type": "product poster",
+   "title": "NYC 1978 Athletics",
+   "image": "tsc/nyc-1978-athletics.jpg",
+   "caption": "NYC 1978 Athletics. Vintage energy, Trace Street build. 🗽\nOversized fit, heavyweight cotton.\n\nDM us to order 📩\n\n#TraceStreetClothing #TraceStreet #StreetwearSriLanka #OversizedTee #MadeInSriLanka",
+   "status": "posted",
+   "made_by": "Kavi",
+   "posted": {
+    "fb_post_id": "549538418231809_122192470292676703",
+    "at": "2026-12-21 18:50"
+   }
+  },
+  {
+   "id": "tsc-07",
+   "brand": "tsc",
+   "date": "2026-12-23",
+   "type": "product poster",
+   "title": "All We Need Is Love",
+   "image": "tsc/all-we-need-is-love.jpg",
+   "caption": "Soft season, loud statement. 💌\nAll We Need Is Love, from our Stand Out capsule.\n\nDM us to order 📩\n\n#TraceStreetClothing #TraceStreet #StreetwearSriLanka #OversizedTee #MadeInSriLanka",
+   "status": "ready",
+   "made_by": "Kavi",
+   "posted": {}
+  },
+  {
+   "id": "tsg-01",
+   "brand": "tsg",
+   "date": "2026-12-23",
+   "type": "website showcase",
+   "title": "Business websites",
+   "image": "tsg/tsg-01-websites.jpg",
+   "caption": "Your website, live in days. ⚡\nWe build clean, mobile-first websites for restaurants, clinics, salons, gyms and shops, and you can see your concept before you pay anything.\n\nBuild a free concept of your website in 2 minutes 👉 tracesolutionsglobal.com\n\n#TraceSolutionsGlobal #WebDesign #SmallBusiness #WebsiteDesign #SriLankaBusiness",
+   "status": "ready",
+   "made_by": "Kavi",
+   "posted": {}
+  },
+  {
+   "id": "tsc-08",
+   "brand": "tsc",
+   "date": "2026-12-24",
+   "type": "product poster",
+   "title": "No Filter",
+   "image": "tsc/no-filter.jpg",
+   "caption": "#NoFilter. Do your own thing, be yourself.\nThe No Filter tee from our Art of Living capsule.\n\nDM us to order 📩\n\n#TraceStreetClothing #TraceStreet #StreetwearSriLanka #OversizedTee #MadeInSriLanka",
+   "status": "ready",
+   "made_by": "Kavi",
+   "posted": {}
+  },
+  {
+   "id": "tsg-02",
+   "brand": "tsg",
+   "date": "2026-12-24",
+   "type": "website showcase",
+   "title": "Everything in one place",
+   "image": "tsg/tsg-02-services.jpg",
+   "caption": "Websites. Social media. Ads. Automations. 🧩\nOne team, one plan, one point of contact: business websites, online stores, booking apps, social media management, Google & Meta ads, lead generation, email marketing, WhatsApp chatbots and hosting.\n\nBuild a free concept of your website in 2 minutes 👉 tracesolutionsglobal.com\n\n#TraceSolutionsGlobal #WebDesign #SmallBusiness #WebsiteDesign #SriLankaBusiness",
+   "status": "ready",
+   "made_by": "Kavi",
+   "posted": {}
+  },
+  {
+   "id": "tsc-09",
+   "brand": "tsc",
+   "date": "2026-12-26",
+   "type": "product poster",
+   "title": "La Vita é Bella",
+   "image": "tsc/la-vita-e-bella.jpg",
+   "caption": "La vita é bella. Life is beautiful, dress like it. 🌹\nOversized fit, cargo pants, chunky sneakers. Weekend sorted.\n\nDM us to order 📩\n\n#TraceStreetClothing #TraceStreet #StreetwearSriLanka #OversizedTee #MadeInSriLanka",
+   "status": "ready",
+   "made_by": "Kavi",
+   "posted": {}
+  },
+  {
+   "id": "tsg-03",
+   "brand": "tsg",
+   "date": "2026-12-26",
+   "type": "website showcase",
+   "title": "Gym website concept",
+   "image": "tsg/tsg-03-gym.jpg",
+   "caption": "Members book a free visit in a tap. 💪\nA gym website concept we designed: class times, prices and a big \"Book a free visit\" button, built for phones first.\n\nBuild a free concept of your website in 2 minutes 👉 tracesolutionsglobal.com\n\n#TraceSolutionsGlobal #WebDesign #SmallBusiness #WebsiteDesign #SriLankaBusiness",
+   "status": "ready",
+   "made_by": "Kavi",
+   "posted": {}
+  },
+  {
+   "id": "ba-01",
+   "brand": "ba",
+   "date": "2026-12-26",
+   "type": "product photo",
+   "title": "Cookie box after Christmas",
+   "image": "ba/ba-01.jpg",
+   "photo_prompt": "Overhead home-kitchen phone photo of a dozen thick chocolate chip cookies in an open white paper box on a light wooden table, soft daylight, a few crumbs, no text",
+   "caption": "Still craving something sweet after Christmas? 🍪\nFresh chocolate chip cookies, baked every morning and packed in our Bake Away bags.\n\n📲 WhatsApp 077 648 0144 to order\n📍 22/5A Shramadana Mawatha, Pagoda Road, Nugegoda\n\n#BakeAway #NugegodaBakery #SriLankaBakery #HomeBaked",
+   "status": "needs_image",
+   "made_by": "Kavi",
+   "posted": {},
+   "error": "Photo made in Canva (design 'Bake Away photo exports', pages 12–13) but the cloud runner can't download Canva exports, so it is not in the repo yet."
+  },
+  {
+   "id": "tsc-10",
+   "brand": "tsc",
+   "date": "2026-12-27",
+   "type": "product poster",
+   "title": "More Spaghetti",
+   "image": "tsc/more-spaghetti.jpg",
+   "caption": "More spaghetti, less upsetti. 🍝\nComfort food energy, streetwear fit.\n\nDM us to order 📩\n\n#TraceStreetClothing #TraceStreet #StreetwearSriLanka #OversizedTee #MadeInSriLanka",
+   "status": "ready",
+   "made_by": "Kavi",
+   "posted": {}
+  },
+  {
+   "id": "tsg-04",
+   "brand": "tsg",
+   "date": "2026-12-27",
+   "type": "website showcase",
+   "title": "Online store concept",
+   "image": "tsg/tsg-04-grocery.jpg",
+   "caption": "Your shop, open 24 hours a day. 🛒\nA grocery store concept we designed, with deals, delivery slots and rewards. Online stores with secure checkout, built for Sri Lanka and beyond.\n\nBuild a free concept of your website in 2 minutes 👉 tracesolutionsglobal.com\n\n#TraceSolutionsGlobal #WebDesign #SmallBusiness #WebsiteDesign #SriLankaBusiness",
+   "status": "ready",
+   "made_by": "Kavi",
+   "posted": {}
+  },
+  {
+   "id": "ba-02",
+   "brand": "ba",
+   "date": "2026-12-27",
+   "type": "product photo",
+   "title": "Brownie squares",
+   "image": "ba/ba-02.jpg",
+   "photo_prompt": "Close-up home-kitchen phone photo of fudgy chocolate brownie squares with crackly tops stacked on baking paper, warm daylight, no text",
+   "caption": "Fudgy, crackly-topped brownies, cut fresh today. 🍫\nPerfect with tea, perfect for sharing (or not).\n\n📲 WhatsApp 077 648 0144 to order\n📍 22/5A Shramadana Mawatha, Pagoda Road, Nugegoda\n\n#BakeAway #NugegodaBakery #SriLankaBakery #HomeBaked",
+   "status": "needs_image",
+   "made_by": "Kavi",
+   "posted": {},
+   "error": "Photo made in Canva (design 'Bake Away photo exports', pages 12–13) but the cloud runner can't download Canva exports, so it is not in the repo yet."
+  },
+  {
+   "id": "tsc-11",
+   "brand": "tsc",
+   "date": "2026-12-29",
+   "type": "product poster",
+   "title": "Love",
+   "image": "tsc/love.jpg",
+   "caption": "Love, loud and clear. ❤️\nThe Love tee from our Stand Out capsule. Heavyweight cotton, oversized cut.\n\nDM us to order 📩\n\n#TraceStreetClothing #TraceStreet #StreetwearSriLanka #OversizedTee #MadeInSriLanka",
+   "status": "ready",
+   "made_by": "Kavi",
+   "posted": {}
+  },
+  {
+   "id": "tsg-05",
+   "brand": "tsg",
+   "date": "2026-12-29",
+   "type": "website showcase",
+   "title": "Restaurant website concept",
+   "image": "tsg/tsg-05-restaurant.jpg",
+   "caption": "Bookings and orders straight to WhatsApp. 🍽️\nA restaurant concept we designed: menu, gallery and one-tap WhatsApp reservations.\n\nBuild a free concept of your website in 2 minutes 👉 tracesolutionsglobal.com\n\n#TraceSolutionsGlobal #WebDesign #SmallBusiness #WebsiteDesign #SriLankaBusiness",
+   "status": "ready",
+   "made_by": "Kavi",
+   "posted": {}
+  },
+  {
+   "id": "ba-03",
+   "brand": "ba",
+   "date": "2026-12-29",
+   "type": "product photo",
+   "title": "Cupcake half-dozen",
+   "image": "ba/ba-03.jpg",
+   "photo_prompt": "Home-kitchen phone photo of six assorted frosted cupcakes in a white box, natural window light, slightly angled, no text",
+   "caption": "A box of six, every one different. 🧁\nRed velvet, chocolate, vanilla and more, piped fresh to order.\n\n📲 WhatsApp 077 648 0144 to order\n📍 22/5A Shramadana Mawatha, Pagoda Road, Nugegoda\n\n#BakeAway #NugegodaBakery #SriLankaBakery #HomeBaked",
+   "status": "needs_image",
+   "made_by": "Kavi",
+   "posted": {}
+  },
+  {
+   "id": "tsc-12",
+   "brand": "tsc",
+   "date": "2026-12-30",
+   "type": "product poster",
+   "title": "Color Instinct",
+   "image": "tsc/color-instinct.jpg",
+   "caption": "Colour instinct. Trust it. 🌿\nThe Color Instinct tee from our Art of Living capsule.\n\nDM us to order 📩\n\n#TraceStreetClothing #TraceStreet #StreetwearSriLanka #OversizedTee #MadeInSriLanka",
+   "status": "ready",
+   "made_by": "Kavi",
+   "posted": {}
+  },
+  {
+   "id": "tsg-06",
+   "brand": "tsg",
+   "date": "2026-12-30",
+   "type": "website showcase",
+   "title": "Booking app concept",
+   "image": "tsg/tsg-06-fitness.jpg",
+   "caption": "Free trials booked while you sleep. 🌙\nA fitness studio concept we designed, with programs, coaches and online booking that works around the clock.\n\nBuild a free concept of your website in 2 minutes 👉 tracesolutionsglobal.com\n\n#TraceSolutionsGlobal #WebDesign #SmallBusiness #WebsiteDesign #SriLankaBusiness",
+   "status": "ready",
+   "made_by": "Kavi",
+   "posted": {}
+  },
+  {
+   "id": "ba-04",
+   "brand": "ba",
+   "date": "2026-12-30",
+   "type": "product photo",
+   "title": "New Year cake orders",
+   "image": "ba/ba-04.jpg",
+   "photo_prompt": "Home-kitchen phone photo of a two-tier chocolate celebration cake with simple gold sprinkles on a cake stand, soft daylight, no text",
+   "caption": "New Year plans? Let us bring the cake. 🎉\nPre-order your celebration cake now and pick it up fresh.\n\n📲 WhatsApp 077 648 0144 to order\n📍 22/5A Shramadana Mawatha, Pagoda Road, Nugegoda\n\n#BakeAway #NugegodaBakery #SriLankaBakery #HomeBaked",
+   "status": "needs_image",
+   "made_by": "Kavi",
+   "posted": {}
+  },
+  {
+   "id": "tsc-13",
+   "brand": "tsc",
+   "date": "2027-01-01",
+   "type": "product poster",
+   "title": "Red Flag (New Year)",
+   "image": "tsc/red-flag.jpg",
+   "caption": "New year, same red flags. 🚩\nStart 2027 in the Red Flag oversized tee from our Stand Out capsule.\n\nDM us to order 📩\n\n#TraceStreetClothing #TraceStreet #StreetwearSriLanka #OversizedTee #MadeInSriLanka",
+   "status": "ready",
+   "made_by": "Scarlet Witch",
+   "posted": {}
+  },
+  {
+   "id": "tsg-07",
+   "brand": "tsg",
+   "date": "2027-01-01",
+   "type": "website showcase",
+   "title": "Social media management",
+   "image": "tsg/tsg-07-social.jpg",
+   "caption": "New year, a page that posts itself. 📅\nWe plan, design and post your Facebook and Instagram content every week, so your business stays visible while you run it.\n\nBuild a free concept of your website in 2 minutes 👉 tracesolutionsglobal.com\n\n#TraceSolutionsGlobal #WebDesign #SmallBusiness #WebsiteDesign #SriLankaBusiness",
+   "status": "ready",
+   "made_by": "Scarlet Witch",
+   "posted": {}
+  },
+  {
+   "id": "ba-05",
+   "brand": "ba",
+   "date": "2027-01-01",
+   "type": "product photo",
+   "title": "New Year cupcakes",
+   "image": "ba/ba-05.jpg",
+   "photo_prompt": "Home-kitchen phone photo of four red velvet cupcakes with swirls of cream cheese frosting on a white plate on a wooden table, soft morning daylight, no text",
+   "caption": "Happy New Year from Bake Away! 🎆\nStart 2027 sweet with red velvet cupcakes, piped fresh to order.\n\n📲 WhatsApp 077 648 0144 to order\n📍 22/5A Shramadana Mawatha, Pagoda Road, Nugegoda\n\n#BakeAway #NugegodaBakery #SriLankaBakery #HomeBaked",
+   "status": "needs_image",
+   "made_by": "Scarlet Witch",
+   "posted": {}
+  },
+  {
+   "id": "tsc-14",
+   "brand": "tsc",
+   "date": "2027-01-02",
+   "type": "product poster",
+   "title": "Star Girl",
+   "image": "tsc/star-girl.jpg",
+   "caption": "Main character energy for 2027. ✨\nThe Star Girl oversized tee from our Stand Out capsule: clean, simple, loud in all the right ways.\n\nDM us to order 📩\n\n#TraceStreetClothing #TraceStreet #StreetwearSriLanka #OversizedTee #MadeInSriLanka",
+   "status": "hold",
+   "made_by": "Scarlet Witch",
+   "posted": {},
+   "error": "Held by Black Panther: duplicate title. \"Star Girl\" was already posted on 15 Dec. Give it a new title (and check the design) and set status back to \"ready\" to post it."
+  },
+  {
+   "id": "tsg-08",
+   "brand": "tsg",
+   "date": "2027-01-02",
+   "type": "website showcase",
+   "title": "Google & Meta ads",
+   "image": "tsg/tsg-08-ads.jpg",
+   "caption": "Ads that send people to a page that works. 🎯\nWe set up and look after your Google and Meta ads, pointed at a website built to turn visitors into enquiries.\n\nBuild a free concept of your website in 2 minutes 👉 tracesolutionsglobal.com\n\n#TraceSolutionsGlobal #WebDesign #SmallBusiness #WebsiteDesign #SriLankaBusiness",
+   "status": "ready",
+   "made_by": "Scarlet Witch",
+   "posted": {}
+  },
+  {
+   "id": "ba-06",
+   "brand": "ba",
+   "date": "2027-01-02",
+   "type": "product photo",
+   "title": "Black forest gâteau slice",
+   "image": "ba/ba-06.jpg",
+   "photo_prompt": "Close-up home-kitchen phone photo of a slice of black forest gâteau with cream and cherries on a small plate, a fork beside it, warm daylight, no text",
+   "caption": "Cream, cherries and chocolate sponge. 🍒\nOur black forest gâteau, by the slice or whole cake to order.\n\n📲 WhatsApp 077 648 0144 to order\n📍 22/5A Shramadana Mawatha, Pagoda Road, Nugegoda\n\n#BakeAway #NugegodaBakery #SriLankaBakery #HomeBaked",
+   "status": "needs_image",
+   "made_by": "Scarlet Witch",
+   "posted": {}
+  }
+ ],
+ "log": [
+  {
+   "when": "2026-12-13T16:30:00+05:30",
+   "who": "Maya",
+   "text": "Marketing team set up. 22 posts planned for 14–30 Dec across Trace Street Clothing, Trace Solutions Global and Bake Away."
+  },
+  {
+   "when": "2026-12-13T17:40:00+05:30",
+   "who": "Maya",
+   "text": "Weekly check: every posting day to 27 Dec is filled (Trace Street Clothing 10, Trace Solutions Global 4, Bake Away 2); the queue already runs to 30 Dec with 22 posts. Nothing new needed."
+  },
+  {
+   "when": "2026-12-13T17:40:00+05:30",
+   "who": "Kavi",
+   "text": "No images needed this week: all posts due 14–20 Dec (Trace Street Clothing posters) are ready. Bake Away photos (from 26 Dec) will be made next Sunday."
+  },
+  {
+   "when": "2026-12-13T17:40:00+05:30",
+   "who": "Ravi",
+   "text": "No Meta ad delivery in the last 7 days ($0 spend) although 20 old campaigns are switched on. Suggested checking billing and three small boosts."
+  },
+  {
+   "when": "2026-12-13T17:40:00+05:30",
+   "who": "Isuri",
+   "text": "Bake Away led with 187 Facebook impressions and 22 engagements; Trace Solutions Global and Trace Street Clothing reached almost nobody this week."
+  },
+  {
+   "when": "2026-12-13T18:48:00+05:30",
+   "who": "Nila",
+   "text": "Rest day."
+  },
+  {
+   "when": "2026-12-14T00:38:30+05:30",
+   "who": "TRACE",
+   "text": "TRACE is live: six business teammates joined the marketing team (Black Widow, Doctor Strange, Spider-Man, Iron Man, War Machine, Black Panther). Runbook: marketing/TRACE.md."
+  },
+  {
+   "when": "2026-12-14T00:49:30+05:30",
+   "who": "TRACE",
+   "text": "The team now goes by Avengers names, and the TRACE command centre is live at /trace/ for admins."
+  },
+  {
+   "when": "2026-12-14T08:16:06+05:30",
+   "who": "War Machine",
+   "text": "First health check: all 13 pages up, the next 3 days' images are in place, Supabase healthy, all TRACE and marketing jobs enabled. Trace Solutions Global Instagram needs to sign in again on Windsor.ai."
+  },
+  {
+   "when": "2026-12-14T09:24:12+05:30",
+   "who": "Doctor Strange",
+   "text": "Planned 1 new website enquiry (a salon, Business package suggested) and left a reply draft in Gmail for the owner. 2 tests and 1 sales pitch marked, no reply."
+  },
+  {
+   "when": "2026-12-14T10:55:00+05:30",
+   "who": "Black Widow",
+   "text": "Weekly leads: 15 new estate agents with no website (Nugegoda 8, Dehiwala 7) added to the lead sheet. Lead sheet now 69 (66 New)."
+  },
+  {
+   "when": "2026-12-14T17:05:00+05:30",
+   "who": "Black Widow",
+   "text": "Christmas campaign day 1 (gyms): 48 gyms with no website found in Colombo, Gampaha, Negombo and Kandy and added to the lead sheet (14 with email, 34 to call)."
+  },
+  {
+   "when": "2026-12-14T17:05:00+05:30",
+   "who": "Spider-Man",
+   "text": "Christmas campaign day 1: 14 Christmas offer emails sent to gyms (Rs. 35,000, normal Rs. 65,000). Follow-ups due 19 Dec."
+  },
+  {
+   "when": "2026-12-14T18:48:12+05:30",
+   "who": "Falcon",
+   "text": "Posted Trace Street Clothing \"Red Flag\" to Facebook (post 549538418231809_122191660730676703). No other brand due today."
+  },
+  {
+   "when": "2026-12-15T08:15:02+05:30",
+   "who": "War Machine",
+   "text": "Daily check: all 13 pages, post images, the leads database and all 9 scheduled jobs are fine. Trace Solutions Global Instagram still needs to sign in again on Windsor.ai."
+  },
+  {
+   "when": "2026-12-15T10:44:27+05:30",
+   "who": "Spider-Man",
+   "text": "Sales run: 0 drafts. No eligible lead has an email outside the Christmas campaign. No lead replies in Gmail, but the sales@ mailbox could not be checked; 2 of 14 Christmas emails bounced."
+  },
+  {
+   "when": "2026-12-15T10:50:12+05:30",
+   "who": "Black Widow",
+   "text": "Christmas campaign day 2 (bakeries & cake shops): 69 new leads without a website from Kurunegala, Galle, Matara and Nugegoda; 33 with a public email, 36 to call or WhatsApp."
+  },
+  {
+   "when": "2026-12-15T10:50:12+05:30",
+   "who": "Spider-Man",
+   "text": "Christmas campaign day 2: 15 Christmas offer emails sent to bakeries and cake shops (Rs. 35,000, normal Rs. 65,000), all delivered. Follow-ups due 20 Dec."
+  },
+  {
+   "when": "2026-12-15T18:48:09+05:30",
+   "who": "Falcon",
+   "text": "Posted Trace Street Clothing \"Star Girl\" to Facebook (post 549538418231809_122191801916676703). No other brand due today."
+  },
+  {
+   "when": "2026-12-16T08:15:03+05:30",
+   "who": "War Machine",
+   "text": "Daily check: all 13 pages, post images, the leads database and all 9 scheduled jobs are fine. Trace Solutions Global Instagram still needs to sign in again on Windsor.ai (its team posts start 23 Dec)."
+  },
+  {
+   "when": "2026-12-16T10:51:45+05:30",
+   "who": "Black Widow",
+   "text": "Christmas campaign day 3 (salons & barbers): 17 new leads without a website from Moratuwa, Maharagama and Panadura; 6 with a public email, 11 to call or WhatsApp. 120 more listings, including all of Jaffna's without a website link, were not checked because the Firecrawl credits ran out."
+  },
+  {
+   "when": "2026-12-16T10:51:45+05:30",
+   "who": "Spider-Man",
+   "text": "Christmas campaign day 3: 5 Christmas offer emails sent to salons (Rs. 35,000, normal Rs. 65,000), all delivered. Follow-ups due 21 Dec."
+  },
+  {
+   "when": "2026-12-16T11:10:30+05:30",
+   "who": "Iron Man",
+   "text": "Built a website concept for a gym in Rajagiriya, checked on phone and desktop. The pull request is waiting for review."
+  },
+  {
+   "when": "2026-12-16T18:47:48+05:30",
+   "who": "Falcon",
+   "text": "Rest day."
+  },
+  {
+   "when": "2026-12-17T08:15:21+05:30",
+   "who": "War Machine",
+   "text": "Health check: two new sign-in problems. Bake Away Instagram stopped after a password change (the 16 Dec post went to Facebook only), and Gmail needs reconnecting in Claude. Trace Solutions Global Instagram still needs sign-in. Website, images, database and all jobs are fine."
+  },
+  {
+   "when": "2026-12-17T10:49:16+05:30",
+   "who": "Black Widow",
+   "text": "Christmas campaign day 4 (tyre shops): 11 new leads without a website from Anuradhapura, Ratnapura and Kalutara; 4 with a public email, 7 to call or WhatsApp. 61 more listings, including all of Kegalle's, were not checked because the Firecrawl credits ran out."
+  },
+  {
+   "when": "2026-12-17T10:49:16+05:30",
+   "who": "Spider-Man",
+   "text": "Christmas campaign day 4: 4 Christmas offer emails sent to tyre shops (Rs. 35,000, normal Rs. 65,000), all delivered. Follow-ups due 22 Dec."
+  },
+  {
+   "when": "2026-12-17T18:50:29+05:30",
+   "who": "Falcon",
+   "text": "Posted Trace Street Clothing \"Samurai Code\" to Facebook (post 549538418231809_122192038214676703). No other brand due today."
+  },
+  {
+   "when": "2026-12-19T10:44:59+05:30",
+   "who": "Black Widow",
+   "text": "Christmas campaign day 6 (dental clinics): 23 clinics with no website found in Badulla, Batticaloa, Trincomalee and Nuwara Eliya and added to the lead sheet for calling. 7 skipped (have a website). Firecrawl credits ran out before every check was done."
+  },
+  {
+   "when": "2026-12-19T10:44:59+05:30",
+   "who": "Spider-Man",
+   "text": "Christmas campaign day 6: 0 emails sent, none of today's dental clinics shows a public business email. 23 saved for calling or WhatsApp."
+  },
+  {
+   "when": "2026-12-19T18:51:00+05:30",
+   "who": "Falcon",
+   "text": "Rest day."
+  },
+  {
+   "when": "2026-12-20T08:22:00+05:30",
+   "who": "War Machine",
+   "text": "Health check: site, demos, images and Supabase all fine. Spider-Man (18 Dec) and Doctor Strange (19 Dec) runs failed on the Claude usage limit. Bake Away Instagram, Trace Solutions Global Instagram and Gmail still need to sign in again."
+  },
+  {
+   "when": "2026-12-20T16:35:00+05:30",
+   "who": "Black Widow",
+   "text": "Christmas campaign day 7 (tuition classes): 61 listings in Kiribathgoda, Matale, Homagama and Dehiwala, 33 with no website saved to the lead sheet, 17 skipped (have a website). Firecrawl credits ran out part-way."
+  },
+  {
+   "when": "2026-12-20T16:35:00+05:30",
+   "who": "Spider-Man",
+   "text": "Christmas campaign day 7: 2 emails sent. 31 tuition leads have no public email, saved for calling or WhatsApp."
+  },
+  {
+   "when": "2026-12-20T17:45:00+05:30",
+   "who": "Captain America",
+   "text": "Fortnight 20 Dec–2 Jan planned. Added 6 posts for 1–2 Jan. Posting days in the window: Trace Street Clothing 10 (20, 21, 23, 24, 26, 27, 29, 30 Dec, 1, 2 Jan), Trace Solutions Global 8 (from 23 Dec), Bake Away 6 (from 26 Dec). Note: the 18 Dec Trace Street Clothing post (Amore Mio) never went out; Falcon has no log for that day."
+  },
+  {
+   "when": "2026-12-20T17:45:00+05:30",
+   "who": "Scarlet Witch",
+   "text": "Bake Away photos for 26 Dec (cookie box) and 27 Dec (brownies) generated and checked in Canva, but the download from Canva is blocked from the cloud runner, so both stay 'needs_image'. The owner can download pages 12–13 of 'Bake Away photo exports' into marketing/assets/ba/ as ba-01.jpg and ba-02.jpg. Everything else due by 27 Dec is ready."
+  },
+  {
+   "when": "2026-12-20T17:45:00+05:30",
+   "who": "Hawkeye",
+   "text": "No Meta ad delivery 13–19 Dec ($0 spend) even though 20 old campaigns are still switched on. Three suggestions written to the ads card."
+  },
+  {
+   "when": "2026-12-20T17:45:00+05:30",
+   "who": "Vision",
+   "text": "No numbers this week: Windsor.ai paused reads because the free plan allows 1 connected account and 4 are connected. Bake Away Instagram now also needs to sign in again (password changed)."
+  },
+  {
+   "when": "2026-12-20T18:40:00+05:30",
+   "who": "Black Panther",
+   "text": "Weekly audit 14–20 Dec: 1 post held (Trace Street Clothing 2 Jan, duplicate title 'Star Girl'). No invented reviews, prices or offers found in the other 23 upcoming posts. Ads were read-only. Gmail could not be checked (needs reconnecting). Lead sheet: 40 leads emailed by the Christmas campaign still show 'New' instead of 'Contacted'. Weekly brief written."
+  },
+  {
+   "when": "2026-12-20T18:52:00+05:30",
+   "who": "Falcon",
+   "text": "Posted Trace Street Clothing 'Plot Twist' to Facebook. Instagram accounts (Bake Away, Trace Solutions Global) still need to sign in again on Windsor.ai; no other brand was due today."
+  },
+  {
+   "when": "2026-12-21T08:16:01+05:30",
+   "who": "War Machine",
+   "text": "Health check: all 13 pages up, post images for 21–24 Dec in place, Supabase healthy, all 9 jobs enabled. Doctor Strange is running again (fixed since yesterday). Still needed: Gmail reconnect and Instagram sign-ins for Bake Away and Trace Solutions Global on Windsor.ai."
+  },
+  {
+   "when": "2026-12-21T10:45:00+05:30",
+   "who": "Black Widow",
+   "text": "Weekly research: 13 new clinic leads with no website (Maharagama 9, Kandy 4) added to the lead sheet."
+  },
+  {
+   "when": "2026-12-21T10:55:00+05:30",
+   "who": "Black Widow",
+   "text": "Christmas campaign (guest houses): Google Maps search could not run because Firecrawl is out of credits. No leads added today."
+  },
+  {
+   "when": "2026-12-21T10:55:00+05:30",
+   "who": "Spider-Man",
+   "text": "Christmas campaign: no emails sent today (no new leads to write to)."
+  },
+  {
+   "when": "2026-12-21T18:50:40+05:30",
+   "who": "Falcon",
+   "text": "Posted Trace Street Clothing 'NYC 1978 Athletics' to Facebook. Instagram accounts (Bake Away, Trace Solutions Global) still need to sign in again on Windsor.ai; no other brand was due today."
+  },
+  {
+   "when": "2026-12-22T08:22:00+05:30",
+   "who": "War Machine",
+   "text": "Daily check: all 13 pages up, 4 post images for the next 3 days in place, Supabase healthy, all 9 jobs enabled. Gmail is connected again. Still to do: sign Bake Away and Trace Solutions Global Instagram in again on Windsor.ai (TSG posts start tomorrow)."
+  },
+  {
+   "when": "2026-12-22T09:23:00+05:30",
+   "who": "Doctor Strange",
+   "text": "1 new website enquiry (real): build plan saved, Business package suggested, reply draft waiting in Gmail, owner alerted by email."
+  },
+  {
+   "when": "2026-12-22T10:50:00+05:30",
+   "who": "Spider-Man",
+   "text": "Sales run: 0 new drafts. Every lead with an email is in the Christmas campaign (skipped until 31 Dec); no follow-ups due; no lead replies found in Gmail."
+  },
+  {
+   "when": "2026-12-22T11:05:00+05:30",
+   "who": "Black Widow",
+   "text": "Christmas day 9, car rentals & tour operators (Hikkaduwa, Bentota, Dambulla, Ella): 80 found, 57 new no-website leads saved, 0 with a public email. Firecrawl credits ran out, 35 not double-checked on Google."
+  },
+  {
+   "when": "2026-12-22T11:05:00+05:30",
+   "who": "Spider-Man",
+   "text": "Christmas day 9: 0 emails sent (no lead had a public email). 57 car-rental leads saved for calling."
+  },
+  {
+   "when": "2026-12-22T18:50:00+05:30",
+   "who": "Falcon",
+   "text": "Rest day."
+  },
+  {
+   "at": "2026-12-22 19:50",
+   "who": "Scarlet Witch",
+   "text": "TSG Instagram is connected again, so TSG posts now go to Facebook and Instagram from 23 Dec. Made the last 2 TSG images (social media, ads)."
+  }
+ ]
 }
