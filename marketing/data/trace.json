@@ -33,8 +33,8 @@
       "summary": "First website concept built: a gym in Rajagiriya. The pull request is open and waiting for review. No earlier concepts had been merged, so no leads were moved to Demo ready."
     },
     "oshan": {
-      "last_run": "2026-12-21T08:16:01+05:30",
-      "summary": "All 13 pages up, next 3 days' 5 post images in place, Supabase healthy, all 9 jobs enabled. Doctor Strange and Black Panther ran fine on 20 Dec. Spider-Man's last run (18 Dec) is still the failed one; it runs again 22 Dec. Still waiting on 3 sign-ins: Bake Away Instagram, Trace Solutions Global Instagram and Gmail."
+      "last_run": "2026-12-22T08:22:00+05:30",
+      "summary": "All 13 pages up, next 3 days' 4 post images in place, Supabase healthy, all 9 jobs enabled. Gmail is connected again (new since yesterday). Spider-Man's last run (18 Dec) is still the failed one; it runs again today at 10:43. Still waiting on 2 sign-ins: Bake Away Instagram and Trace Solutions Global Instagram (its posts start tomorrow)."
     },
     "gaya": {
       "last_run": "2026-12-20T18:40:00+05:30",
@@ -42,13 +42,13 @@
     }
   },
   "ops": {
-    "checked": "2026-12-21T08:16:01+05:30",
+    "checked": "2026-12-22T08:22:00+05:30",
     "ok": false,
     "problems": [
-      "Spider-Man's last run (18 Dec) failed on the Claude usage limit, so no sales drafts were written. It runs again tomorrow, Tue 22 Dec, at 10:43.",
+      "Spider-Man's last run (18 Dec) failed on the Claude usage limit, so no sales drafts were written. It runs again today, Tue 22 Dec, at 10:43.",
       "Bake Away Instagram (bake_away_sl) still needs to sign in again on Windsor.ai (password changed). Bake Away posts go to Facebook only until then.",
-      "Trace Solutions Global Instagram still needs to sign in again on Windsor.ai. Its team posts start 23 Dec (Facebook will still go out).",
-      "Gmail still needs to be reconnected in Claude. Until then Doctor Strange cannot send enquiry alerts or write reply drafts, and Spider-Man cannot write sales drafts.",
+      "Trace Solutions Global Instagram still needs to sign in again on Windsor.ai. Its team posts start tomorrow, 23 Dec, so that post will go to Facebook only unless it is reconnected today.",
+      "Yesterday's Christmas outreach found no leads because Firecrawl's Google Maps search said it was out of credits. Firecrawl page checks worked this morning; today's run at 10:37 will show if the maps search works again.",
       "Vision reported on 20 Dec that Windsor.ai paused data reads because the free plan allows 1 connected account and 4 are connected, so there were no insights numbers this week."
     ],
     "pages": [
@@ -170,7 +170,7 @@
       {
         "name": "Gmail (enquiry alerts and drafts)",
         "channel": "Gmail",
-        "status": "needs sign-in"
+        "status": "connected"
       }
     ],
     "jobs": [
@@ -178,7 +178,7 @@
         "name": "Falcon daily posting (7 PM)",
         "enabled": true,
         "last_status": "succeeded",
-        "last_run": "2026-12-20T18:49:48+05:30"
+        "last_run": "2026-12-21T18:49:59+05:30"
       },
       {
         "name": "Marketing team Sundays (Captain America, Scarlet Witch, Hawkeye, Vision)",
@@ -190,25 +190,25 @@
         "name": "War Machine daily health check",
         "enabled": true,
         "last_status": "running",
-        "last_run": "2026-12-21T08:14:03+05:30"
+        "last_run": "2026-12-22T08:13:58+05:30"
       },
       {
         "name": "Doctor Strange new enquiries",
         "enabled": true,
         "last_status": "succeeded",
-        "last_run": "2026-12-20T09:23:30+05:30"
+        "last_run": "2026-12-21T09:23:32+05:30"
       },
       {
         "name": "Black Widow weekly leads",
         "enabled": true,
         "last_status": "succeeded",
-        "last_run": "2026-12-14T10:19:16+05:30"
+        "last_run": "2026-12-21T10:19:57+05:30"
       },
       {
         "name": "Christmas outreach (Black Widow + Spider-Man)",
         "enabled": true,
         "last_status": "succeeded",
-        "last_run": "2026-12-20T10:39:55+05:30"
+        "last_run": "2026-12-21T10:39:56+05:30"
       },
       {
         "name": "Spider-Man sales drafts",
