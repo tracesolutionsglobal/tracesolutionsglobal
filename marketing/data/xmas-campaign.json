@@ -216,6 +216,22 @@
    "emailed": 2,
    "skipped_have_website": 17,
    "not_checked": 4
+  },
+  {
+   "date": "2026-12-22",
+   "niche": "Car rentals & tour operators",
+   "cities": [
+    "Hikkaduwa",
+    "Bentota",
+    "Dambulla",
+    "Ella"
+   ],
+   "found": 80,
+   "no_website": 57,
+   "with_email": 0,
+   "emailed": 0,
+   "skipped_have_website": 21,
+   "not_checked": 35
   }
  ],
  "price_html": "<p style=\"font-size:18px;margin:16px 0\">Our normal price: <s style=\"color:#888\">Rs. 65,000</s><br><b style=\"font-size:24px;color:#158A49\">Christmas price: Rs. 35,000</b></p>",
