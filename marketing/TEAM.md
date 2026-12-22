@@ -46,6 +46,7 @@ if a brand's Instagram becomes active, set `brands[].channels.instagram.active =
    log line exists for today, commit, push, stop.
 2. For each queue item with `date == today`:
    - `status == "posted"` → skip. `status == "hold"` → skip (Black Panther the Guardian held it; see its `error`).
+   - Item with a `slot` (TSG twice-daily posts) → skip: the "TSG twice daily" task posts those.
    - `status == "needs_image"` → ask Scarlet Witch first (section below). If still no image → `status: "skipped"`,
      `error: "No image"`, continue.
    - `status == "ready"` → confirm the image URL returns HTTP 200 (curl -I). For each active channel of its brand
@@ -63,6 +64,14 @@ if a brand's Instagram becomes active, set `brands[].channels.instagram.active =
      `status: "failed"` only if nothing was posted.
 3. Add one log line (who: Falcon) summarising what went out, set `plan.updated`, commit
    ("Marketing: Falcon posts <date>") and push to `main`.
+
+## Falcon: TSG twice daily (owner's request, 22 Dec 2026)
+
+Trace Solutions Global posts EVERY day (no rest days), twice: `slot: "morning"` at about 9:47 and `slot: "evening"`
+at about 16:47 Colombo, on every active TSG channel (Facebook and Instagram). The "TSG twice daily" scheduled task
+runs at both times: it posts the TSG item with `date == today` and the slot for that run (morning before 13:00,
+evening after), exactly as Falcon step 2 describes. Only `status: "ready"` items go out; `hold` means the owner
+has not approved it yet: skip it and do not post anything in its place.
 
 ## Scarlet Witch: making content
 
@@ -94,6 +103,12 @@ if a brand's Instagram becomes active, set `brands[].channels.instagram.active =
 2. Let Scarlet Witch make the images for items due in the next 7 days.
 3. Keep the queue tidy: leave posted items in place (the dashboard shows history).
 4. Add a log line (who: Captain America) summarising the fortnight.
+5. **TSG is different** (owner's request, 22 Dec 2026): plan TWO TSG items for EVERY day of the next 7 days (no rest
+   days), one `slot: "morning"` and one `slot: "evening"`. Every new TSG item starts as `status: "hold"`,
+   `error: "Waiting for the owner to approve"`, and needs its image made now. Then email the owner
+   (Gmail send_message to azaamdilshan@gmail.com only) "For your approval: N Trace Solutions Global posts": a numbered
+   list with date, slot, title, inline picture and caption (at most 9 pictures per email; send more emails if
+   needed). Never post a TSG item the owner has not approved; when he approves in chat, set them `ready`.
 
 ## Hawkeye: ads (read-only)
 
