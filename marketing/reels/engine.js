@@ -6,7 +6,7 @@ const cl=(x,a=0,b=1)=>Math.max(a,Math.min(b,x));
 const io=x=>{x=cl(x);return x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2};
 const oc=x=>{x=cl(x);return 1-Math.pow(1-x,3)};
 const oq=x=>{x=cl(x);return 1-Math.pow(1-x,5)};
-const back=x=>{x=cl(x);const c1=1.7,c3=c1+1;return 1+c3*Math.pow(x-1,3)+c1*Math.pow(x-1,2)};
+const back=x=>{x=cl(x);const c1=1.15,c3=c1+1;return 1+c3*Math.pow(x-1,3)+c1*Math.pow(x-1,2)};
 const pr=(t,t0,d=.4)=>cl((t-t0)/d);
 const lerp=(a,b,k)=>a+(b-a)*k;
 function rr(x,y,w,h,r){X.beginPath();X.roundRect(x,y,w,h,r)}
@@ -28,7 +28,7 @@ function card(x,y,w,h,a=1,r=22,fill=P.card,stroke=P.line){A(a,()=>{X.fillStyle=f
 function txt(s,x,y,size=26,col=P.paper,w=500,align='left'){X.font=F(w,size);X.fillStyle=col;X.textAlign=align;X.textBaseline='middle';X.fillText(s,x,y);X.textAlign='left'}
 function searchBar(x,y,w,q,lt,t0=0,typeDur=1.0,a=1){A(a,()=>{X.fillStyle=P.card;rr(x,y,w,86,43);X.fill();X.strokeStyle=P.g;X.lineWidth=3;X.stroke();
  X.strokeStyle=P.g;X.lineWidth=5;X.lineCap='round';X.beginPath();X.arc(x+50,y+40,13,0,7);X.stroke();X.beginPath();X.moveTo(x+60,y+50);X.lineTo(x+72,y+62);X.stroke();
- const n=Math.floor(q.length*cl((lt-t0)/typeDur));txt(q.slice(0,n),x+94,y+44,30,P.paper,500);if(Math.floor(lt*3)%2==0||n<q.length){X.font=F(500,30);const ww=X.measureText(q.slice(0,n)).width;X.fillStyle=P.g;X.fillRect(x+98+ww,y+26,3,36)}})}
+ const n=Math.floor(q.length*cl((lt-t0)/typeDur));let fs=30;X.font=F(500,fs);while(fs>18&&X.measureText(q).width>w-94-34){fs--;X.font=F(500,fs)}txt(q.slice(0,n),x+94,y+44,fs,P.paper,500);if(Math.floor(lt*3)%2==0||n<q.length){X.font=F(500,fs);const ww=X.measureText(q.slice(0,n)).width;X.fillStyle=P.g;X.fillRect(x+98+ww,y+44-fs*.6,3,fs*1.2)}})}
 function resultRow(x,y,w,name,sub,a,hi=0,rank=null){A(a,()=>{X.fillStyle=hi>0?'rgba(45,190,108,'+(.16*hi)+')':P.card;rr(x,y,w,96,20);X.fill();X.strokeStyle=hi>0?P.g:P.line;X.lineWidth=hi>0?3:2;X.stroke();
  X.fillStyle=hi>0?P.g:P.card2;rr(x+18,y+18,60,60,14);X.fill();if(rank){txt(rank,x+48,y+49,26,hi>0?P.bg:P.mint,700,'center')}
  txt(name,x+98,y+36,27,P.paper,600);txt(sub,x+98,y+68,21,P.dim,400)})}
