@@ -261,9 +261,10 @@
    "title": "Business websites",
    "image": "tsg/tsg-01-websites.jpg",
    "caption": "Your website, live in days. ⚡\nWe build clean, mobile-first websites for restaurants, clinics, salons, gyms and shops, and you can see your concept before you pay anything.\n\nBuild a free concept of your website in 2 minutes 👉 tracesolutionsglobal.com\n\n#TraceSolutionsGlobal #WebDesign #SmallBusiness #WebsiteDesign #SriLankaBusiness",
-   "status": "ready",
+   "status": "hold",
    "made_by": "Kavi",
-   "posted": {}
+   "posted": {},
+   "error": "Waiting for the owner to approve (asked 22 Dec)"
   },
   {
    "id": "tsc-08",
@@ -285,9 +286,10 @@
    "title": "Everything in one place",
    "image": "tsg/tsg-02-services.jpg",
    "caption": "Websites. Social media. Ads. Automations. 🧩\nOne team, one plan, one point of contact: business websites, online stores, booking apps, social media management, Google & Meta ads, lead generation, email marketing, WhatsApp chatbots and hosting.\n\nBuild a free concept of your website in 2 minutes 👉 tracesolutionsglobal.com\n\n#TraceSolutionsGlobal #WebDesign #SmallBusiness #WebsiteDesign #SriLankaBusiness",
-   "status": "ready",
+   "status": "hold",
    "made_by": "Kavi",
-   "posted": {}
+   "posted": {},
+   "error": "Waiting for the owner to approve (asked 22 Dec)"
   },
   {
    "id": "tsc-09",
@@ -309,9 +311,10 @@
    "title": "Gym website concept",
    "image": "tsg/tsg-03-gym.jpg",
    "caption": "Members book a free visit in a tap. 💪\nA gym website concept we designed: class times, prices and a big \"Book a free visit\" button, built for phones first.\n\nBuild a free concept of your website in 2 minutes 👉 tracesolutionsglobal.com\n\n#TraceSolutionsGlobal #WebDesign #SmallBusiness #WebsiteDesign #SriLankaBusiness",
-   "status": "ready",
+   "status": "hold",
    "made_by": "Kavi",
-   "posted": {}
+   "posted": {},
+   "error": "Waiting for the owner to approve (asked 22 Dec)"
   },
   {
    "id": "ba-01",
@@ -347,9 +350,10 @@
    "title": "Online store concept",
    "image": "tsg/tsg-04-grocery.jpg",
    "caption": "Your shop, open 24 hours a day. 🛒\nA grocery store concept we designed, with deals, delivery slots and rewards. Online stores with secure checkout, built for Sri Lanka and beyond.\n\nBuild a free concept of your website in 2 minutes 👉 tracesolutionsglobal.com\n\n#TraceSolutionsGlobal #WebDesign #SmallBusiness #WebsiteDesign #SriLankaBusiness",
-   "status": "ready",
+   "status": "hold",
    "made_by": "Kavi",
-   "posted": {}
+   "posted": {},
+   "error": "Waiting for the owner to approve (asked 22 Dec)"
   },
   {
    "id": "ba-02",
@@ -385,9 +389,10 @@
    "title": "Restaurant website concept",
    "image": "tsg/tsg-05-restaurant.jpg",
    "caption": "Bookings and orders straight to WhatsApp. 🍽️\nA restaurant concept we designed: menu, gallery and one-tap WhatsApp reservations.\n\nBuild a free concept of your website in 2 minutes 👉 tracesolutionsglobal.com\n\n#TraceSolutionsGlobal #WebDesign #SmallBusiness #WebsiteDesign #SriLankaBusiness",
-   "status": "ready",
+   "status": "hold",
    "made_by": "Kavi",
-   "posted": {}
+   "posted": {},
+   "error": "Waiting for the owner to approve (asked 22 Dec)"
   },
   {
    "id": "ba-03",
@@ -422,9 +427,10 @@
    "title": "Booking app concept",
    "image": "tsg/tsg-06-fitness.jpg",
    "caption": "Free trials booked while you sleep. 🌙\nA fitness studio concept we designed, with programs, coaches and online booking that works around the clock.\n\nBuild a free concept of your website in 2 minutes 👉 tracesolutionsglobal.com\n\n#TraceSolutionsGlobal #WebDesign #SmallBusiness #WebsiteDesign #SriLankaBusiness",
-   "status": "ready",
+   "status": "hold",
    "made_by": "Kavi",
-   "posted": {}
+   "posted": {},
+   "error": "Waiting for the owner to approve (asked 22 Dec)"
   },
   {
    "id": "ba-04",
@@ -459,9 +465,10 @@
    "title": "Social media management",
    "image": "tsg/tsg-07-social.jpg",
    "caption": "New year, a page that posts itself. 📅\nWe plan, design and post your Facebook and Instagram content every week, so your business stays visible while you run it.\n\nBuild a free concept of your website in 2 minutes 👉 tracesolutionsglobal.com\n\n#TraceSolutionsGlobal #WebDesign #SmallBusiness #WebsiteDesign #SriLankaBusiness",
-   "status": "ready",
+   "status": "hold",
    "made_by": "Scarlet Witch",
-   "posted": {}
+   "posted": {},
+   "error": "Waiting for the owner to approve (asked 22 Dec)"
   },
   {
    "id": "ba-05",
@@ -497,9 +504,10 @@
    "title": "Google & Meta ads",
    "image": "tsg/tsg-08-ads.jpg",
    "caption": "Ads that send people to a page that works. 🎯\nWe set up and look after your Google and Meta ads, pointed at a website built to turn visitors into enquiries.\n\nBuild a free concept of your website in 2 minutes 👉 tracesolutionsglobal.com\n\n#TraceSolutionsGlobal #WebDesign #SmallBusiness #WebsiteDesign #SriLankaBusiness",
-   "status": "ready",
+   "status": "hold",
    "made_by": "Scarlet Witch",
-   "posted": {}
+   "posted": {},
+   "error": "Waiting for the owner to approve (asked 22 Dec)"
   },
   {
    "id": "ba-06",
@@ -775,6 +783,11 @@
    "when": "2026-12-22T19:50:00+05:30",
    "who": "Scarlet Witch",
    "text": "TSG Instagram is connected again, so TSG posts now go to Facebook and Instagram from 23 Dec. Made the last 2 TSG images (social media, ads)."
+  },
+  {
+   "when": "2026-12-22T19:55:00+05:30",
+   "who": "Falcon",
+   "text": "8 TSG posts on hold until the owner approves them by email."
   }
  ]
 }
