@@ -1,0 +1,13 @@
+{
+  "rules": {
+    "one_per_day": true,
+    "voice": {"name": "Lowen", "voice_id": "nk0usweVNvjT3nFiGiVj", "model": "eleven_v4"},
+    "approval": "Email the owner the script, voiceover and preview. Post if he approves, or if he has not replied by midnight Asia/Colombo. Never post if he replied asking for changes or said no.",
+    "post_to": ["facebook_organic 1443664422160330", "instagram 17841466676522127"],
+    "no_invented_numbers": true
+  },
+  "reels": [
+    {"id": "reel-01", "date": "2026-12-23", "concept": "Invisible without a website", "status": "rendering",
+     "script": "Right now, someone near you is searching for exactly what you sell. They tap the first result they see... and it isn't you. Without a website, you're invisible. So they call someone else. We fix that. Fast. Trace Solutions Global builds your website in one to two days, so you show up on Google... and the enquiries come to you. Build your free website concept today, at tracesolutionsglobal dot com."}
+  ]
+}

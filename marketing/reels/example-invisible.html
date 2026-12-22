@@ -1,0 +1,46 @@
+<!DOCTYPE html><html><head><meta charset="utf-8">
+<style>
+@font-face{font-family:PB;font-weight:700;src:url('file:///usr/share/fonts/truetype/google-fonts/Poppins-Bold.ttf')}
+@font-face{font-family:PB;font-weight:600;src:url('file:///usr/share/fonts/truetype/google-fonts/Poppins-Medium.ttf')}
+@font-face{font-family:DM;src:url('file:///usr/share/fonts/truetype/google-fonts/ofl/dmsans/DMSans[opsz,wght].ttf');font-weight:100 1000}
+body{margin:0;background:#000}</style></head><body>
+<canvas id="c" width="720" height="1280"></canvas>
+<img id="wm" src="wordmark-light.png" style="display:none">
+<script src="engine.js"></script>
+<script>
+// scene starts (seconds) are filled from the voiceover word timings: window.STARTS
+const ROWS=[['City Cakes','★ 4.8 · 1.2 km · Open now'],['Sweet Corner','★ 4.6 · 2.0 km'],['The Bake House','★ 4.5 · 2.4 km']];
+const DEF=[
+ {head:"Right now, *someone*|near you is|searching.",draw:(lt)=>{searchBar(56,560,608,'cake shop near me',lt,.9,1.3,oc(pr(lt,.6,.5)));
+   for(let i=0;i<3;i++){const k=pr(lt,1.2+i*.5,1.4);if(k>0&&k<1)A(1-k,()=>{X.strokeStyle=P.g;X.lineWidth=3;X.beginPath();X.arc(360,860,40+k*260,0,7);X.stroke()})}
+   A(oc(pr(lt,1.0,.5)),()=>{X.fillStyle=P.g;X.beginPath();X.arc(360,860,14,0,7);X.fill();glow(360,860,90,.5)})}},
+ {head:"They tap the|*first* result.",draw:(lt)=>{searchBar(56,400,608,'cake shop near me',99,0,.01,1);ROWS.forEach((r,i)=>{const k=oq(pr(lt,.2+i*.12,.5));resultRow(56,520+i*116+(1-k)*60,608,r[0],r[1],k,i==0?pr(lt,1.4,.3):0,String(i+1))});tap(560,568,lt,1.25)}},
+ {head:"And it *isn't* you.",hy:170,draw:(lt)=>{ROWS.forEach((r,i)=>resultRow(56,360+i*116,608,r[0],r[1],1-.6*pr(lt,.2,.4),0,String(i+1)));
+   const k=oq(pr(lt,.3,.5));A(k,()=>{X.setLineDash([14,10]);X.lineDashOffset=-lt*40;X.strokeStyle=P.coral;X.lineWidth=3;rr(56,720+(1-k)*40,608,110,22);X.stroke();X.setLineDash([]);
+   txt('Your business',96,775+(1-k)*40,28,P.dim,600);const b=back(pr(lt,.7,.4));X.save();X.translate(560,775);X.scale(b,b);X.fillStyle='rgba(251,114,80,.18)';rr(-90,-24,180,48,24);X.fill();txt('Not found',0,1,22,P.coral,700,'center');X.restore()})}},
+ {head:"No website?|You're *invisible*.",draw:(lt)=>{const fl=.25+.2*Math.sin(lt*9)*Math.sin(lt*3.3);card(110,520,500,300,oc(pr(lt,.2,.4))*fl,28,'rgba(11,58,64,.6)','rgba(205,239,217,.25)');
+   A(fl,()=>{X.fillStyle='rgba(205,239,217,.25)';rr(150,560,200,22,11);X.fill();rr(150,600,320,16,8);X.fill();rr(150,630,260,16,8);X.fill()});
+   A(oc(pr(lt,.5,.4)),()=>{counter(360,960,0,lt,.5,.1,120,P.coral);txt('visitors today',360,1040,30,P.dim,500,'center')})}},
+ {head:"So they call|*someone else*.",draw:(lt)=>{phone(360,760,300,520,oc(pr(lt,.15,.5)),(x,y,w,h)=>{X.fillStyle='#0B3A40';X.fillRect(x,y,w,h);
+   for(let i=0;i<3;i++){const k=((lt*.9+i/3)%1);A(1-k,()=>{X.strokeStyle=P.g;X.lineWidth=3;X.beginPath();X.arc(x+w/2,y+200,50+k*90,0,7);X.stroke()})}
+   X.fillStyle=P.g;X.beginPath();X.arc(x+w/2,y+200,48,0,7);X.fill();txt('CC',x+w/2,y+202,32,P.bg,700,'center');txt('City Cakes',x+w/2,y+320,30,P.paper,700,'center');txt('Calling…',x+w/2,y+360,22,P.mint,500,'center');
+   X.fillStyle=P.coral;X.beginPath();X.arc(x+w/2,y+450,34,0,7);X.fill()})}},
+ {head:"We fix that.|*Fast.*",draw:(lt)=>{const k=back(pr(lt,.25,.6));glow(360,720,320*k,.35);logo(360,720,560*Math.min(1,k),oc(pr(lt,.25,.4)));
+   const sw=pr(lt,.6,.8);if(sw>0&&sw<1){X.save();X.globalCompositeOperation='lighter';const gx=lerp(-100,820,io(sw));const g=X.createLinearGradient(gx-80,0,gx+80,0);g.addColorStop(0,'rgba(255,255,255,0)');g.addColorStop(.5,'rgba(255,255,255,.35)');g.addColorStop(1,'rgba(255,255,255,0)');X.fillStyle=g;X.fillRect(0,640,720,160);X.restore()}spark(360,720,lt,.5,14)}},
+ {head:"Your website,|live in *1–2 days*.",draw:(lt)=>{phone(250,800,300,560,oc(pr(lt,.1,.5)),(x,y,w,h)=>{const b=oc(pr(lt,.35,.4));X.fillStyle='#012228';X.fillRect(x,y,w*b,64);A(b,()=>txt('City Cakes',x+20,y+34,20,P.paper,700));
+   const h2=oc(pr(lt,.7,.45));X.fillStyle=P.mint;rr(x+14,y+80,w-28,170*h2,16);X.fill();A(pr(lt,.95,.3),()=>{txt('Fresh cakes,',x+30,y+130,26,'#012228',700);txt('baked daily.',x+30,y+164,26,'#012228',700);X.fillStyle='rgba(1,34,40,.3)';rr(x+30,y+194,150,12,6);X.fill()});
+   const c3=oc(pr(lt,1.2,.4));for(let i=0;i<2;i++){X.fillStyle=i?'#FBE7B0':'#E8E6EF';rr(x+14+i*(w-14)/2,y+266,((w-42)/2)*c3,120,14);X.fill()}
+   const b1=back(pr(lt,1.6,.4));if(b1>0){X.save();X.translate(x+w/2,y+430);X.scale(b1,b1);X.fillStyle='#158A49';rr(-120,-26,240,52,26);X.fill();txt('Book now',0,1,22,P.paper,700,'center');X.restore()}
+   const b2=back(pr(lt,1.9,.4));if(b2>0){X.save();X.translate(x+w/2,y+496);X.scale(b2,b2);X.fillStyle='#25D366';rr(-120,-26,240,52,26);X.fill();txt('Order on WhatsApp',0,1,20,'#012228',700,'center');X.restore()}});
+   ['Mobile-friendly','Bookings','WhatsApp orders','Found on Google'].forEach((s,i)=>{const k=oq(pr(lt,.6+i*.35,.45));A(k,()=>{X.save();X.translate((1-k)*40,0);X.fillStyle=P.g;X.beginPath();X.arc(452,600+i*92,20,0,7);X.fill();X.strokeStyle=P.bg;X.lineWidth=4;X.beginPath();X.moveTo(443,600+i*92);X.lineTo(450,608+i*92);X.lineTo(462,592+i*92);X.stroke();txt(s,484,601+i*92,24,P.paper,600);X.restore()})})}},
+ {head:"You show up|on *Google*.",draw:(lt)=>{searchBar(56,400,608,'cake shop near me',99,0,.01,1);const k=io(pr(lt,.5,.8));
+   const rows=[['Your Business','★ New · Website · Book online'],...ROWS];rows.forEach((r,i)=>{let slot=i==0?lerp(3,0,k):(i-1)+k;resultRow(56,520+slot*116,608,r[0],r[1],oq(pr(lt,.1+i*.06,.4)),i==0?k:0,i==0?String(Math.round(lerp(4,1,k))):String(i+(k>.5?1:0)))});
+   if(k>=1)spark(600,568,lt,1.3,10)}},
+ {head:"And the *enquiries*|come to you.",draw:(lt)=>{[['✉','New enquiry','Custom birthday cake · 2 min ago'],['✓','New booking','Saturday, 10:00 am'],['☎','WhatsApp order','2 kg chocolate cake'],['?','New message','"Do you deliver to Nugegoda?"']].forEach((n,i)=>{const t0=.25+i*.42;const k=back(pr(lt,t0,.45));notif(56,500+i*112,608,n[0],n[1],n[2],oc(pr(lt,t0,.3)),(1-k)*-50)});
+   A(oc(pr(lt,1.9,.4)),()=>{txt('Straight to your phone.',360,1020,30,P.mint,600,'center')})}},
+ {draw:(lt)=>endCard(lt,'Build your free concept','tracesolutionsglobal.com',['Build your free','website concept'])}
+];
+window.SCENES=DEF.map((s,i)=>Object.assign({},s,{t0:(window.STARTS||[0,4.3,7.3,9.5,12,14.5,16.5,21,23.5,26])[i]}));
+function fixDur(){const S=window.SCENES;S.forEach((s,i)=>{s.dur=i+1<S.length?S[i+1].t0-s.t0:99})}fixDur();
+window.setStarts=(a)=>{window.SCENES.forEach((s,i)=>s.t0=a[i]);fixDur()};
+</script></body></html>
