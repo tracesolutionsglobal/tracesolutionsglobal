@@ -29,8 +29,8 @@
       "summary": "Christmas campaign day 10: 1 Christmas email sent (hardware store in Horana) through Resend from sales@. The lead is marked with last contacted today and a follow-up on 28 Dec; it stays 'New' because the lead sheet no longer has a 'Contacted' status."
     },
     "sahan": {
-      "last_run": "2026-12-16T11:10:30+05:30",
-      "summary": "First website concept built: a gym in Rajagiriya. The pull request is open and waiting for review. No earlier concepts had been merged, so no leads were moved to Demo ready."
+      "last_run": "2026-12-23T11:30:00+05:30",
+      "summary": "Second website concept built: a vegetarian restaurant in Colombo (menu by time of day, WhatsApp order builder). The pull request is open for review. Last week's gym concept is still not merged, so no leads were moved to Demo ready."
     },
     "oshan": {
       "last_run": "2026-12-23T08:16:00+05:30",
