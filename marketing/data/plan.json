@@ -809,6 +809,11 @@
    "when": "2026-12-22T19:58:00+05:30",
    "who": "Captain America",
    "text": "Owner approved all 8 TSG posts. TSG now posts every day, morning (~9:47) and evening (~4:47 PM): 23 to 26 Dec."
+  },
+  {
+   "when": "2026-12-23T08:16:00+05:30",
+   "who": "War Machine",
+   "text": "Health check: all pages up, Supabase healthy, all jobs OK (Spider-Man recovered, TSG Instagram reconnected). Still to fix: Bake Away Instagram sign-in, and Bake Away's 26 Dec photo is missing from the repo."
   }
  ]
 }
