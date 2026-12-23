@@ -349,9 +349,10 @@
       "references": [
         "MAHcYF1geNA"
       ],
-      "image_ready": false,
+      "image_ready": true,
       "n": 23,
-      "type": "poster"
+      "type": "poster",
+      "canva_design_id": "DAHehlWWD98"
     },
     {
       "type": "photo",
