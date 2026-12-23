@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T09:53:00+05:30",
+  "updated": "2026-12-23T16:51:00+05:30",
   "image_base": "https://raw.githubusercontent.com/tracesolutionsglobal/tracesolutionsglobal/main/marketing/assets/",
   "cycle": {
     "anchor": "2026-12-14",
@@ -299,9 +299,13 @@
       "title": "Everything in one place",
       "image": "tsg/tsg-02-services.jpg",
       "caption": "Websites. Social media. Ads. Automations. 🧩\nOne team, one plan, one point of contact: business websites, online stores, booking apps, social media management, Google & Meta ads, lead generation, email marketing, WhatsApp chatbots and hosting.\n\nBuild a free concept of your website in 2 minutes 👉 tracesolutionsglobal.com\n\n#TraceSolutionsGlobal #WebDesign #SmallBusiness #WebsiteDesign #SriLankaBusiness",
-      "status": "ready",
+      "status": "posted",
       "made_by": "Kavi",
-      "posted": {},
+      "posted": {
+        "fb_post_id": "1443664422160330_122121051951522515",
+        "ig_media_id": "18005533323034919",
+        "at": "2026-12-23 16:51"
+      },
       "slot": "evening",
       "approved": "2026-12-22"
     },
@@ -838,6 +842,11 @@
       "when": "2026-12-23T11:30:00+05:30",
       "who": "Iron Man",
       "text": "Built a website concept for a vegetarian restaurant in Colombo and opened pull request #16 for review. The gym concept (#15) is still waiting for review."
+    },
+    {
+      "when": "2026-12-23T16:51:00+05:30",
+      "who": "Falcon",
+      "text": "TSG evening: posted \"Everything in one place\" (tsg-02) to Facebook and Instagram."
     }
   ]
 }
