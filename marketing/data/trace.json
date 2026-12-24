@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-24T08:24:00+05:30",
+  "updated": "2026-12-24T11:20:00+05:30",
   "name": "TRACE",
   "note": "Counts and plain summaries only. Names and contact details stay in Supabase and Gmail.",
   "pipeline": {
-    "Leads": 414,
-    "New": 411,
+    "Leads": 475,
+    "New": 472,
     "Draft ready": 0,
     "Contacted": 0,
     "Called": 1,
@@ -13,8 +13,8 @@
   },
   "agents": {
     "dilini": {
-      "last_run": "2026-12-23T11:35:00+05:30",
-      "summary": "Christmas campaign day 10 (hardware stores) in Wattala, Kadawatha, Chilaw and Horana: 80 places found, 6 had their own website, 74 new leads with no website saved to the lead sheet. Only 1 had a public email; 73 are saved for calling or WhatsApp. Firecrawl credits ran low, so 60 of them were not double-checked on Google. The lead sheet now only accepts the sources finder/manual/harvey/import and has no 'Contacted' status, so leads were saved as source 'finder' (tagged 'TRACE xmas-2026' in notes) and status 'New'."
+      "last_run": "2026-12-24T11:20:00+05:30",
+      "summary": "Christmas campaign day 11 (photography studios) in Kelaniya, Ja-Ela, Battaramulla and Ambalangoda: 80 places found, 18 had their own website, 61 new leads with no website saved to the lead sheet. 4 had a public email; 57 are saved for calling or WhatsApp. Firecrawl credits ran out after 22 Google checks, so 41 leads were not double-checked on Google. Leads saved as source 'finder' (tagged 'TRACE xmas-2026' in notes) and status 'New', as the lead sheet requires."
     },
     "arjun": {
       "last_run": "2026-12-24T09:23:00+05:30",
@@ -25,8 +25,8 @@
       "test": 0
     },
     "kasun": {
-      "last_run": "2026-12-23T11:35:00+05:30",
-      "summary": "Christmas campaign day 10: 1 Christmas email sent (hardware store in Horana) through Resend from sales@. The lead is marked with last contacted today and a follow-up on 28 Dec; it stays 'New' because the lead sheet no longer has a 'Contacted' status."
+      "last_run": "2026-12-24T11:20:00+05:30",
+      "summary": "Christmas campaign day 11: 4 Christmas emails sent to photography studios (Kelaniya, Ja-Ela x2, Ambalangoda) through Resend from sales@. Each lead has last contacted today and a follow-up on 29 Dec; they stay 'New' because the lead sheet has no 'Contacted' status."
     },
     "sahan": {
       "last_run": "2026-12-23T11:30:00+05:30",
