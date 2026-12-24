@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T16:52:00+05:30",
+  "updated": "2026-12-24T18:50:00+05:30",
   "image_base": "https://raw.githubusercontent.com/tracesolutionsglobal/tracesolutionsglobal/main/marketing/assets/",
   "cycle": {
     "anchor": "2026-12-14",
@@ -290,9 +290,12 @@
       "title": "No Filter",
       "image": "tsc/no-filter.jpg",
       "caption": "#NoFilter. Do your own thing, be yourself.\nThe No Filter tee from our Art of Living capsule.\n\nDM us to order 📩\n\n#TraceStreetClothing #TraceStreet #StreetwearSriLanka #OversizedTee #MadeInSriLanka",
-      "status": "ready",
+      "status": "posted",
       "made_by": "Kavi",
-      "posted": {}
+      "posted": {
+        "fb_post_id": "549538418231809_122192820398676703",
+        "at": "2026-12-24 18:50"
+      }
     },
     {
       "id": "tsg-02",
@@ -888,6 +891,11 @@
       "when": "2026-12-24T16:52:00+05:30",
       "who": "Falcon",
       "text": "TSG evening: posted \"Online store concept\" (tsg-04) to Trace Solutions Global Facebook and Instagram."
+    },
+    {
+      "when": "2026-12-24T18:50:00+05:30",
+      "who": "Falcon",
+      "text": "Posted \"No Filter\" (tsc-08) to Trace Street Clothing Facebook. No other items due today (TSG posts went out on their own schedule)."
     }
   ]
 }
