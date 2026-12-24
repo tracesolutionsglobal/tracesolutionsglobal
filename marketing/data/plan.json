@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T11:20:00+05:30",
+  "updated": "2026-12-24T16:52:00+05:30",
   "image_base": "https://raw.githubusercontent.com/tracesolutionsglobal/tracesolutionsglobal/main/marketing/assets/",
   "cycle": {
     "anchor": "2026-12-14",
@@ -376,9 +376,13 @@
       "title": "Online store concept",
       "image": "tsg/tsg-04-grocery.jpg",
       "caption": "Your shop, open 24 hours a day. 🛒\nA grocery store concept we designed, with deals, delivery slots and rewards. Online stores with secure checkout, built for Sri Lanka and beyond.\n\nBuild a free concept of your website in 2 minutes 👉 tracesolutionsglobal.com\n\n#TraceSolutionsGlobal #WebDesign #SmallBusiness #WebsiteDesign #SriLankaBusiness",
-      "status": "ready",
+      "status": "posted",
       "made_by": "Kavi",
-      "posted": {},
+      "posted": {
+        "fb_post_id": "1443664422160330_122121247899522515",
+        "ig_media_id": "18174846658483853",
+        "at": "2026-12-24 16:52"
+      },
       "slot": "evening",
       "approved": "2026-12-22"
     },
@@ -879,6 +883,11 @@
       "when": "2026-12-24T11:20:00+05:30",
       "who": "Spider-Man",
       "text": "Christmas campaign day 11: 4 Christmas emails sent to photography studios via Resend from sales@; follow-ups set for 29 Dec."
+    },
+    {
+      "when": "2026-12-24T16:52:00+05:30",
+      "who": "Falcon",
+      "text": "TSG evening: posted \"Online store concept\" (tsg-04) to Trace Solutions Global Facebook and Instagram."
     }
   ]
 }
