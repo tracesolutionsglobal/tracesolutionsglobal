@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T18:50:00+05:30",
+  "updated": "2026-12-24T09:51:00+05:30",
   "image_base": "https://raw.githubusercontent.com/tracesolutionsglobal/tracesolutionsglobal/main/marketing/assets/",
   "cycle": {
     "anchor": "2026-12-14",
@@ -332,9 +332,13 @@
       "title": "Gym website concept",
       "image": "tsg/tsg-03-gym.jpg",
       "caption": "Members book a free visit in a tap. 💪\nA gym website concept we designed: class times, prices and a big \"Book a free visit\" button, built for phones first.\n\nBuild a free concept of your website in 2 minutes 👉 tracesolutionsglobal.com\n\n#TraceSolutionsGlobal #WebDesign #SmallBusiness #WebsiteDesign #SriLankaBusiness",
-      "status": "ready",
+      "status": "posted",
       "made_by": "Kavi",
-      "posted": {},
+      "posted": {
+        "fb_post_id": "1443664422160330_122121182973522515",
+        "ig_media_id": "18105759002421788",
+        "at": "2026-12-24 09:51"
+      },
       "slot": "morning",
       "approved": "2026-12-22"
     },
@@ -860,6 +864,11 @@
       "when": "2026-12-24T08:24:00+05:30",
       "who": "War Machine",
       "text": "Health check: 13 pages up, all 12 jobs healthy. Bake Away's 26 and 27 Dec photos (ba-01, ba-02) are still missing from the repo, and Bake Away Instagram still needs to sign in again."
+    },
+    {
+      "when": "2026-12-24T09:51:00+05:30",
+      "who": "Falcon",
+      "text": "TSG morning: posted \"Gym website concept\" (tsg-03) to Trace Solutions Global Facebook and Instagram."
     }
   ]
 }
