@@ -364,7 +364,9 @@
       "image_ready": false,
       "photo_prompt": "Candid, unedited smartphone photo taken by a home baker in Sri Lanka. Natural daylight from a window, soft real shadows, slightly warm white balance, shallow depth of field, a little real-life mess (crumbs, a knife, a folded cloth), everyday plate and wooden or tiled kitchen counter. Not a studio shot, not glossy, no perfect symmetry, no text, no logos, no people's faces. Subject: a plate with two slices of rich Christmas fruit cake and a cup of plain tea on a table, warm fairy lights softly blurred in the background, evening light.",
       "caption": "Happy Christmas Eve ✨🎄\n\nCake, tea and the people we love – that's what tonight is about. Thank you for being part of our year 💕\n\n📍 Baked fresh in Nugegoda – Dehiwala, Kalubowila, Kohuwala & nearby\n📲 WhatsApp +94 77 648 0144 · bakeaway.lk\n\n#BakeAway #ColomboBakery #NugegodaCakes #HomeBakerySL #SriLankaCakes",
-      "n": 24
+      "n": 24,
+      "canva_media_id": "MAHenlSmIhM",
+      "note": "photo generated 24 Dec but not posted (session interrupted)"
     },
     {
       "n": 25,
@@ -377,8 +379,9 @@
         "MAHcYF1geNA",
         "MAHcYHjJ9hM"
       ],
-      "image_ready": false,
-      "type": "poster"
+      "image_ready": true,
+      "type": "poster",
+      "canva_design_id": "DAHetm8ut9k"
     }
   ],
   "canva": {
