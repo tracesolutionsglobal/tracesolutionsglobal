@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T18:50:00+05:30",
+  "updated": "2026-12-25T09:52:00+05:30",
   "image_base": "https://raw.githubusercontent.com/tracesolutionsglobal/tracesolutionsglobal/main/marketing/assets/",
   "cycle": {
     "anchor": "2026-12-14",
@@ -423,9 +423,13 @@
       "title": "Restaurant website concept",
       "image": "tsg/tsg-05-restaurant.jpg",
       "caption": "Bookings and orders straight to WhatsApp. 🍽️\nA restaurant concept we designed: menu, gallery and one-tap WhatsApp reservations.\n\nBuild a free concept of your website in 2 minutes 👉 tracesolutionsglobal.com\n\n#TraceSolutionsGlobal #WebDesign #SmallBusiness #WebsiteDesign #SriLankaBusiness",
-      "status": "ready",
+      "status": "posted",
       "made_by": "Kavi",
-      "posted": {},
+      "posted": {
+        "fb_post_id": "1443664422160330_122121370227522515",
+        "ig_media_id": "17924553840506528",
+        "at": "2026-12-25 09:52"
+      },
       "slot": "morning",
       "approved": "2026-12-22"
     },
@@ -901,6 +905,11 @@
       "when": "2026-12-25T08:30:00+05:30",
       "who": "War Machine",
       "text": "Health check: all pages, jobs and Supabase fine. Still wrong: Bake Away images ba-01 (due 26 Dec) and ba-02 (27 Dec) return 404, and Bake Away Instagram needs to sign in again on Windsor.ai."
+    },
+    {
+      "when": "2026-12-25T09:52:00+05:30",
+      "who": "Falcon",
+      "text": "TSG morning: posted \"Restaurant website concept\" (tsg-05) to Trace Solutions Global Facebook and Instagram. Instagram permalink not saved: Windsor.ai reads are paused (Free plan allows 1 account, 5 connected)."
     }
   ]
 }
