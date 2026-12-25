@@ -1,0 +1,63 @@
+<!DOCTYPE html><html><head><meta charset="utf-8">
+<style>
+@font-face{font-family:PB;font-weight:700;src:url('file:///usr/share/fonts/truetype/google-fonts/Poppins-Bold.ttf')}
+@font-face{font-family:PB;font-weight:600;src:url('file:///usr/share/fonts/truetype/google-fonts/Poppins-Medium.ttf')}
+@font-face{font-family:DM;src:url('file:///usr/share/fonts/truetype/google-fonts/ofl/dmsans/DMSans[opsz,wght].ttf');font-weight:100 1000}
+body{margin:0;background:#000}</style></head><body>
+<canvas id="c" width="720" height="1280"></canvas>
+<img id="wm" src="wordmark-light.png" style="display:none">
+<script src="engine.js"></script>
+<script>
+// reel-03: The 3 a.m. customer – your website takes bookings while you sleep. Made-up demo business: Glow Studio. Scene starts set by setStarts or defaults.
+function bubble(x,y,w,s,a,me,dy=0){A(a,()=>{X.save();X.translate(0,dy);X.font=F(500,26);const tw=Math.min(w,X.measureText(s).width+48);const bx=me?x+w-tw:x;X.fillStyle=me?P.g2:P.card2;rr(bx,y,tw,70,26);X.fill();txt(s,bx+24,y+36,26,P.paper,500);X.restore()})}
+function moon(x,y,r,a){A(a,()=>{glow(x,y,r*3,.18,'205,239,217');X.fillStyle=P.mint;X.beginPath();X.arc(x,y,r,0,7);X.fill();X.fillStyle=P.bg;X.beginPath();X.arc(x+r*.45,y-r*.25,r*.85,0,7);X.fill()})}
+function stars(lt,a){for(let i=0;i<22;i++){const x=(i*137)%680+20,y=(i*263)%560+360,k=.4+.6*Math.abs(Math.sin(lt*1.6+i));A(a*k,()=>{X.fillStyle=P.mint;X.beginPath();X.arc(x,y,i%3?2:3.2,0,7);X.fill()})}}
+function pill(x,y,s,a,col=P.coral,size=22,sc=1){if(a<=0)return;X.save();X.globalAlpha*=a;X.font=F(700,size);const w=X.measureText(s).width+size*1.6;X.translate(x,y);X.scale(sc,sc);X.fillStyle=col==P.coral?'rgba(251,114,80,.18)':'rgba(45,190,108,.18)';rr(-w/2,-size*1.1,w,size*2.2,size*1.1);X.fill();txt(s,0,1,size,col,700,'center');X.restore()}
+function check(x,y,r,a){A(a,()=>{X.fillStyle=P.g;X.beginPath();X.arc(x,y,r,0,7);X.fill();X.strokeStyle=P.bg;X.lineWidth=r*.16;X.lineCap='round';X.beginPath();X.moveTo(x-r*.5,y);X.lineTo(x-r*.14,y+r*.36);X.lineTo(x+r*.54,y-r*.32);X.stroke()})}
+const SERV=['Haircut','Colour','Blow-dry','Bridal'];
+const SLOTS=['9:00','9:30','10:00','10:30','11:00','11:30'];
+const DEF=[
+ {head:"It's *3 a.m.*",hs:72,draw:(lt)=>{stars(lt,oc(pr(lt,.2,.8)));moon(540,470,58,oc(pr(lt,.2,.6)));
+   const k=back(pr(lt,.35,.5));if(k>0){X.save();X.translate(360,760);X.scale(k,k);card(-230,-120,460,240,1,40);txt('3:00',0,4,150,P.paper,700,'center');X.restore()}
+   A(oc(pr(lt,.9,.4)),()=>txt('a.m.',360,930,34,P.mint,600,'center'))}},
+ {head:"You're *asleep*.",hs:72,draw:(lt,t)=>{stars(lt,1);moon(540,470,58,1);
+   ['z','Z','z'].forEach((s,i)=>{const k=((lt*.5+i*.33)%1);A(Math.sin(k*Math.PI),()=>txt(s,300+i*50+k*60,790-k*240,40+i*14,P.mint,700,'center'))});
+   phone(360,900,220,120,oc(pr(lt,.2,.4)),(x,y,w,h)=>{X.fillStyle='#000';X.fillRect(x,y,w,h);txt('3:02',x+w/2,y+48,40,'rgba(252,251,246,.35)',700,'center')});
+   pill(360,1050,'🌙 Do not disturb',oc(pr(lt,.6,.4)),P.g,22)}},
+ {head:"But someone just|*found you*.",draw:(lt)=>{searchBar(56,420,608,'hair salon open now',lt,.3,.9,oc(pr(lt,.1,.3)));
+   const k1=oq(pr(lt,1.2,.45)),k2=oq(pr(lt,1.4,.45));
+   resultRow(56,560,608,'Glow Studio','Hair salon · near you',k1,oc(pr(lt,1.8,.4)),'G');
+   resultRow(56,676,608,'Hair & Co','Hair salon · 3 km',k2*.7,0,'H');
+   tap(470,608,lt,2.0);spark(470,608,lt,2.1,10)}},
+ {head:"…and wants|to *book*.",draw:(lt)=>{phone(360,800,340,600,oc(pr(lt,.1,.4)),(x,y,w,h)=>{X.fillStyle='#012228';X.fillRect(x,y,w,h);X.fillStyle='#0B3A40';X.fillRect(x,y,w,72);txt('Glow Studio',x+24,y+38,22,P.paper,700);
+   const k=back(pr(lt,.4,.35));bubble(x+16,y+110,w-32,'Haircut on Saturday?',oc(pr(lt,.4,.3)),true,(1-k)*20);
+   const k2=back(pr(lt,.9,.35));bubble(x+16,y+200,w-32,'How do I book?',oc(pr(lt,.9,.3)),true,(1-k2)*20);
+   A(oc(pr(lt,1.4,.4)),()=>txt('sent 3:04 a.m.',x+w-20,y+292,16,P.dim,500,'right'))})}},
+ {head:"Without a website,|they *wait…*",hs:56,draw:(lt)=>{const k=back(pr(lt,.2,.5));if(k>0){X.save();X.translate(360,640);X.rotate(Math.sin(lt*2.2)*.04);X.scale(k,k);
+   X.strokeStyle=P.dim;X.lineWidth=3;X.beginPath();X.moveTo(-90,-150);X.lineTo(0,-210);X.lineTo(90,-150);X.stroke();X.fillStyle=P.coral;rr(-200,-150,400,170,28);X.fill();txt('CLOSED',0,-90,64,P.bg,700,'center');txt('opens 9 a.m.',0,-28,28,P.bg,600,'center');X.restore()}
+   const c=oc(pr(lt,.6,.4));A(c,()=>{X.strokeStyle=P.mint;X.lineWidth=6;X.beginPath();X.arc(360,880,80,0,7);X.stroke();X.lineCap='round';const a=lt*4;X.beginPath();X.moveTo(360,880);X.lineTo(360+Math.cos(a)*60,880+Math.sin(a)*60);X.stroke();X.beginPath();X.moveTo(360,880);X.lineTo(360+Math.cos(a/12)*38,880+Math.sin(a/12)*38);X.stroke()});
+   A(oc(pr(lt,1.1,.4)),()=>txt('…until morning.',360,1030,32,P.mint,600,'center'))}},
+ {head:"…or book|*someone else*.",draw:(lt)=>{resultRow(56,480,608,'Glow Studio','No website · call after 9',1-.5*oc(pr(lt,.9,.4)),0,'G');
+   const k=oq(pr(lt,.3,.45));resultRow(56,600,608,'Another salon','Book online · open 24/7',k,oc(pr(lt,.9,.4)),'A');
+   tap(520,648,lt,1.2);
+   const b=back(pr(lt,1.5,.4));if(b>0){X.save();X.translate(360,800);X.scale(b,b);X.fillStyle='rgba(251,114,80,.18)';rr(-190,-36,380,72,36);X.fill();txt('Booking gone elsewhere',0,2,26,P.coral,700,'center');X.restore()}}},
+ {head:"With a website, they|see your *services*.",hs:52,draw:(lt)=>{phone(360,830,340,620,oc(pr(lt,.1,.4)),(x,y,w,h)=>{X.fillStyle=P.paper;X.fillRect(x,y,w,h);X.fillStyle='#012228';X.fillRect(x,y,w,72);txt('Glow Studio · Book',x+24,y+38,22,P.paper,700);
+   SERV.forEach((s,i)=>{const k=oq(pr(lt,.4+i*.25,.45));A(k,()=>{X.save();X.translate((1-k)*50,0);const yy=y+96+i*112;X.fillStyle=['#F4D9C6','#F7C6CF','#CDEFD9','#E8E6EF'][i];rr(x+16,yy,84,84,14);X.fill();
+    txt(s,x+116,yy+42,22,'#012228',700);const pk=back(pr(lt,.6+i*.25,.35));X.translate(x+w-60,yy+42);X.scale(pk,pk);X.fillStyle=P.g;rr(-40,-20,80,40,20);X.fill();txt('Book',0,1,18,P.bg,700,'center');X.restore()})})})}},
+ {head:"Pick a *time*.|Book. *Done.*",draw:(lt)=>{phone(360,820,340,620,1,(x,y,w,h)=>{X.fillStyle=P.paper;X.fillRect(x,y,w,h);X.fillStyle='#012228';X.fillRect(x,y,w,72);txt('Haircut · Saturday',x+24,y+38,22,P.paper,700);
+   SLOTS.forEach((s,i)=>{const cx=x+24+(i%2)*((w-60)/2+12),cy=y+100+Math.floor(i/2)*84;const k=oq(pr(lt,.2+i*.08,.35));const sel=i==3&&lt>1.1;A(k,()=>{X.fillStyle=sel?P.g:'#EEF3EF';rr(cx,cy,(w-60)/2,64,18);X.fill();txt(s,cx+(w-60)/4,cy+33,22,sel?'#012228':'rgba(1,34,40,.7)',700,'center')})});
+   const b=back(pr(lt,1.4,.45));const press=lt>2.0&&lt<2.2?.94:1;if(b>0){X.save();X.translate(x+w/2,y+430);X.scale(b*press,b*press);X.fillStyle=P.g;X.shadowColor='rgba(45,190,108,.6)';X.shadowBlur=30*b;rr(-140,-34,280,68,34);X.fill();X.shadowBlur=0;txt('Confirm booking',0,2,22,'#012228',700,'center');X.restore()}
+   A(oc(pr(lt,2.3,.3)),()=>{X.fillStyle='rgba(1,34,40,.55)';X.fillRect(x,y,w,h)});check(x+w/2,y+h/2,70*back(pr(lt,2.3,.4)),oc(pr(lt,2.3,.2)));A(oc(pr(lt,2.5,.3)),()=>txt('Booked',x+w/2,y+h/2+110,30,P.paper,700,'center'))});
+   tap(461,742,lt,1.0);tap(360,1040,lt,1.95);spark(360,820,lt,2.35,12)}},
+ {head:"You wake up to|a *new booking*.",draw:(lt)=>{glow(360,1250,520*oc(pr(lt,.1,1.2)),.45,'251,180,90');
+   const k=back(pr(lt,.35,.45));notif(56,520,608,'✓','New booking · Glow Studio','Haircut · Saturday 10:30',oc(pr(lt,.35,.3)),(1-k)*-50);
+   const k2=back(pr(lt,.95,.45));notif(56,632,608,'☾','Booked at 3:07 a.m.','while you were asleep',oc(pr(lt,.95,.3)),(1-k2)*-50);
+   A(oc(pr(lt,1.6,.4)),()=>txt('Your website never closes.',360,900,32,P.mint,600,'center'));spark(360,566,lt,.45,10)}},
+ {head:"Built for you in|*1–2 days*.",draw:(lt)=>{const k=back(pr(lt,.2,.6));glow(360,640,300*k,.3);logo(360,620,520*Math.min(1,k),oc(pr(lt,.2,.4)));
+   ['Your services, listed','Online booking','Works on every phone'].forEach((s,i)=>{const q=oq(pr(lt,.8+i*.3,.45));A(q,()=>{X.save();X.translate((1-q)*40,0);check(180,800+i*80,18,1);txt(s,214,801+i*80,28,P.paper,600);X.restore()})})}},
+ {draw:(lt)=>endCard(lt,'Build your free concept','tracesolutionsglobal.com',['Build your free','website concept'])}
+];
+window.SCENES=DEF.map((s,i)=>Object.assign({},s,{t0:(window.STARTS||[0,2.0,3.6,6.2,8.4,11.4,13.8,16.8,20.0,23.2,26.2])[i]}));
+function fixDur(){const S=window.SCENES;S.forEach((s,i)=>{s.dur=i+1<S.length?S[i+1].t0-s.t0:99})}fixDur();
+window.setStarts=(a)=>{window.SCENES.forEach((s,i)=>s.t0=a[i]);fixDur()};
+</script></body></html>
