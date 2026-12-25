@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T10:44:47+05:30",
+  "updated": "2026-12-25T16:53:00+05:30",
   "image_base": "https://raw.githubusercontent.com/tracesolutionsglobal/tracesolutionsglobal/main/marketing/assets/",
   "cycle": {
     "anchor": "2026-12-14",
@@ -466,11 +466,12 @@
       "title": "Booking app concept",
       "image": "tsg/tsg-06-fitness.jpg",
       "caption": "Free trials booked while you sleep. 🌙\nA fitness studio concept we designed, with programs, coaches and online booking that works around the clock.\n\nBuild a free concept of your website in 2 minutes 👉 tracesolutionsglobal.com\n\n#TraceSolutionsGlobal #WebDesign #SmallBusiness #WebsiteDesign #SriLankaBusiness",
-      "status": "ready",
+      "status": "failed",
       "made_by": "Kavi",
       "posted": {},
       "slot": "evening",
-      "approved": "2026-12-22"
+      "approved": "2026-12-22",
+      "error": "Facebook and Instagram need sign-in: log in to facebook.com / instagram.com and follow the instructions there"
     },
     {
       "id": "ba-04",
@@ -915,6 +916,11 @@
       "when": "2026-12-25T10:44:47+05:30",
       "who": "Spider-Man",
       "text": "Sales run: 0 drafts today. Every lead with an email is in the Christmas campaign (skipped until 31 Dec) and none are due a follow-up. No lead replies in Gmail."
+    },
+    {
+      "when": "2026-12-25T16:53:00+05:30",
+      "who": "Falcon",
+      "text": "TSG evening: \"Booking app concept\" (tsg-06) not posted. Facebook and Instagram both refused: the account must log in to facebook.com/instagram.com and follow the security instructions. Will need a re-run after that."
     }
   ]
 }
