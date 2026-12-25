@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T09:52:00+05:30",
+  "updated": "2026-12-25T10:44:47+05:30",
   "image_base": "https://raw.githubusercontent.com/tracesolutionsglobal/tracesolutionsglobal/main/marketing/assets/",
   "cycle": {
     "anchor": "2026-12-14",
@@ -910,6 +910,11 @@
       "when": "2026-12-25T09:52:00+05:30",
       "who": "Falcon",
       "text": "TSG morning: posted \"Restaurant website concept\" (tsg-05) to Trace Solutions Global Facebook and Instagram. Instagram permalink not saved: Windsor.ai reads are paused (Free plan allows 1 account, 5 connected)."
+    },
+    {
+      "when": "2026-12-25T10:44:47+05:30",
+      "who": "Spider-Man",
+      "text": "Sales run: 0 drafts today. Every lead with an email is in the Christmas campaign (skipped until 31 Dec) and none are due a follow-up. No lead replies in Gmail."
     }
   ]
 }
