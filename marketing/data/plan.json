@@ -896,6 +896,11 @@
       "when": "2026-12-24T18:50:00+05:30",
       "who": "Falcon",
       "text": "Posted \"No Filter\" (tsc-08) to Trace Street Clothing Facebook. No other items due today (TSG posts went out on their own schedule)."
+    },
+    {
+      "when": "2026-12-25T08:30:00+05:30",
+      "who": "War Machine",
+      "text": "Health check: all pages, jobs and Supabase fine. Still wrong: Bake Away images ba-01 (due 26 Dec) and ba-02 (27 Dec) return 404, and Bake Away Instagram needs to sign in again on Windsor.ai."
     }
   ]
 }
