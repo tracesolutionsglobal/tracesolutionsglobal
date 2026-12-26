@@ -1,0 +1,72 @@
+<!DOCTYPE html><html><head><meta charset="utf-8">
+<style>
+@font-face{font-family:PB;font-weight:700;src:url('file:///usr/share/fonts/truetype/google-fonts/Poppins-Bold.ttf')}
+@font-face{font-family:PB;font-weight:600;src:url('file:///usr/share/fonts/truetype/google-fonts/Poppins-Medium.ttf')}
+@font-face{font-family:DM;src:url('file:///usr/share/fonts/truetype/google-fonts/ofl/dmsans/DMSans[opsz,wght].ttf');font-weight:100 1000}
+body{margin:0;background:#000}</style></head><body>
+<canvas id="c" width="720" height="1280"></canvas>
+<img id="wm" src="wordmark-light.png" style="display:none">
+<script src="engine.js"></script>
+<script>
+// reel-04: Instagram-only business – the algorithm decides who sees you; a website you own. Made-up demo business: Petal & Pine (florist). Scene starts set by setStarts or defaults.
+function pill(x,y,s,a,col=P.coral,size=22,sc=1){if(a<=0)return;X.save();X.globalAlpha*=a;X.font=F(700,size);const w=X.measureText(s).width+size*1.6;X.translate(x,y);X.scale(sc,sc);X.fillStyle=col==P.coral?'rgba(251,114,80,.18)':'rgba(45,190,108,.18)';rr(-w/2,-size*1.1,w,size*2.2,size*1.1);X.fill();txt(s,0,1,size,col,700,'center');X.restore()}
+function check(x,y,r,a){A(a,()=>{X.fillStyle=P.g;X.beginPath();X.arc(x,y,r,0,7);X.fill();X.strokeStyle=P.bg;X.lineWidth=r*.16;X.lineCap='round';X.beginPath();X.moveTo(x-r*.5,y);X.lineTo(x-r*.14,y+r*.36);X.lineTo(x+r*.54,y-r*.32);X.stroke()})}
+function bubble(x,y,w,s,a,me,dy=0){A(a,()=>{X.save();X.translate(0,dy);X.font=F(500,24);const tw=Math.min(w,X.measureText(s).width+44);const bx=me?x+w-tw:x;X.fillStyle=me?'#DCF8C6':'#FFFFFF';rr(bx,y,tw,62,22);X.fill();txt(s,bx+22,y+32,24,'#012228',500);X.restore()})}
+const TILE=['#F7C6CF','#CDEFD9','#FBE7B0','#E8E6EF','#F4D9C6','#BFE3F0','#F7C6CF','#FBE7B0','#CDEFD9'];
+function flower(x,y,r,col){X.fillStyle=col;for(let i=0;i<5;i++){const a=i*1.2566;X.beginPath();X.arc(x+Math.cos(a)*r*.55,y+Math.sin(a)*r*.55,r*.45,0,7);X.fill()}X.fillStyle='#F5B841';X.beginPath();X.arc(x,y,r*.3,0,7);X.fill()}
+function profile(x,y,w,h,lt,gridK=1,link=0){const fs=w<300?19:22,gy=link>0?52:0;X.fillStyle=P.paper;X.fillRect(x,y,w,h);
+ X.fillStyle='#F7C6CF';X.beginPath();X.arc(x+60,y+70,40,0,7);X.fill();flower(x+60,y+70,30,'#E46F8A');
+ txt('petal.and.pine',x+116,y+56,fs,'#012228',700);txt('Florist · Colombo',x+116,y+88,fs-4,'rgba(1,34,40,.6)',500);
+ X.fillStyle='#012228';rr(x+20,y+130,w-40,44,12);X.fill();txt('Follow',x+w/2,y+153,18,P.paper,700,'center');
+ if(link>0)A(link,()=>{X.fillStyle='rgba(45,190,108,.18)';rr(x+20,y+188,w-40,40,12);X.fill();txt('🔗 petalandpine.lk',x+32,y+209,17,P.g2,700)});const s=(w-6)/3;for(let i=0;i<9;i++){const k=oq(pr(gridK*10,i*.4,1.5));if(k<=0)continue;const cx=x+(i%3)*(s+3),cy=y+190+gy+Math.floor(i/3)*(s+3);A(k,()=>{X.fillStyle=TILE[i];X.fillRect(cx,cy,s,s);flower(cx+s/2,cy+s/2,s*.28,['#E46F8A','#2DBE6C','#F59E0B','#8B5CF6','#E46F8A'][i%5])})}}
+function browser(x,y,w,h,url,a,fn){A(a,()=>{X.fillStyle='#000';rr(x-10,y-10,w+20,h+20,30);X.fill();X.save();rr(x,y,w,h,22);X.clip();X.fillStyle=P.paper;X.fillRect(x,y,w,h);X.fillStyle='#E8ECE9';X.fillRect(x,y,w,60);
+ X.fillStyle='#FFFFFF';rr(x+16,y+12,w-32,36,18);X.fill();X.fillStyle=P.g2;X.beginPath();X.arc(x+38,y+30,7,0,7);X.fill();txt(url,x+56,y+31,18,'#012228',600);fn&&fn(x,y+60,w,h-60);X.restore()})}
+function house(x,y,s,a,col=P.g){A(a,()=>{X.fillStyle=col;X.beginPath();X.moveTo(x,y-s);X.lineTo(x+s,y-s*.1);X.lineTo(x+s*.75,y-s*.1);X.lineTo(x+s*.75,y+s*.8);X.lineTo(x-s*.75,y+s*.8);X.lineTo(x-s*.75,y-s*.1);X.lineTo(x-s,y-s*.1);X.closePath();X.fill();X.fillStyle=P.bg;rr(x-s*.22,y+s*.25,s*.44,s*.55,s*.08);X.fill()})}
+function site(x,y,w,h,lt,t0=0){X.fillStyle='#012228';X.fillRect(x,y,w,56);flower(x+30,y+28,16,'#E46F8A');txt('Petal & Pine',x+56,y+29,20,P.paper,700);
+ const hk=oc(pr(lt,t0+.1,.4));X.fillStyle='#F7C6CF';rr(x+14,y+70,w-28,130*hk,16);X.fill();A(pr(lt,t0+.35,.3),()=>{txt('Fresh flowers,',x+32,y+112,24,'#012228',700);txt('delivered daily.',x+32,y+144,24,'#012228',700)})}
+const SERVS=[['Bouquets','from Rs 3,500'],['Wedding flowers','on request'],['Same-day delivery','Colombo']];
+const DEF=[
+ {head:"Your whole business|lives on *Instagram*?",hs:56,draw:(lt)=>{phone(360,800,330,600,oc(pr(lt,.05,.4)),(x,y,w,h)=>profile(x,y,w,h,lt,lt*.18));
+   [['♥',-1],['♥',1],['♥',-1]].forEach((s,i)=>{const k=((lt*.6+i*.33)%1);A(Math.sin(k*Math.PI)*oc(pr(lt,.6,.4)),()=>txt(s[0],360+s[1]*210+Math.sin(k*6+i)*14,1060-k*420,36+i*6,P.coral,700,'center'))})}},
+ {head:"Then an *algorithm*|decides who sees you.",hs:54,draw:(lt)=>{const cols=7,rows=6,g=78,x0=360-(cols-1)*g/2,y0=520;
+   card(150,390,420,80,oc(pr(lt,.1,.3)),40);A(oc(pr(lt,.1,.3)),()=>{X.fillStyle='#F7C6CF';rr(176,404,52,52,10);X.fill();flower(202,430,16,'#E46F8A');txt('New post',250,432,24,P.paper,700)});
+   for(let i=0;i<cols*rows;i++){const cx=x0+(i%cols)*g,cy=y0+Math.floor(i/cols)*g+30;const k=oq(pr(lt,.2+i*.012,.4));const seed=Math.sin(i*12.9898+Math.floor(lt*1.4)*78.233)*43758.5;const on=(seed-Math.floor(seed))>.72&&lt>1.0;
+    A(k*(on?1:.35),()=>{X.fillStyle=on?P.g:P.dim;X.beginPath();X.arc(cx,cy-12,13,0,7);X.fill();rr(cx-20,cy+4,40,22,11);X.fill()});if(on)glow(cx,cy,46,.25)}
+   pill(360,1080,'Shown to some. Hidden from others.',oc(pr(lt,1.4,.4)),P.coral,22)}},
+ {head:"You post… and you|*don't control* it.",hs:54,draw:(lt)=>{card(80,420,560,500,oc(pr(lt,.1,.4)),34);
+   A(oc(pr(lt,.1,.4)),()=>{X.fillStyle='#CDEFD9';rr(110,450,500,250,22);X.fill();flower(360,575,70,'#E46F8A');txt('Who sees this post?',110,750,26,P.paper,700)});
+   const k=oc(pr(lt,.6,.4));A(k,()=>{X.fillStyle=P.card2;rr(110,790,500,70,35);X.fill();const kx=lerp(150,570,.5+.45*Math.sin(lt*5));X.fillStyle=P.dim;X.beginPath();X.arc(kx,825,24,0,7);X.fill()});
+   const b=back(pr(lt,1.2,.4));if(b>0)pill(360,1010,'🔒 Not up to you',1,P.coral,26,b)}},
+ {head:"A website is|*different*.",hs:66,draw:(lt)=>{const k=back(pr(lt,.15,.55));glow(360,760,380*Math.min(1,k),.3);
+   if(k>0){X.save();X.translate(360,760);X.scale(k,k);X.translate(-360,-760);browser(110,470,500,580,'petalandpine.lk',1,(x,y,w,h)=>{site(x,y,w,h,lt,.3);
+    for(let i=0;i<3;i++){const q=oq(pr(lt,.8+i*.15,.4));X.fillStyle='#EEF3EF';rr(x+14,y+216+i*88,(w-28)*q,74,14);X.fill()}});X.restore()}
+   const sw=pr(lt,.7,.8);if(sw>0&&sw<1){X.save();X.globalCompositeOperation='lighter';const gx=lerp(-100,820,io(sw));const g=X.createLinearGradient(gx-80,0,gx+80,0);g.addColorStop(0,'rgba(255,255,255,0)');g.addColorStop(.5,'rgba(255,255,255,.25)');g.addColorStop(1,'rgba(255,255,255,0)');X.fillStyle=g;X.fillRect(0,460,720,600);X.restore()}}},
+ {head:"It's *yours*.",hs:76,draw:(lt)=>{const k=back(pr(lt,.15,.5));if(k>0){X.save();X.translate(360,660);X.scale(k,k);glow(0,0,240,.35);house(0,0,120,1);X.restore()}
+   A(oc(pr(lt,.5,.4)),()=>{card(130,880,460,90,1,45);txt('petalandpine.lk',360,926,30,P.paper,700,'center')});
+   const b=back(pr(lt,.9,.4));if(b>0)pill(360,1050,'Owned by you',1,P.g,26,b);spark(360,660,lt,.3,12)}},
+ {head:"Your *services*.|Your *prices*.",hs:58,draw:(lt)=>{phone(360,820,340,620,1,(x,y,w,h)=>{site(x,y,w,h,99);
+   SERVS.forEach((s,i)=>{const k=oq(pr(lt,.2+i*.3,.45));A(k,()=>{X.save();X.translate((1-k)*60,0);const yy=y+216+i*96;X.fillStyle='#EEF3EF';rr(x+14,yy,w-28,82,14);X.fill();X.fillStyle=TILE[i];rr(x+24,yy+11,60,60,10);X.fill();flower(x+54,yy+41,18,'#E46F8A');
+    txt(s[0],x+98,yy+30,20,'#012228',700);txt(s[1],x+98,yy+58,18,P.g2,700);X.restore()})})})}},
+ {head:"A *message* button.",hs:62,draw:(lt)=>{phone(360,820,340,620,1,(x,y,w,h)=>{site(x,y,w,h,99);SERVS.forEach((s,i)=>{const yy=y+216+i*96;X.fillStyle='#EEF3EF';rr(x+14,yy,w-28,82,14);X.fill();txt(s[0],x+98,yy+30,20,'#012228',700)});
+   const b=back(pr(lt,.1,.35));const press=lt>.45&&lt<.6?.93:1;if(b>0){X.save();X.translate(x+w/2,y+h-60);X.scale(b*press,b*press);X.fillStyle='#25D366';X.shadowColor='rgba(37,211,102,.6)';X.shadowBlur=30;rr(-140,-32,280,64,32);X.fill();X.shadowBlur=0;txt('Message us',0,2,22,'#012228',700,'center');X.restore()}
+   const c=oc(pr(lt,.6,.3));A(c,()=>{X.fillStyle='rgba(236,229,221,1)';X.fillRect(x,y+h*(1-c),w,h*c)});
+   if(c>=1){X.fillStyle='#075E54';X.fillRect(x,y,w,64);txt('Petal & Pine',x+24,y+33,22,P.paper,700);
+    const q=back(pr(lt,.8,.3));bubble(x+16,y+90,w-32,'Hi! Roses for Friday?',oc(pr(lt,.8,.25)),true,(1-q)*20);
+    const q2=back(pr(lt,1.1,.3));bubble(x+16,y+170,w-32,'Yes! Which colour?',oc(pr(lt,1.1,.25)),false,(1-q2)*20)}});
+   tap(360,1070,lt,.4)}},
+ {head:"Found on *Google*,|any time.",hs:58,draw:(lt)=>{searchBar(56,420,608,'florist near me',lt,.05,.5,oc(pr(lt,.0,.25)));
+   const k1=oq(pr(lt,.6,.4));resultRow(56,560,608,'Petal & Pine','Florist · Website · Message us',k1,oc(pr(lt,.9,.3)),'P');
+   resultRow(56,676,608,'Another florist','Florist · 4 km',oq(pr(lt,.7,.4))*.6,0,'A');tap(610,608,lt,1.1);spark(610,608,lt,1.15,10);
+   A(oc(pr(lt,.5,.4)),()=>{const a=lt*1.2;X.strokeStyle=P.mint;X.lineWidth=5;X.beginPath();X.arc(360,920,60,0,7);X.stroke();X.lineCap='round';X.beginPath();X.moveTo(360,920);X.lineTo(360+Math.cos(a)*44,920+Math.sin(a)*44);X.stroke();X.beginPath();X.moveTo(360,920);X.lineTo(360+Math.cos(a/12)*28,920+Math.sin(a/12)*28);X.stroke()});
+   A(oc(pr(lt,.8,.4)),()=>txt('Day or night.',360,1030,30,P.mint,600,'center'))}},
+ {head:"Keep Instagram.|Link it to a *home*.",hs:56,draw:(lt)=>{phone(210,800,270,500,1,(x,y,w,h)=>profile(x,y,w,h,lt,99,oc(pr(lt,.4,.35))));
+   const ak=io(pr(lt,.8,.6));if(ak>0){X.strokeStyle=P.g;X.lineWidth=5;X.setLineDash([12,10]);X.lineDashOffset=-lt*40;X.beginPath();X.moveTo(358,800);X.lineTo(lerp(358,440,ak),800);X.stroke();X.setLineDash([]);if(ak>=1){X.fillStyle=P.g;X.beginPath();X.moveTo(458,800);X.lineTo(436,786);X.lineTo(436,814);X.fill()}}
+   const b=back(pr(lt,1.3,.45));if(b>0){X.save();X.translate(560,800);X.scale(b,b);glow(0,0,170,.3);card(-95,-120,190,240,1,30);house(0,-20,52,1);txt('Your site',0,78,22,P.paper,700,'center');X.restore()}}},
+ {head:"Built for you in|*1–2 days*.",hs:58,draw:(lt)=>{const k=back(pr(lt,.2,.6));glow(360,640,300*k,.3);logo(360,620,520*Math.min(1,k),oc(pr(lt,.2,.4)));
+   ['Your services and prices','A message button','Found on Google'].forEach((s,i)=>{const q=oq(pr(lt,.8+i*.3,.45));A(q,()=>{X.save();X.translate((1-q)*40,0);check(170,800+i*80,18,1);txt(s,204,801+i*80,28,P.paper,600);X.restore()})})}},
+ {draw:(lt)=>endCard(lt,'Build your free concept','tracesolutionsglobal.com',['Build your free','website concept'])}
+];
+window.SCENES=DEF.map((s,i)=>Object.assign({},s,{t0:(window.STARTS||[0,2.4,4.6,6.8,8.2,9.2,11.0,12.4,14.6,17.6,20.6])[i]}));
+function fixDur(){const S=window.SCENES;S.forEach((s,i)=>{s.dur=i+1<S.length?S[i+1].t0-s.t0:99})}fixDur();
+window.setStarts=(a)=>{window.SCENES.forEach((s,i)=>s.t0=a[i]);fixDur()};
+</script></body></html>

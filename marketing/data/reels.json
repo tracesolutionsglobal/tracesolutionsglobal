@@ -59,6 +59,104 @@
       "html": "marketing/reels/reel-03.html",
       "video": "https://raw.githubusercontent.com/tracesolutionsglobal/tracesolutionsglobal/main/marketing/assets/reels/reel-03.mp4",
       "notes": "2026-12-26 00:05 Asia/Colombo: not posted. No owner reply by midnight, but the reel has no voiceover (voice file could not be made: ElevenLabs out of credits). Owner emailed. Post after it is voiced, or if the owner explicitly says to post it as is."
+    },
+    {
+      "id": "reel-04",
+      "date": "2026-12-26",
+      "concept": "Instagram-only business: the algorithm decides who sees you; a website you own",
+      "status": "awaiting_approval",
+      "voice_status": "needs_voice",
+      "note": "Voiceover generated in ElevenLabs (Lowen, eleven_v4, one take, 26.9 s) but the MP3 download is blocked from the cloud workspace (host not allowed). Rendered with music and sound effects only. Scene starts ARE taken from the real word timings, so the voice can be muxed in without re-timing: reel_audio.py events (in this entry) + voice.mp3, then ffmpeg mux.",
+      "script": "Your whole business lives on Instagram? Then an algorithm decides who sees you. You post, and you don't control who sees it. A website is different. It's yours. Your services, your prices, a message button, found on Google, any time. Keep Instagram, and link it to a home you own. Trace Solutions Global builds it in one to two days. Build your free website concept today, at tracesolutionsglobal dot com.",
+      "caption": "On Instagram, an algorithm decides who sees your posts. A website is yours: your services, your prices, a message button, found on Google any time. Keep Instagram and link it to a home you own. Build your free website concept today: tracesolutionsglobal.com #SmallBusiness #SriLanka #WebDesign #InstagramBusiness",
+      "html": "marketing/reels/reel-04.html",
+      "video": "https://raw.githubusercontent.com/tracesolutionsglobal/tracesolutionsglobal/main/marketing/assets/reels/reel-04.mp4",
+      "voice": {
+        "flow": "https://elevenlabs.io/app/flows/ucbBd201UxPSlAHqeGlV",
+        "history": "https://elevenlabs.io/app/speech-synthesis/text-to-speech?historyItemId=W3X6KkDGIcGIgTB9r4wD",
+        "generation_id": "mFN43IXjaJlVfyBXDskA",
+        "duration_secs": 26.88
+      },
+      "starts": [
+        0,
+        2.55,
+        5.2,
+        8.0,
+        9.65,
+        10.85,
+        12.9,
+        14.3,
+        16.05,
+        19.2,
+        22.4
+      ],
+      "events": {
+        "dur": 29.5,
+        "whoosh": [
+          2.55,
+          5.2,
+          8.0,
+          9.65,
+          10.85,
+          12.9,
+          14.3,
+          16.05,
+          19.2,
+          22.4
+        ],
+        "pop": [
+          0.15,
+          2.75,
+          3.95,
+          10.6,
+          11.05,
+          11.35,
+          11.65,
+          13.0,
+          14.9,
+          16.45,
+          17.35,
+          20.0,
+          20.3,
+          20.6,
+          23.3
+        ],
+        "ping": [
+          13.7,
+          14.0
+        ],
+        "click": [
+          [
+            14.35,
+            6,
+            0.08
+          ],
+          [
+            13.35,
+            1,
+            0.1
+          ],
+          [
+            15.4,
+            1,
+            0.1
+          ]
+        ],
+        "boom": [
+          8.15
+        ],
+        "fail": [
+          6.4
+        ],
+        "chime": [
+          19.45,
+          22.5
+        ],
+        "riser": [
+          7.2,
+          18.4
+        ]
+      }
     }
   ]
 }
