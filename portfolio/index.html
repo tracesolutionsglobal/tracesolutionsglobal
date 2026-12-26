@@ -41,7 +41,7 @@ main,footer{position:relative;z-index:1}
 
 /* ---------- loader ---------- */
 .no-js #loader{display:none}
-#loader{animation:loaderFailsafe 0s linear 8s forwards;position:fixed;inset:0;z-index:100;background:#02040a;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px;transition:opacity .7s ease,visibility .7s}
+#loader{animation:loaderFailsafe 0s linear 3s forwards;position:fixed;inset:0;z-index:100;background:#02040a;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px;transition:opacity .7s ease,visibility .7s}
 #loader.done{opacity:0;visibility:hidden}
 @keyframes loaderFailsafe{to{opacity:0;visibility:hidden}}
 .pct{font-size:clamp(72px,12vw,128px);font-weight:800;letter-spacing:-4px;line-height:1}
@@ -270,7 +270,7 @@ footer ul a:hover{color:#fff}
 .exp p{font-size:13.5px;color:var(--muted);margin-top:12px;flex:1}
 .exp .chip{align-self:flex-start;margin-top:14px;font-size:11.5px;font-weight:700;color:#fde68a;background:rgba(250,204,21,.12);border:1px solid rgba(250,204,21,.3);padding:5px 10px;border-radius:999px}
 .cert{grid-row:span 2;padding:14px;border-radius:18px;background:linear-gradient(180deg,rgba(15,23,42,.85),rgba(8,12,26,.85));border:1px solid var(--line2)}
-.cert .shot{border-radius:12px;overflow:hidden;background:#fff}
+.cert .shot{border-radius:12px;overflow:hidden;background:#fff;aspect-ratio:1040/720}.cert .shot img{width:100%;height:100%;object-fit:cover}
 .cert .ty{font-size:11.5px;font-weight:700;letter-spacing:1px;color:var(--blue3);margin:14px 4px 2px}
 .cert h4{font-size:18px;font-weight:800;margin:0 4px 4px}
 .cert p{font-size:13.5px;color:var(--muted);margin:0 4px 6px}
@@ -286,6 +286,8 @@ footer ul a:hover{color:#fff}
 .now-label .dot{width:8px;height:8px;border-radius:50%;background:#22c55e;box-shadow:0 0 0 4px rgba(34,197,94,.18)}
 .role-main{font-size:clamp(20px,2.3vw,26px);font-weight:800;line-height:1.25;letter-spacing:-.3px;color:#fff;padding-left:16px;border-left:3px solid var(--blue2);margin-bottom:14px}
 .role-main small{display:block;font-size:14px;font-weight:600;color:var(--blue3);letter-spacing:0;margin-top:4px}
+a.tsg{color:inherit;text-decoration:underline;text-decoration-color:rgba(147,197,253,.45);text-underline-offset:3px;transition:color .2s}a.tsg:hover{color:#fff;text-decoration-color:#fff}
+.h1sub{display:block;font-size:.42em;letter-spacing:-.8px;line-height:1.15;margin-top:8px;color:#fff}
 .role-prev{margin-top:18px;font-size:13px;line-height:1.75;color:var(--dim)}
 .role-prev b{color:#cbd5e1;font-weight:700;margin-right:6px;font-size:11px;letter-spacing:1.5px;text-transform:uppercase}
 </style>
@@ -316,16 +318,17 @@ footer ul a:hover{color:#fff}
 <!-- HOME -->
 <section id="home">
   <div>
-    <h1 class="h1"><span class="grad">Welcome to</span><br>My Portfolio</h1>
+    <h1 class="h1"><span class="grad">Azaam Dilshan</span><br><span class="h1sub">Sales &amp; Customer Success Manager</span></h1>
     <div class="roles">
       <div class="now-label"><span class="dot"></span>CURRENTLY</div>
-      <div class="role-main">Sales Manager<small>Trace Solutions Global</small></div>
+      <div class="role-main">Sales Manager<small><a class="tsg" href="https://tracesolutionsglobal.com" target="_blank" rel="noopener">Trace Solutions Global ↗</a></small></div>
       <div class="role-main">Senior Customer Success Executive (Sales)<small>INTERVEST · UK Travel Insurance</small></div>
       <p class="role-prev"><b>Previously</b> Marketing Growth Business Partner · Senior Network Support Engineer · Customer Success Specialist · Customer Service Team Lead · Network Support Engineer · Customer Service Representative</p>
     </div>
-    <p class="lead">I'm a customer-focused professional with 6+ years across customer success, sales and technical support. I manage client relationships from the first quote through renewal, and I've generated more than 5,000 leads. I'm organised, fluent and calm under pressure.</p>
+    <p class="lead">I'm a customer-focused professional with 6+ years across customer success, sales and technical support. I manage client relationships from the first quote through renewal, and I've generated more than 5,000 leads. I'm organised, calm under pressure and fluent in English.</p>
     <div class="btns">
       <a class="btn pri" href="#portfolio">View My Work <svg class="i" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      <a class="btn gho" href="../assets/profile/Thuwan_Azaam_Dilshan_CV.pdf" download="Thuwan_Azaam_Dilshan_CV.pdf">Download CV <svg class="i" viewBox="0 0 24 24"><path d="M12 3v12M7 10l5 5 5-5M5 21h14"/></svg></a>
       <a class="btn gho" href="#contact">Contact Me <svg class="i" viewBox="0 0 24 24"><path d="M22 2 11 13M22 2l-7 20-4-9-9-4z"/></svg></a>
     </div>
     <div class="findme">
@@ -367,8 +370,8 @@ footer ul a:hover{color:#fff}
     </div>
     <div class="me reveal"><img src="../assets/profile/azaam.jpg" alt="Thuwan Azaam Dilshan"></div>
     <div class="reveal">
-      <p>I'm currently a <b>Senior Customer Success Executive (Sales)</b> at INTERVEST, selling UK travel insurance and looking after each client from the first quote through to renewal.</p>
-      <p>Before that I worked in <b>network support and customer success</b> for Australian and Sri Lankan telecom clients, led a <b>45-agent team</b>, and helped Flowmingo AI grow with <b>3,500+ new leads</b>. Today I'm also <b>Sales Manager</b> at Trace Solutions Global, where I lead a remote sales team of 10–12 and have delivered <b>55 client website projects</b>.</p>
+      <p>I'm <b>Sales Manager</b> at <a class="tsg" href="https://tracesolutionsglobal.com" target="_blank" rel="noopener">Trace Solutions Global ↗</a>, where I lead a remote sales team of 10–12. We've delivered <b>55 client websites</b>, about 35 of them for UK, US and Australian clients (roughly <b>$35,000 in overseas sales</b>). Alongside that I'm a <b>Senior Customer Success Executive (Sales)</b> at INTERVEST, selling UK travel insurance and looking after each client from the first quote through to renewal.</p>
+      <p>Before that I worked in <b>network support and customer success</b> for Australian and Sri Lankan telecom clients, kept my <b>QA score above 80%</b> at Superloop, led a <b>45-agent team</b>, and helped Flowmingo AI grow with <b>3,500+ new leads</b>.</p>
       <a class="btn gho sm" href="#portfolio"><svg class="i" viewBox="0 0 24 24"><path d="m8 6-6 6 6 6M16 6l6 6-6 6"/></svg> View Experience ↗</a>
     </div>
   </div>
@@ -402,7 +405,7 @@ footer ul a:hover{color:#fff}
         <a class="play" href="#portfolio" data-go="experience" aria-label="See experience"><svg class="i" viewBox="0 0 24 24" style="fill:#000;stroke:none"><path d="M8 5v14l11-7z"/></svg></a>
       </div>
       <ol class="tracks">
-        <li><span class="no">1</span><span>Sales Manager<small>Trace Solutions Global</small></span><span class="t">2026 –</span></li>
+        <li><span class="no">1</span><span>Sales Manager<small><a class="tsg" href="https://tracesolutionsglobal.com" target="_blank" rel="noopener">Trace Solutions Global ↗</a></small></span><span class="t">2026 –</span></li>
         <li><span class="no">2</span><span>Senior Customer Success Executive (Sales)<small>INTERVEST</small></span><span class="t">2026 –</span></li>
         <li><span class="no">3</span><span>Marketing Growth Business Partner<small>Flowmingo AI</small></span><span class="t">2025–26</span></li>
         <li><span class="no">4</span><span>Senior Network Support Engineer<small>Superloop Communications</small></span><span class="t">2024–26</span></li>
@@ -427,7 +430,7 @@ footer ul a:hover{color:#fff}
   <div class="pane on" id="tab-experience" role="tabpanel" aria-labelledby="t-experience" tabindex="0"><div class="grid" id="expGrid"></div></div>
 
   <div class="pane" id="tab-certs" role="tabpanel" aria-labelledby="t-certs" tabindex="0"><div class="grid">
-    <div class="cert"><div class="shot"><img loading="lazy" src="../assets/profile/cert-ec-council-devsecops.jpg" alt="EC-Council Certificate of Achievement, DevSecOps in Security"></div><div class="ty">EC-COUNCIL · CODERED · DEC 2022</div><h4>DevSecOps in Security</h4><p>Certificate of Achievement for completing the course.</p></div>
+    <div class="cert"><div class="shot"><img src="../assets/profile/cert-ec-council-devsecops.jpg" alt="EC-Council Certificate of Achievement, DevSecOps in Security"></div><div class="ty">EC-COUNCIL · CODERED · DEC 2022</div><h4>DevSecOps in Security</h4><p>Certificate of Achievement for completing the course.</p></div>
     <div class="svc"><div class="em">🏆</div><h4>Best Performer</h4><p>Superloop Sri Lanka, 2024.</p></div>
     <div class="svc"><div class="em">🌐</div><h4>Cisco CCNA</h4><p>Course completed.</p></div>
     <div class="svc"><div class="em">🎤</div><h4>Toastmasters Gavelier</h4><p>Best Impromptu Speaker.</p></div>
@@ -435,7 +438,7 @@ footer ul a:hover{color:#fff}
   </div></div>
 
   <div class="pane" id="tab-projects" role="tabpanel" aria-labelledby="t-projects" tabindex="0">
-    <p class="pane-note">As Sales Manager at <b>Trace Solutions Global</b>, my team sells and delivers websites for small businesses: 55 client projects so far. A few of the sites we've built:</p>
+    <p class="pane-note">As Sales Manager at <b><a class="tsg" href="https://tracesolutionsglobal.com" target="_blank" rel="noopener">Trace Solutions Global ↗</a></b>, my team sells and delivers websites for small businesses: 55 client projects so far. A few of the sites we've built:</p>
     <div class="grid" id="projGrid"></div>
   </div>
 
@@ -506,6 +509,7 @@ const P = [
   ["Saffron & Coal","Restaurant","mandi-house","demos/mandi-house/","A warm restaurant site with a full menu, food gallery and a table booking form that goes straight to WhatsApp."],
   ["Cocoon Arch","Architecture Studio","cocoon-arch","https://cocoon-arch.vercel.app/","An immersive 3D site where scrolling turns a blueprint into a finished home, with a 3D project carousel."],
   ["New Mart","Supermarket","new-mart","demos/new-mart/","Weekly deals, twelve aisles with live search, delivery slots and a Smart Basket that turns a recipe into a cart."],
+  ["Lamp Login","Interactive Concept","lamp-login","demos/lamp-login/","A playful sign-in page: pull the lamp cord to light up the room and reveal the login form."],
   ["Grove Dashboard","Web App","team-dashboard","demos/team-dashboard/","A team dashboard with frosted-glass cards, live-counting stats and screens that slide between each other."]
 ];
 const esc = s => String(s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
@@ -517,16 +521,16 @@ document.getElementById("projGrid").innerHTML = P.map(([t,ty,img,url,d]) => {
 }).join("");
 
 const E = [
-  ["Trace Solutions Global","TS","#1fa45a","Sales Manager","Aug 2026 – Present · Sri Lanka · Remote","Manage a remote team of 10–12 running outbound calls to turn business leads into mobile-first websites, online stores, booking systems and marketing automations for SMB clients in the UK, US, Australia and Sri Lanka. Grew the business to 55 client website projects to date.","55 projects"],
-  ["INTERVEST","IN","#2563eb","Sales Executive | Senior Customer Success Executive, Travel Insurance (UK)","Jun 2026 – Present · Sri Lanka","Sell travel insurance policies to UK customers, advising on cover and eligibility in line with UK insurance regulations and GDPR. Manage each client from quote through renewal. Sold over £53,000 in policies in six months.","£53,000+ sold"],
+  ["Trace Solutions Global","TS","#1fa45a","Sales Manager","Aug 2026 – Present · Sri Lanka · Remote","Manage a remote team of 10–12 running outbound calls to turn business leads into mobile-first websites, online stores, booking systems and marketing automations for SMB clients in the UK, US, Australia and Sri Lanka. Delivered 55 client websites to date, about 35 of them for UK, US and Australian clients, with overseas deals from $600 to $2,000 (roughly $35,000 in overseas sales).","55 websites · ~$35k overseas","https://tracesolutionsglobal.com"],
+  ["INTERVEST","IN","#2563eb","Sales Executive | Senior Customer Success Executive, Travel Insurance (UK)","Jun 2026 – Present · Sri Lanka","Handle up to 8–10 UK customer calls a day, selling travel insurance policies from about £25 to £3,000 and advising on cover and eligibility in line with UK insurance regulations and GDPR. Manage each client from quote through renewal. Sold over £53,000 in policies in six months.","£53,000+ sold"],
   ["Flowmingo AI","FA","#7c3aed","Marketing Growth Business Partner","Nov 2025 – May 2026 · Remote","Promoted Flowmingo AI's hiring platform to partners. Generated 3,500+ leads and converted 5–8% into new customers within two months.","3,500+ leads"],
-  ["Superloop Communications","SL","#0891b2","Senior Network Support Engineer | Customer Success Specialist","Mar 2024 – Jun 2026 · Hybrid","Started as a Network Support Engineer resolving SIP/network issues within SLA, then moved into a commission-based customer success role, handling 20–25 client calls daily and retaining 35–46% of at-risk customers through proactive offers.","🏆 Best Performer 2024"],
+  ["Superloop Communications","SL","#0891b2","Senior Network Support Engineer | Customer Success Specialist","Mar 2024 – Jun 2026 · Hybrid","Started as a Network Support Engineer resolving SIP/network issues within SLA, then moved into a commission-based customer success role, handling 20–25 client calls daily and retaining 35–46% of at-risk customers through proactive offers. Held a QA score above 80% for the final six months.","🏆 Best Performer 2024 · QA 80%+"],
   ["Exetel Communications","EX","#db2777","Network Support Engineer (Level 1)","May 2023 – Mar 2024 · Hybrid","Level 1 network support for Exetel, an Australian internet and fiber provider: troubleshooting FTTP, FTTH, FTTC, FTTB and FTTN connections with customers, handling diagnostics, activations and escalations.",""],
   ["FBC Asia Pacific Lanka","FB","#ea580c","Customer Service Team Lead","Aug 2022 – Jun 2023","Led a team of 45 agents on an outbound call centre for Sri Lanka Insurance: team meetings, coaching and escalation handling, driving daily and monthly targets while keeping calls compliant.","45-agent team"],
   ["Infotech Group","IG","#16a34a","Customer Service Representative","Sep 2020 – Jul 2022","Supported Mobitel, a Sri Lankan mobile and internet provider: prepaid, postpaid and paid services. Handled up to 150 calls a day as a single agent while maintaining CSAT.","150 calls/day"]
 ];
-document.getElementById("expGrid").innerHTML = E.map(([co,ab,col,role,when,d,chip]) => `<article class="exp reveal"><div class="top2"><span class="co2" style="background:${col}">${ab}</span><span class="when">${esc(when)}</span></div>
-  <h4>${esc(role)}</h4><div class="at">${esc(co)}</div><p>${esc(d)}</p>${chip ? `<span class="chip">${esc(chip)}</span>` : ""}</article>`).join("");
+document.getElementById("expGrid").innerHTML = E.map(([co,ab,col,role,when,d,chip,url]) => `<article class="exp reveal"><div class="top2"><span class="co2" style="background:${col}">${ab}</span><span class="when">${esc(when)}</span></div>
+  <h4>${esc(role)}</h4><div class="at">${url ? `<a class="tsg" href="${url}" target="_blank" rel="noopener">${esc(co)} ↗</a>` : esc(co)}</div><p>${esc(d)}</p>${chip ? `<span class="chip">${esc(chip)}</span>` : ""}</article>`).join("");
 
 /* ---------- tech stack ---------- */
 const T = [["Salesforce","SF","#00a1e0"],["HubSpot","HS","#ff7a59"],["Zoho","ZO","#e42527"],["Google Workspace","GW","#4285f4"],["MS Office","MS","#d83b01"],["Cisco Networking","CC","#049fd9"]];
@@ -555,11 +559,11 @@ imgs.forEach(im => { if (im.complete) loaded++; else { im.addEventListener("load
 const n = document.getElementById("pctn"), bar = document.getElementById("pctb"), L = document.getElementById("loader");
 const t0 = performance.now();
 (function tick(){
-  const real = loaded / total * 100, minT = Math.min((performance.now() - t0) / 1600 * 100, 100);
+  const real = loaded / total * 100, minT = Math.min((performance.now() - t0) / 700 * 100, 100);
   const target = Math.min(real, minT, 100);
   shown += (target - shown) * .12 + (target > shown ? .4 : 0); shown = Math.min(shown, target);
   n.textContent = Math.round(shown); bar.style.width = shown + "%";
-  if (shown >= 99.5 || performance.now() - t0 > 6000) { n.textContent = 100; bar.style.width = "100%"; setTimeout(() => { L.classList.add("done"); }, 250); return; }
+  if (shown >= 99.5 || performance.now() - t0 > 2200) { n.textContent = 100; bar.style.width = "100%"; setTimeout(() => { L.classList.add("done"); }, 250); return; }
   requestAnimationFrame(tick);
 })();
 
