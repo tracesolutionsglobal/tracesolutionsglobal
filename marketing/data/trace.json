@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T10:44:47+05:30",
+  "updated": "2026-12-26T08:25:00+05:30",
   "name": "TRACE",
   "note": "Counts and plain summaries only. Names and contact details stay in Supabase and Gmail.",
   "pipeline": {
@@ -33,8 +33,8 @@
       "summary": "Second website concept built: a vegetarian restaurant in Colombo (menu by time of day, WhatsApp order builder). The pull request is open for review. Last week's gym concept is still not merged, so no leads were moved to Demo ready."
     },
     "oshan": {
-      "last_run": "2026-12-25T08:30:00+05:30",
-      "summary": "All 13 pages up, Supabase healthy, all 12 TRACE and marketing jobs enabled and none failed. 6 of 8 post images for the next 3 days are in place; Bake Away's ba-01 (due tomorrow, 26 Dec) and ba-02 (27 Dec) are still missing. Bake Away Instagram still needs to sign in again."
+      "last_run": "2026-12-26T08:25:00+05:30",
+      "summary": "All 13 pages up, Supabase healthy, all 12 TRACE and marketing jobs enabled and none failed. New: Trace Solutions Global Facebook and Instagram refused last night's post and need the owner to log in. Still wrong: Bake Away images ba-01 (due today) and ba-02 (tomorrow) missing, Bake Away Instagram needs to sign in, two reels held with no voiceover."
     },
     "gaya": {
       "last_run": "2026-12-20T18:40:00+05:30",
@@ -42,13 +42,14 @@
     }
   },
   "ops": {
-    "checked": "2026-12-25T08:30:00+05:30",
+    "checked": "2026-12-26T08:25:00+05:30",
     "ok": false,
     "problems": [
-      "Bake Away's next two posts still have no image in the repo: ba-01 (due tomorrow, 26 Dec) and ba-02 (27 Dec) both return 404. Export the photos from Canva and add marketing/assets/ba/ba-01.jpg and ba-02.jpg, or Falcon will skip both posts.",
-      "Bake Away Instagram (bake_away_sl) still needs to sign in again on Windsor.ai (password changed). Bake Away posts go to Facebook only until the owner reconnects it in Windsor.ai.",
-      "Christmas outreach on 24 Dec ran out of Firecrawl credits after 22 Google checks, so 41 new leads were not double-checked for an existing website.",
-      "Vision reported on 20 Dec that Windsor.ai paused data reads (free plan allows 1 connected account, 4 are connected), so there are no insights numbers until the plan is upgraded or accounts reduced."
+      "Trace Solutions Global Facebook and Instagram refused last night's post (tsg-06, 25 Dec): the account must log in at facebook.com and instagram.com and follow the security instructions. Today's tsg-07 (9:47 AM) and tsg-08 (4:47 PM) will fail the same way until then.",
+      "Bake Away's post for today (ba-01, 26 Dec) and tomorrow's (ba-02, 27 Dec) still have no image in the repo (404). Export them from Canva and add marketing/assets/ba/ba-01.jpg and ba-02.jpg, or Falcon will skip both posts.",
+      "Bake Away Instagram (bake_away_sl) still needs to sign in again on Windsor.ai (password changed). Bake Away posts go to Facebook only until it is reconnected.",
+      "Reels reel-02 and reel-03 are held with no voiceover (ElevenLabs out of credits). Top up ElevenLabs, or reply to the approval email saying to post them as they are.",
+      "Windsor.ai data reads are paused (free plan allows 1 connected account), so there are no insights numbers until the plan is upgraded or accounts reduced."
     ],
     "pages": [
       {
@@ -134,12 +135,12 @@
       {
         "name": "Trace Solutions Global",
         "channel": "Facebook",
-        "status": "connected"
+        "status": "needs sign-in"
       },
       {
         "name": "Trace Solutions Global",
         "channel": "Instagram",
-        "status": "connected"
+        "status": "needs sign-in"
       },
       {
         "name": "Trace Street Clothing",
@@ -172,13 +173,13 @@
         "name": "Falcon daily posting (7 PM)",
         "enabled": true,
         "last_status": "succeeded",
-        "last_run": "2026-12-24T18:49:48+05:30"
+        "last_run": "2026-12-25T18:50:02+05:30"
       },
       {
         "name": "Falcon TSG twice daily (9:47 and 4:47 PM)",
         "enabled": true,
         "last_status": "succeeded",
-        "last_run": "2026-12-24T16:50:51+05:30"
+        "last_run": "2026-12-25T16:50:46+05:30"
       },
       {
         "name": "Marketing team Sundays (Captain America, Scarlet Witch, Hawkeye, Vision)",
@@ -190,25 +191,25 @@
         "name": "Daily concept reel: make + send for approval",
         "enabled": true,
         "last_status": "succeeded",
-        "last_run": "2026-12-24T11:13:45+05:30"
+        "last_run": "2026-12-25T11:13:46+05:30"
       },
       {
         "name": "Daily concept reel: post at midnight",
         "enabled": true,
         "last_status": "succeeded",
-        "last_run": "2026-12-25T00:03:23+05:30"
+        "last_run": "2026-12-26T00:03:33+05:30"
       },
       {
         "name": "War Machine daily health check",
         "enabled": true,
         "last_status": "running",
-        "last_run": "2026-12-25T08:14:03+05:30"
+        "last_run": "2026-12-26T08:13:58+05:30"
       },
       {
         "name": "Doctor Strange new enquiries",
         "enabled": true,
         "last_status": "succeeded",
-        "last_run": "2026-12-24T09:23:28+05:30"
+        "last_run": "2026-12-25T09:23:36+05:30"
       },
       {
         "name": "Black Widow weekly leads",
@@ -220,13 +221,13 @@
         "name": "Christmas outreach (Black Widow + Spider-Man)",
         "enabled": true,
         "last_status": "succeeded",
-        "last_run": "2026-12-24T10:40:00+05:30"
+        "last_run": "2026-12-25T10:39:51+05:30"
       },
       {
         "name": "Spider-Man sales drafts",
         "enabled": true,
         "last_status": "succeeded",
-        "last_run": "2026-12-22T10:43:20+05:30"
+        "last_run": "2026-12-25T10:43:28+05:30"
       },
       {
         "name": "Iron Man weekly website concept",

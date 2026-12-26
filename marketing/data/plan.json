@@ -921,6 +921,11 @@
       "when": "2026-12-25T16:53:00+05:30",
       "who": "Falcon",
       "text": "TSG evening: \"Booking app concept\" (tsg-06) not posted. Facebook and Instagram both refused: the account must log in to facebook.com/instagram.com and follow the security instructions. Will need a re-run after that."
+    },
+    {
+      "when": "2026-12-26T08:25:00+05:30",
+      "who": "War Machine",
+      "text": "Health check: all pages, jobs and Supabase fine. New: Trace Solutions Global Facebook and Instagram need the owner to log in (tsg-06 refused 25 Dec; today's TSG posts at risk). Still wrong: Bake Away images ba-01 (due today) and ba-02 (27 Dec) return 404, Bake Away Instagram needs to sign in, reels 02 and 03 held without voiceover."
     }
   ]
 }
