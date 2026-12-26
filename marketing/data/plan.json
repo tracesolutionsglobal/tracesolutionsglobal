@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T16:53:00+05:30",
+  "updated": "2026-12-26T09:55:00+05:30",
   "image_base": "https://raw.githubusercontent.com/tracesolutionsglobal/tracesolutionsglobal/main/marketing/assets/",
   "cycle": {
     "anchor": "2026-12-14",
@@ -506,11 +506,12 @@
       "title": "Social media management",
       "image": "tsg/tsg-07-social.jpg",
       "caption": "New year, a page that posts itself. 📅\nWe plan, design and post your Facebook and Instagram content every week, so your business stays visible while you run it.\n\nBuild a free concept of your website in 2 minutes 👉 tracesolutionsglobal.com\n\n#TraceSolutionsGlobal #WebDesign #SmallBusiness #WebsiteDesign #SriLankaBusiness",
-      "status": "ready",
+      "status": "failed",
       "made_by": "Scarlet Witch",
       "posted": {},
       "slot": "morning",
-      "approved": "2026-12-22"
+      "approved": "2026-12-22",
+      "error": "Facebook and Instagram need sign-in: Facebook session expired (password/security change) - reconnect at onboard.windsor.ai; Instagram: log in to instagram.com and follow the instructions"
     },
     {
       "id": "ba-05",
@@ -926,6 +927,11 @@
       "when": "2026-12-26T08:25:00+05:30",
       "who": "War Machine",
       "text": "Health check: all pages, jobs and Supabase fine. New: Trace Solutions Global Facebook and Instagram need the owner to log in (tsg-06 refused 25 Dec; today's TSG posts at risk). Still wrong: Bake Away images ba-01 (due today) and ba-02 (27 Dec) return 404, Bake Away Instagram needs to sign in, reels 02 and 03 held without voiceover."
+    },
+    {
+      "when": "2026-12-26T09:55:00+05:30",
+      "who": "Falcon",
+      "text": "TSG morning: \"Social media management\" (tsg-07) not posted. Facebook session was invalidated (needs reconnecting in Windsor.ai) and Instagram needs a login at instagram.com. Owner must sign in before this evening's post (tsg-08)."
     }
   ]
 }
