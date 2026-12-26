@@ -44,7 +44,7 @@
       "caption": "\"Message me for price\" makes customers do the work, and many just scroll on. Show your menu and prices, with an order button straight to WhatsApp. Build your free website concept today: tracesolutionsglobal.com #SmallBusiness #SriLanka #WebDesign #WhatsAppOrders",
       "html": "marketing/reels/reel-02.html",
       "video": "https://raw.githubusercontent.com/tracesolutionsglobal/tracesolutionsglobal/main/marketing/assets/reels/reel-02.mp4",
-      "notes": "2026-12-25 00:05 Asia/Colombo: not posted. No owner reply by midnight, but the reel has no voiceover (ElevenLabs out of credits), and the posting rule holds reels without a voiceover. Owner emailed. Post after it is voiced, or if the owner explicitly says to post it as is. | 2026-12-26 00:05 Asia/Colombo: still held. No owner reply; no voiceover yet. Owner emailed again."
+      "notes": "2026-12-25 00:05 Asia/Colombo: not posted. No owner reply by midnight, but the reel has no voiceover (ElevenLabs out of credits), and the posting rule holds reels without a voiceover. Owner emailed. Post after it is voiced, or if the owner explicitly says to post it as is. | 2026-12-26 00:05 Asia/Colombo: still held. No owner reply; no voiceover yet. Owner emailed again. | 2026-12-27 00:05 Asia/Colombo: still held. No owner reply; no voiceover yet. Owner emailed again."
     },
     {
       "id": "reel-03",
@@ -58,13 +58,13 @@
       "caption": "It's 3 a.m. Someone wants to book you, and you're asleep. With a website, they see your services, pick a time and book, and you wake up to the booking. Build your free website concept today: tracesolutionsglobal.com #SmallBusiness #SriLanka #WebDesign #OnlineBooking",
       "html": "marketing/reels/reel-03.html",
       "video": "https://raw.githubusercontent.com/tracesolutionsglobal/tracesolutionsglobal/main/marketing/assets/reels/reel-03.mp4",
-      "notes": "2026-12-26 00:05 Asia/Colombo: not posted. No owner reply by midnight, but the reel has no voiceover (voice file could not be made: ElevenLabs out of credits). Owner emailed. Post after it is voiced, or if the owner explicitly says to post it as is."
+      "notes": "2026-12-26 00:05 Asia/Colombo: not posted. No owner reply by midnight, but the reel has no voiceover (voice file could not be made: ElevenLabs out of credits). Owner emailed. Post after it is voiced, or if the owner explicitly says to post it as is. | 2026-12-27 00:05 Asia/Colombo: still held. No owner reply; no voiceover yet. Owner emailed again."
     },
     {
       "id": "reel-04",
       "date": "2026-12-26",
       "concept": "Instagram-only business: the algorithm decides who sees you; a website you own",
-      "status": "awaiting_approval",
+      "status": "needs_voice",
       "voice_status": "needs_voice",
       "note": "Voiceover generated in ElevenLabs (Lowen, eleven_v4, one take, 26.9 s) but the MP3 download is blocked from the cloud workspace (host not allowed). Rendered with music and sound effects only. Scene starts ARE taken from the real word timings, so the voice can be muxed in without re-timing: reel_audio.py events (in this entry) + voice.mp3, then ffmpeg mux.",
       "script": "Your whole business lives on Instagram? Then an algorithm decides who sees you. You post, and you don't control who sees it. A website is different. It's yours. Your services, your prices, a message button, found on Google, any time. Keep Instagram, and link it to a home you own. Trace Solutions Global builds it in one to two days. Build your free website concept today, at tracesolutionsglobal dot com.",
@@ -156,7 +156,9 @@
           7.2,
           18.4
         ]
-      }
+      },
+      "approval_status": "awaiting_approval",
+      "notes": "2026-12-27 00:05 Asia/Colombo: not posted. No owner reply by midnight, but the video has no voiceover (voice generated in ElevenLabs but the MP3 could not be downloaded to the cloud workspace). Owner emailed. Post after the voice is muxed in, or if the owner explicitly says to post it as is."
     }
   ]
 }
