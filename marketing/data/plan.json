@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T18:52:00+05:30",
+  "updated": "2026-12-26 23:05",
   "image_base": "https://raw.githubusercontent.com/tracesolutionsglobal/tracesolutionsglobal/main/marketing/assets/",
   "cycle": {
     "anchor": "2026-12-14",
@@ -462,17 +462,17 @@
     {
       "id": "tsg-06",
       "brand": "tsg",
-      "date": "2026-12-25",
+      "date": "2026-12-27",
       "type": "website showcase",
       "title": "Booking app concept",
       "image": "tsg/tsg-06-fitness.jpg",
       "caption": "Free trials booked while you sleep. 🌙\nA fitness studio concept we designed, with programs, coaches and online booking that works around the clock.\n\nBuild a free concept of your website in 2 minutes 👉 tracesolutionsglobal.com\n\n#TraceSolutionsGlobal #WebDesign #SmallBusiness #WebsiteDesign #SriLankaBusiness",
-      "status": "failed",
+      "status": "ready",
       "made_by": "Kavi",
       "posted": {},
-      "slot": "evening",
+      "slot": "morning",
       "approved": "2026-12-22",
-      "error": "Facebook and Instagram need sign-in: log in to facebook.com / instagram.com and follow the instructions there"
+      "note": "Rescheduled after the Instagram/Facebook sign-in outage (owner asked 26 Dec to get posts back online)."
     },
     {
       "id": "ba-04",
@@ -502,17 +502,17 @@
     {
       "id": "tsg-07",
       "brand": "tsg",
-      "date": "2026-12-26",
+      "date": "2026-12-27",
       "type": "website showcase",
       "title": "Social media management",
       "image": "tsg/tsg-07-social.jpg",
       "caption": "New year, a page that posts itself. 📅\nWe plan, design and post your Facebook and Instagram content every week, so your business stays visible while you run it.\n\nBuild a free concept of your website in 2 minutes 👉 tracesolutionsglobal.com\n\n#TraceSolutionsGlobal #WebDesign #SmallBusiness #WebsiteDesign #SriLankaBusiness",
-      "status": "failed",
+      "status": "ready",
       "made_by": "Scarlet Witch",
       "posted": {},
-      "slot": "morning",
+      "slot": "evening",
       "approved": "2026-12-22",
-      "error": "Facebook and Instagram need sign-in: Facebook session expired (password/security change) - reconnect at onboard.windsor.ai; Instagram: log in to instagram.com and follow the instructions"
+      "note": "Rescheduled after the Instagram/Facebook sign-in outage (owner asked 26 Dec to get posts back online)."
     },
     {
       "id": "ba-05",
@@ -543,17 +543,17 @@
     {
       "id": "tsg-08",
       "brand": "tsg",
-      "date": "2026-12-26",
+      "date": "2026-12-28",
       "type": "website showcase",
       "title": "Google & Meta ads",
       "image": "tsg/tsg-08-ads.jpg",
       "caption": "Ads that send people to a page that works. 🎯\nWe set up and look after your Google and Meta ads, pointed at a website built to turn visitors into enquiries.\n\nBuild a free concept of your website in 2 minutes 👉 tracesolutionsglobal.com\n\n#TraceSolutionsGlobal #WebDesign #SmallBusiness #WebsiteDesign #SriLankaBusiness",
-      "status": "failed",
+      "status": "ready",
       "made_by": "Scarlet Witch",
       "posted": {},
-      "slot": "evening",
+      "slot": "morning",
       "approved": "2026-12-22",
-      "error": "Facebook and Instagram need sign-in: Facebook page disconnected in Windsor.ai (password changed) - reconnect at onboard.windsor.ai; Instagram: log in to instagram.com and follow the instructions"
+      "note": "Rescheduled after the Instagram/Facebook sign-in outage (owner asked 26 Dec to get posts back online)."
     },
     {
       "id": "ba-06",
@@ -954,6 +954,11 @@
       "when": "2026-12-26T18:52:00+05:30",
       "who": "Falcon",
       "text": "Evening posts: nothing went out. All three Facebook pages (Trace Solutions Global, Trace Street Clothing, Bake Away) are disconnected in Windsor.ai after a password change, so \"La Vita é Bella\" (tsc-09) failed. Bake Away \"Cookie box after Christmas\" (ba-01) skipped: no image in the repo, and Bake Away Facebook/Instagram need sign-in too. Owner must reconnect the pages at onboard.windsor.ai before tomorrow."
+    },
+    {
+      "at": "2026-12-26 23:05",
+      "who": "Claude",
+      "what": "Rescheduled 3 TSG posts that failed during the sign-in outage: tsg-06 27 Dec morning, tsg-07 27 Dec evening, tsg-08 28 Dec morning."
     }
   ]
 }
