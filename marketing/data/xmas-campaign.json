@@ -264,6 +264,21 @@
    "emailed": 4,
    "skipped_have_website": 18,
    "not_checked": 41
+  },
+  {
+   "date": "2026-12-26",
+   "niche": "Garages & auto repair",
+   "cities": [
+    "Piliyandala",
+    "Kottawa",
+    "Kuliyapitiya",
+    "Embilipitiya"
+   ],
+   "found": 80,
+   "no_website": 68,
+   "with_email": 9,
+   "emailed": 9,
+   "skipped_have_website": 11
   }
  ],
  "price_html": "<p style=\"font-size:18px;margin:16px 0\">Our normal price: <s style=\"color:#888\">Rs. 65,000</s><br><b style=\"font-size:24px;color:#158A49\">Christmas price: Rs. 35,000</b></p>",

@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-26T08:25:00+05:30",
+  "updated": "2026-12-26T11:05:00+05:30",
   "name": "TRACE",
   "note": "Counts and plain summaries only. Names and contact details stay in Supabase and Gmail.",
   "pipeline": {
-    "Leads": 475,
-    "New": 472,
+    "Leads": 543,
+    "New": 540,
     "Draft ready": 0,
     "Contacted": 0,
     "Called": 1,
@@ -13,8 +13,8 @@
   },
   "agents": {
     "dilini": {
-      "last_run": "2026-12-24T11:20:00+05:30",
-      "summary": "Christmas campaign day 11 (photography studios) in Kelaniya, Ja-Ela, Battaramulla and Ambalangoda: 80 places found, 18 had their own website, 61 new leads with no website saved to the lead sheet. 4 had a public email; 57 are saved for calling or WhatsApp. Firecrawl credits ran out after 22 Google checks, so 41 leads were not double-checked on Google. Leads saved as source 'finder' (tagged 'TRACE xmas-2026' in notes) and status 'New', as the lead sheet requires."
+      "last_run": "2026-12-26T11:05:00+05:30",
+      "summary": "Christmas campaign day 12 (garages & auto repair) in Piliyandala, Kottawa, Kuliyapitiya and Embilipitiya: 80 places found, 11 had their own website and 1 was a duplicate listing, 68 new leads with no website saved to the lead sheet. All 68 were double-checked on Google. 9 had a public business email (from their Facebook page contact info); 59 are saved for calling or WhatsApp. Leads saved as source 'finder' (tagged 'TRACE xmas-2026' in notes) and status 'New', as the lead sheet requires."
     },
     "arjun": {
       "last_run": "2026-12-26T09:23:00+05:30",
@@ -25,8 +25,8 @@
       "test": 0
     },
     "kasun": {
-      "last_run": "2026-12-25T10:44:47+05:30",
-      "summary": "Tuesday/Friday sales run (25 Dec): 0 new drafts. All 64 leads with an email belong to the Christmas campaign, which is skipped until 31 Dec; no 'Contacted' leads are due a follow-up. No replies from leads found in Gmail, so no status changes."
+      "last_run": "2026-12-26T11:05:00+05:30",
+      "summary": "Christmas campaign day 12: sent 9 Christmas offer emails (Rs. 65,000 crossed out, Rs. 35,000 until 31 Dec) to garages with no website, from sales@ via Resend. All accepted by Resend. Each lead now has last_contacted 26 Dec, follow-up 31 Dec and the Resend id in notes (status stays 'New' because the lead sheet has no 'Contacted' status)."
     },
     "sahan": {
       "last_run": "2026-12-23T11:30:00+05:30",
