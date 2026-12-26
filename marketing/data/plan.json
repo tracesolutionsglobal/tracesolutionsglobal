@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T11:05:00+05:30",
+  "updated": "2026-12-26T16:55:00+05:30",
   "image_base": "https://raw.githubusercontent.com/tracesolutionsglobal/tracesolutionsglobal/main/marketing/assets/",
   "cycle": {
     "anchor": "2026-12-14",
@@ -547,11 +547,12 @@
       "title": "Google & Meta ads",
       "image": "tsg/tsg-08-ads.jpg",
       "caption": "Ads that send people to a page that works. 🎯\nWe set up and look after your Google and Meta ads, pointed at a website built to turn visitors into enquiries.\n\nBuild a free concept of your website in 2 minutes 👉 tracesolutionsglobal.com\n\n#TraceSolutionsGlobal #WebDesign #SmallBusiness #WebsiteDesign #SriLankaBusiness",
-      "status": "ready",
+      "status": "failed",
       "made_by": "Scarlet Witch",
       "posted": {},
       "slot": "evening",
-      "approved": "2026-12-22"
+      "approved": "2026-12-22",
+      "error": "Facebook and Instagram need sign-in: Facebook page disconnected in Windsor.ai (password changed) - reconnect at onboard.windsor.ai; Instagram: log in to instagram.com and follow the instructions"
     },
     {
       "id": "ba-06",
@@ -942,6 +943,11 @@
       "when": "2026-12-26T11:05:00+05:30",
       "who": "Spider-Man",
       "text": "Christmas day 12: 9 offer emails sent from sales@ via Resend, all accepted. Follow-ups due 31 Dec."
+    },
+    {
+      "when": "2026-12-26T16:55:00+05:30",
+      "who": "Falcon",
+      "text": "TSG evening: \"Google & Meta ads\" (tsg-08) not posted. Facebook page still disconnected in Windsor.ai (password changed) and Instagram still refuses until the owner logs in at instagram.com. Owner must sign in to both before tomorrow morning's post."
     }
   ]
 }
