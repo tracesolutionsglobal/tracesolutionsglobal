@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T16:55:00+05:30",
+  "updated": "2026-12-26T18:52:00+05:30",
   "image_base": "https://raw.githubusercontent.com/tracesolutionsglobal/tracesolutionsglobal/main/marketing/assets/",
   "cycle": {
     "anchor": "2026-12-14",
@@ -323,9 +323,10 @@
       "title": "La Vita é Bella",
       "image": "tsc/la-vita-e-bella.jpg",
       "caption": "La vita é bella. Life is beautiful, dress like it. 🌹\nOversized fit, cargo pants, chunky sneakers. Weekend sorted.\n\nDM us to order 📩\n\n#TraceStreetClothing #TraceStreet #StreetwearSriLanka #OversizedTee #MadeInSriLanka",
-      "status": "ready",
+      "status": "failed",
       "made_by": "Kavi",
-      "posted": {}
+      "posted": {},
+      "error": "Facebook needs sign-in: Trace Street Clothing page disconnected in Windsor.ai (password changed) - reconnect at onboard.windsor.ai"
     },
     {
       "id": "tsg-03",
@@ -354,10 +355,10 @@
       "image": "ba/ba-01.jpg",
       "photo_prompt": "Overhead home-kitchen phone photo of a dozen thick chocolate chip cookies in an open white paper box on a light wooden table, soft daylight, a few crumbs, no text",
       "caption": "Still craving something sweet after Christmas? 🍪\nFresh chocolate chip cookies, baked every morning and packed in our Bake Away bags.\n\n📲 WhatsApp 077 648 0144 to order\n📍 22/5A Shramadana Mawatha, Pagoda Road, Nugegoda\n\n#BakeAway #NugegodaBakery #SriLankaBakery #HomeBaked",
-      "status": "needs_image",
+      "status": "skipped",
       "made_by": "Kavi",
       "posted": {},
-      "error": "Photo made in Canva (design 'Bake Away photo exports', pages 12–13) but the cloud runner can't download Canva exports, so it is not in the repo yet."
+      "error": "No image: Canva export (design 'Bake Away photo exports', page 12) can't be downloaded by the cloud runner. Bake Away Facebook and Instagram also need sign-in in Windsor.ai (password changed)."
     },
     {
       "id": "tsc-10",
@@ -948,6 +949,11 @@
       "when": "2026-12-26T16:55:00+05:30",
       "who": "Falcon",
       "text": "TSG evening: \"Google & Meta ads\" (tsg-08) not posted. Facebook page still disconnected in Windsor.ai (password changed) and Instagram still refuses until the owner logs in at instagram.com. Owner must sign in to both before tomorrow morning's post."
+    },
+    {
+      "when": "2026-12-26T18:52:00+05:30",
+      "who": "Falcon",
+      "text": "Evening posts: nothing went out. All three Facebook pages (Trace Solutions Global, Trace Street Clothing, Bake Away) are disconnected in Windsor.ai after a password change, so \"La Vita é Bella\" (tsc-09) failed. Bake Away \"Cookie box after Christmas\" (ba-01) skipped: no image in the repo, and Bake Away Facebook/Instagram need sign-in too. Owner must reconnect the pages at onboard.windsor.ai before tomorrow."
     }
   ]
 }
