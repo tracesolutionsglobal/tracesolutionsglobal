@@ -1,15 +1,21 @@
 {
-  "updated": "2026-12-20T17:45:00+05:30",
-  "period": "2026-12-13 to 2026-12-19",
+  "updated": "2026-12-27T17:45:00+05:30",
+  "period": "2026-12-20 to 2026-12-26",
   "pages": [
     {
-      "name": "Trace Street Clothing (Facebook)",
+      "name": "Trace Solutions Global (Facebook)",
       "followers": "–",
       "reach": "–",
       "engagement": "–"
     },
     {
-      "name": "Trace Solutions Global (Facebook)",
+      "name": "Trace Solutions Global (Instagram)",
+      "followers": "–",
+      "reach": "–",
+      "engagement": "–"
+    },
+    {
+      "name": "Trace Street Clothing (Facebook)",
       "followers": "–",
       "reach": "–",
       "engagement": "–"
@@ -21,10 +27,10 @@
       "engagement": "–"
     }
   ],
-  "metric_note": "No numbers this week: Windsor.ai paused data reads (free plan allows 1 connected account, 4 are connected). Last week's numbers (6–12 Dec) are in the git history.",
+  "metric_note": "No numbers this week: Windsor.ai paused data reads (Free plan includes 1 account, 5 are connected: 3 Facebook pages, 1 Instagram, 1 Meta ads).",
   "highlights": [
-    "Windsor.ai stopped giving numbers: its free plan covers 1 account and 4 are connected (3 Facebook pages + 1 Meta ads). Upgrade to Basic or disconnect accounts to bring the weekly numbers back.",
-    "Bake Away's Instagram (bake_away_sl) now needs to sign in again on Windsor.ai (password changed), joining Trace Solutions Global's Instagram. Until then Bake Away posts go to Facebook only.",
-    "Trace Street Clothing posted 3 of 4 planned posters this week (14, 15, 17 Dec); the 18 Dec 'Amore Mio' post did not go out."
+    "Windsor.ai still gives no numbers (third week): upgrade to Basic or disconnect 4 accounts to bring the weekly report back.",
+    "A password change logged the team out: all three Facebook pages need reconnecting in Windsor.ai, and Bake Away's Instagram (bake_away_sl) still needs to sign in again. From 25 to 27 Dec only one post got out (TSG 'Social media management' on Instagram, 27 Dec).",
+    "Trace Solutions Global's Instagram is the only channel still working."
   ]
 }

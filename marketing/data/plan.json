@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T16:51:00+05:30",
+  "updated": "2026-12-27T17:45:00+05:30",
   "image_base": "https://raw.githubusercontent.com/tracesolutionsglobal/tracesolutionsglobal/main/marketing/assets/",
   "cycle": {
     "anchor": "2026-12-14",
@@ -402,7 +402,7 @@
       "status": "needs_image",
       "made_by": "Kavi",
       "posted": {},
-      "error": "Photo made in Canva (design 'Bake Away photo exports', pages 12–13) but the cloud runner can't download Canva exports, so it is not in the repo yet."
+      "error": "Photo regenerated 27 Dec (Canva media MAHe64ZqN8c) but the cloud runner can't download Canva exports, so it is not in the repo. Bake Away Facebook also needs reconnecting in Windsor.ai."
     },
     {
       "id": "tsc-11",
@@ -445,7 +445,8 @@
       "caption": "A box of six, every one different. 🧁\nRed velvet, chocolate, vanilla and more, piped fresh to order.\n\n📲 WhatsApp 077 648 0144 to order\n📍 22/5A Shramadana Mawatha, Pagoda Road, Nugegoda\n\n#BakeAway #NugegodaBakery #SriLankaBakery #HomeBaked",
       "status": "needs_image",
       "made_by": "Kavi",
-      "posted": {}
+      "posted": {},
+      "error": "No image: Canva makes the photo, but the cloud runner can't download Canva exports (network blocks export-download.canva.com). Bake Away Facebook/Instagram also need reconnecting in Windsor.ai."
     },
     {
       "id": "tsc-12",
@@ -486,7 +487,8 @@
       "caption": "New Year plans? Let us bring the cake. 🎉\nPre-order your celebration cake now and pick it up fresh.\n\n📲 WhatsApp 077 648 0144 to order\n📍 22/5A Shramadana Mawatha, Pagoda Road, Nugegoda\n\n#BakeAway #NugegodaBakery #SriLankaBakery #HomeBaked",
       "status": "needs_image",
       "made_by": "Kavi",
-      "posted": {}
+      "posted": {},
+      "error": "No image: Canva makes the photo, but the cloud runner can't download Canva exports (network blocks export-download.canva.com). Bake Away Facebook/Instagram also need reconnecting in Windsor.ai."
     },
     {
       "id": "tsc-13",
@@ -530,7 +532,8 @@
       "caption": "Happy New Year from Bake Away! 🎆\nStart 2027 sweet with red velvet cupcakes, piped fresh to order.\n\n📲 WhatsApp 077 648 0144 to order\n📍 22/5A Shramadana Mawatha, Pagoda Road, Nugegoda\n\n#BakeAway #NugegodaBakery #SriLankaBakery #HomeBaked",
       "status": "needs_image",
       "made_by": "Scarlet Witch",
-      "posted": {}
+      "posted": {},
+      "error": "No image: Canva makes the photo, but the cloud runner can't download Canva exports (network blocks export-download.canva.com). Bake Away Facebook/Instagram also need reconnecting in Windsor.ai."
     },
     {
       "id": "tsc-14",
@@ -569,6 +572,314 @@
       "image": "ba/ba-06.jpg",
       "photo_prompt": "Close-up home-kitchen phone photo of a slice of black forest gâteau with cream and cherries on a small plate, a fork beside it, warm daylight, no text",
       "caption": "Cream, cherries and chocolate sponge. 🍒\nOur black forest gâteau, by the slice or whole cake to order.\n\n📲 WhatsApp 077 648 0144 to order\n📍 22/5A Shramadana Mawatha, Pagoda Road, Nugegoda\n\n#BakeAway #NugegodaBakery #SriLankaBakery #HomeBaked",
+      "status": "needs_image",
+      "made_by": "Scarlet Witch",
+      "posted": {},
+      "error": "No image: Canva makes the photo, but the cloud runner can't download Canva exports (network blocks export-download.canva.com). Bake Away Facebook/Instagram also need reconnecting in Windsor.ai."
+    },
+    {
+      "id": "tsg-09",
+      "brand": "tsg",
+      "date": "2026-12-28",
+      "slot": "evening",
+      "type": "service",
+      "title": "Lead generation",
+      "image": "tsg/tsg-09-lead-gen.jpg",
+      "caption": "Stop guessing who to sell to. 🔎\nWe find real businesses and people who match your ideal customer, with contact details, so your team spends its time talking, not searching.\n\nBuild a free concept of your website in 2 minutes 👉 tracesolutionsglobal.com\n\n#TraceSolutionsGlobal #WebDesign #SmallBusiness #WebsiteDesign #SriLankaBusiness",
+      "status": "hold",
+      "error": "Waiting for the owner to approve",
+      "made_by": "Scarlet Witch",
+      "posted": {}
+    },
+    {
+      "id": "tsg-10",
+      "brand": "tsg",
+      "date": "2026-12-29",
+      "slot": "morning",
+      "type": "service",
+      "title": "Email marketing",
+      "image": "tsg/tsg-10-email.jpg",
+      "caption": "Your customer list is worth more than you think. ✉️\nWe design, schedule and report on newsletters, offers and follow-up emails, so past customers come back.\n\nBuild a free concept of your website in 2 minutes 👉 tracesolutionsglobal.com\n\n#TraceSolutionsGlobal #WebDesign #SmallBusiness #WebsiteDesign #SriLankaBusiness",
+      "status": "hold",
+      "error": "Waiting for the owner to approve",
+      "made_by": "Scarlet Witch",
+      "posted": {}
+    },
+    {
+      "id": "tsg-11",
+      "brand": "tsg",
+      "date": "2026-12-29",
+      "slot": "evening",
+      "type": "website showcase",
+      "title": "Restaurant menu concept",
+      "image": "tsg/tsg-11-menu.jpg",
+      "caption": "Hungry customers read the menu on their phone first. 🍛\nA restaurant concept we designed: a clear online menu with photos and prices by section, plus WhatsApp and call buttons on every page.\n\nBuild a free concept of your website in 2 minutes 👉 tracesolutionsglobal.com\n\n#TraceSolutionsGlobal #WebDesign #SmallBusiness #WebsiteDesign #SriLankaBusiness",
+      "status": "hold",
+      "error": "Waiting for the owner to approve",
+      "made_by": "Scarlet Witch",
+      "posted": {}
+    },
+    {
+      "id": "tsg-12",
+      "brand": "tsg",
+      "date": "2026-12-30",
+      "slot": "morning",
+      "type": "service",
+      "title": "Automations",
+      "image": "tsg/tsg-12-automations.jpg",
+      "caption": "The boring jobs can run themselves. ⚙️\nAuto-posting on a schedule, instant replies to enquiries, and workflows that move leads and orders between your apps. Pictured: a team workspace concept we designed.\n\nBuild a free concept of your website in 2 minutes 👉 tracesolutionsglobal.com\n\n#TraceSolutionsGlobal #WebDesign #SmallBusiness #WebsiteDesign #SriLankaBusiness",
+      "status": "hold",
+      "error": "Waiting for the owner to approve",
+      "made_by": "Scarlet Witch",
+      "posted": {}
+    },
+    {
+      "id": "tsg-13",
+      "brand": "tsg",
+      "date": "2026-12-30",
+      "slot": "evening",
+      "type": "service",
+      "title": "WhatsApp & chatbots",
+      "image": "tsg/tsg-13-whatsapp.jpg",
+      "caption": "Customers message at midnight. Who answers? 💬\nWe set up chatbots for WhatsApp, Messenger and your website that answer questions, take orders and bookings, and hand over to you when needed.\n\nBuild a free concept of your website in 2 minutes 👉 tracesolutionsglobal.com\n\n#TraceSolutionsGlobal #WebDesign #SmallBusiness #WebsiteDesign #SriLankaBusiness",
+      "status": "hold",
+      "error": "Waiting for the owner to approve",
+      "made_by": "Scarlet Witch",
+      "posted": {}
+    },
+    {
+      "id": "tsg-14",
+      "brand": "tsg",
+      "date": "2026-12-31",
+      "slot": "morning",
+      "type": "service",
+      "title": "Hosting, care & SEO",
+      "image": "tsg/tsg-14-hosting.jpg",
+      "caption": "Start 2027 with a website that's looked after. 🛡️\nDomains, hosting, SSL, backups and monthly updates, plus a Google Business Profile that shows up in search.\n\nBuild a free concept of your website in 2 minutes 👉 tracesolutionsglobal.com\n\n#TraceSolutionsGlobal #WebDesign #SmallBusiness #WebsiteDesign #SriLankaBusiness",
+      "status": "hold",
+      "error": "Waiting for the owner to approve",
+      "made_by": "Scarlet Witch",
+      "posted": {}
+    },
+    {
+      "id": "tsg-15",
+      "brand": "tsg",
+      "date": "2026-12-31",
+      "slot": "evening",
+      "type": "website showcase",
+      "title": "Free concept builder",
+      "image": "tsg/tsg-15-builder.jpg",
+      "caption": "New Year's resolution: get the business online. 🎆\nPick your type of business, add a few details, and see a free concept of your website in about 2 minutes. No payment, no commitment.\n\nBuild a free concept of your website in 2 minutes 👉 tracesolutionsglobal.com\n\n#TraceSolutionsGlobal #WebDesign #SmallBusiness #WebsiteDesign #SriLankaBusiness",
+      "status": "hold",
+      "error": "Waiting for the owner to approve",
+      "made_by": "Scarlet Witch",
+      "posted": {}
+    },
+    {
+      "id": "tsg-16",
+      "brand": "tsg",
+      "date": "2027-01-01",
+      "slot": "morning",
+      "type": "website showcase",
+      "title": "Online store concept (New Year)",
+      "image": "tsg/tsg-16-store.jpg",
+      "caption": "Happy New Year from Trace Solutions Global! 🎉\nIf 2027 is the year you sell online, this is the kind of store we build: a sample storefront concept with product pages, colour options and quick add to cart.\n\nBuild a free concept of your website in 2 minutes 👉 tracesolutionsglobal.com\n\n#TraceSolutionsGlobal #WebDesign #SmallBusiness #WebsiteDesign #SriLankaBusiness",
+      "status": "hold",
+      "error": "Waiting for the owner to approve",
+      "made_by": "Scarlet Witch",
+      "posted": {}
+    },
+    {
+      "id": "tsg-17",
+      "brand": "tsg",
+      "date": "2027-01-01",
+      "slot": "evening",
+      "type": "website showcase",
+      "title": "Bakery website",
+      "image": "tsg/tsg-17-bakery.jpg",
+      "caption": "A bakery website we built for Bake Away in Nugegoda. 🧁\nCakes, desserts, short eats and pastries each get their own page, so customers find what they're craving and order on WhatsApp.\n\nBuild a free concept of your website in 2 minutes 👉 tracesolutionsglobal.com\n\n#TraceSolutionsGlobal #WebDesign #SmallBusiness #WebsiteDesign #SriLankaBusiness",
+      "status": "hold",
+      "error": "Waiting for the owner to approve",
+      "made_by": "Scarlet Witch",
+      "posted": {}
+    },
+    {
+      "id": "tsg-18",
+      "brand": "tsg",
+      "date": "2027-01-02",
+      "slot": "morning",
+      "type": "website showcase",
+      "title": "Supermarket app concept",
+      "image": "tsg/tsg-18-grocery-app.jpg",
+      "caption": "The weekly shop, from the sofa. 🛒\nA supermarket concept we designed for phones: search, branches, weekly deals and delivery in the time slot the customer picks.\n\nBuild a free concept of your website in 2 minutes 👉 tracesolutionsglobal.com\n\n#TraceSolutionsGlobal #WebDesign #SmallBusiness #WebsiteDesign #SriLankaBusiness",
+      "status": "hold",
+      "error": "Waiting for the owner to approve",
+      "made_by": "Scarlet Witch",
+      "posted": {}
+    },
+    {
+      "id": "tsg-19",
+      "brand": "tsg",
+      "date": "2027-01-02",
+      "slot": "evening",
+      "type": "service",
+      "title": "Packages",
+      "image": "tsg/tsg-19-packages.jpg",
+      "caption": "Know what you're getting before we start. 🧾\nStarter, Business and Online Store packages, with everything included written down and confirmed in your proposal.\n\nBuild a free concept of your website in 2 minutes 👉 tracesolutionsglobal.com\n\n#TraceSolutionsGlobal #WebDesign #SmallBusiness #WebsiteDesign #SriLankaBusiness",
+      "status": "hold",
+      "error": "Waiting for the owner to approve",
+      "made_by": "Scarlet Witch",
+      "posted": {}
+    },
+    {
+      "id": "tsg-20",
+      "brand": "tsg",
+      "date": "2027-01-03",
+      "slot": "morning",
+      "type": "website showcase",
+      "title": "Our work",
+      "image": "tsg/tsg-20-work.jpg",
+      "caption": "Every business gets its own idea. 🎨\nSee the websites and concepts from our studio: each has its own colours, voice and one signature feature built around how that business works.\n\nBuild a free concept of your website in 2 minutes 👉 tracesolutionsglobal.com\n\n#TraceSolutionsGlobal #WebDesign #SmallBusiness #WebsiteDesign #SriLankaBusiness",
+      "status": "hold",
+      "error": "Waiting for the owner to approve",
+      "made_by": "Scarlet Witch",
+      "posted": {}
+    },
+    {
+      "id": "tsg-21",
+      "brand": "tsg",
+      "date": "2027-01-03",
+      "slot": "evening",
+      "type": "website showcase",
+      "title": "Table booking concept",
+      "image": "tsg/tsg-21-booking.jpg",
+      "caption": "Reservations without the phone tag. 📲\nA restaurant concept we designed: guests fill in a short form and it becomes a ready-to-send WhatsApp message, so the booking reaches you instantly.\n\nBuild a free concept of your website in 2 minutes 👉 tracesolutionsglobal.com\n\n#TraceSolutionsGlobal #WebDesign #SmallBusiness #WebsiteDesign #SriLankaBusiness",
+      "status": "hold",
+      "error": "Waiting for the owner to approve",
+      "made_by": "Scarlet Witch",
+      "posted": {}
+    },
+    {
+      "id": "tsc-15",
+      "brand": "tsc",
+      "date": "2027-01-04",
+      "type": "product poster",
+      "title": "Samurai Code: new year, same discipline",
+      "image": "tsc/samurai-code.jpg",
+      "caption": "New year, same discipline. ⚔️\nSamurai Code from our Art of Living capsule, built for the long game.\n\nDM us to order 📩\n\n#TraceStreetClothing #TraceStreet #StreetwearSriLanka #OversizedTee #MadeInSriLanka",
+      "status": "ready",
+      "made_by": "Scarlet Witch",
+      "posted": {}
+    },
+    {
+      "id": "tsc-16",
+      "brand": "tsc",
+      "date": "2027-01-05",
+      "type": "product poster",
+      "title": "Amore Mio: start the year loud",
+      "image": "tsc/amore-mio.jpg",
+      "caption": "Start the year with your heart on your chest. ❤️\nAmore Mio, from the Stand Out capsule.\n\nDM us to order 📩\n\n#TraceStreetClothing #TraceStreet #StreetwearSriLanka #OversizedTee #MadeInSriLanka",
+      "status": "ready",
+      "made_by": "Scarlet Witch",
+      "posted": {}
+    },
+    {
+      "id": "tsc-17",
+      "brand": "tsc",
+      "date": "2027-01-07",
+      "type": "product poster",
+      "title": "Plot Twist: 2027 edition",
+      "image": "tsc/plot-twist.jpg",
+      "caption": "2027 called. It wants a plot twist. 🌀\nThe Plot Twist tee: wear it loud on its own or under a jacket.\n\nDM us to order 📩\n\n#TraceStreetClothing #TraceStreet #StreetwearSriLanka #OversizedTee #MadeInSriLanka",
+      "status": "ready",
+      "made_by": "Scarlet Witch",
+      "posted": {}
+    },
+    {
+      "id": "tsc-18",
+      "brand": "tsc",
+      "date": "2027-01-08",
+      "type": "product poster",
+      "title": "NYC 1978 Athletics: weekend fit",
+      "image": "tsc/nyc-1978-athletics.jpg",
+      "caption": "Weekend fit, vintage energy. 🗽\nNYC 1978 Athletics, oversized and heavyweight.\n\nDM us to order 📩\n\n#TraceStreetClothing #TraceStreet #StreetwearSriLanka #OversizedTee #MadeInSriLanka",
+      "status": "ready",
+      "made_by": "Scarlet Witch",
+      "posted": {}
+    },
+    {
+      "id": "tsc-19",
+      "brand": "tsc",
+      "date": "2027-01-10",
+      "type": "product poster",
+      "title": "All We Need Is Love: Sunday mood",
+      "image": "tsc/all-we-need-is-love.jpg",
+      "caption": "Sunday mood, loud statement. 💌\nAll We Need Is Love, from our Stand Out capsule.\n\nDM us to order 📩\n\n#TraceStreetClothing #TraceStreet #StreetwearSriLanka #OversizedTee #MadeInSriLanka",
+      "status": "ready",
+      "made_by": "Scarlet Witch",
+      "posted": {}
+    },
+    {
+      "id": "ba-07",
+      "brand": "ba",
+      "date": "2027-01-04",
+      "type": "product photo",
+      "title": "Short eats for the office",
+      "image": "ba/ba-07.jpg",
+      "photo_prompt": "Home-kitchen phone photo of a tray of golden Sri Lankan short eats (Chinese rolls, fish buns and patties) on baking paper, warm morning light, no text",
+      "caption": "Back to work, back to short eats. 🥟\nChinese rolls, fish buns and patties for the office tea break.\n\n📲 WhatsApp 077 648 0144 to order\n📍 22/5A Shramadana Mawatha, Pagoda Road, Nugegoda\n\n#BakeAway #NugegodaBakery #SriLankaBakery #HomeBaked",
+      "status": "needs_image",
+      "made_by": "Scarlet Witch",
+      "posted": {}
+    },
+    {
+      "id": "ba-08",
+      "brand": "ba",
+      "date": "2027-01-05",
+      "type": "product photo",
+      "title": "Chocolate ganache cake",
+      "image": "ba/ba-08.jpg",
+      "photo_prompt": "Home-kitchen phone photo of a whole chocolate ganache cake with a glossy top on a cake stand, one slice cut out, natural window light, no text",
+      "caption": "Glossy, rich and very chocolate. 🍫\nOur chocolate ganache cake, made to order for birthdays and celebrations.\n\n📲 WhatsApp 077 648 0144 to order\n📍 22/5A Shramadana Mawatha, Pagoda Road, Nugegoda\n\n#BakeAway #NugegodaBakery #SriLankaBakery #HomeBaked",
+      "status": "needs_image",
+      "made_by": "Scarlet Witch",
+      "posted": {}
+    },
+    {
+      "id": "ba-09",
+      "brand": "ba",
+      "date": "2027-01-07",
+      "type": "product photo",
+      "title": "Chicken puffs",
+      "image": "ba/ba-09.jpg",
+      "photo_prompt": "Close-up home-kitchen phone photo of flaky chicken puff pastries on a wire cooling rack, golden layers, soft daylight, no text",
+      "caption": "Flaky layers, savoury filling. 🥐\nChicken puffs fresh out of the oven, perfect with evening tea.\n\n📲 WhatsApp 077 648 0144 to order\n📍 22/5A Shramadana Mawatha, Pagoda Road, Nugegoda\n\n#BakeAway #NugegodaBakery #SriLankaBakery #HomeBaked",
+      "status": "needs_image",
+      "made_by": "Scarlet Witch",
+      "posted": {}
+    },
+    {
+      "id": "ba-10",
+      "brand": "ba",
+      "date": "2027-01-08",
+      "type": "product photo",
+      "title": "Red velvet cake",
+      "image": "ba/ba-10.jpg",
+      "photo_prompt": "Home-kitchen phone photo of a red velvet layer cake with white cream cheese frosting on a wooden board, a slice on a plate beside it, warm daylight, no text",
+      "caption": "Red velvet, cream cheese frosting, soft as a cloud. ❤️\nOrder a whole cake for your next celebration.\n\n📲 WhatsApp 077 648 0144 to order\n📍 22/5A Shramadana Mawatha, Pagoda Road, Nugegoda\n\n#BakeAway #NugegodaBakery #SriLankaBakery #HomeBaked",
+      "status": "needs_image",
+      "made_by": "Scarlet Witch",
+      "posted": {}
+    },
+    {
+      "id": "ba-11",
+      "brand": "ba",
+      "date": "2027-01-10",
+      "type": "product photo",
+      "title": "Coffee mocha cake",
+      "image": "ba/ba-11.jpg",
+      "photo_prompt": "Home-kitchen phone photo of a coffee mocha cake with swirls of coffee buttercream on a white plate, a cup of coffee in the background, natural light, no text",
+      "caption": "For the coffee lovers. ☕\nOur coffee mocha cake, made to order.\n\n📲 WhatsApp 077 648 0144 to order\n📍 22/5A Shramadana Mawatha, Pagoda Road, Nugegoda\n\n#BakeAway #NugegodaBakery #SriLankaBakery #HomeBaked",
       "status": "needs_image",
       "made_by": "Scarlet Witch",
       "posted": {}
@@ -989,6 +1300,26 @@
       "when": "2026-12-27T16:51:00+05:30",
       "who": "Falcon",
       "text": "TSG evening: \"Social media management\" (tsg-07) posted to Instagram (media 18120619310612830). Facebook not posted: the Trace Solutions Global page is still disconnected in Windsor.ai (password changed). Owner must reconnect it at onboard.windsor.ai."
+    },
+    {
+      "when": "2026-12-27T17:45:00+05:30",
+      "who": "Captain America",
+      "text": "Sunday planning, 28 Dec to 10 Jan: added 13 Trace Solutions Global posts (twice daily 28 Dec to 3 Jan, all on hold for the owner's approval; 2 approval emails sent), 5 Trace Street Clothing posters (4 to 10 Jan) and 5 Bake Away photo posts (4 to 10 Jan). Every posting day now has one post per brand. All three Facebook pages still need reconnecting in Windsor.ai, so nothing can go out until then."
+    },
+    {
+      "when": "2026-12-27T17:45:00+05:30",
+      "who": "Scarlet Witch",
+      "text": "Made 13 TSG images from real website screenshots (tsg-09 to tsg-21) and checked each one. The 5 new TSC items use existing posters (no design repeated within 10 posting days). Bake Away photos ba-02 to ba-06 (due 27 Dec to 2 Jan) could not be made: the cloud runner can't download Canva exports."
+    },
+    {
+      "when": "2026-12-27T17:45:00+05:30",
+      "who": "Hawkeye",
+      "text": "No ad numbers this week: Meta no longer accepts the saved login in Adspirer (password changed). The owner must reconnect Meta in Adspirer; nothing was changed."
+    },
+    {
+      "when": "2026-12-27T17:45:00+05:30",
+      "who": "Vision",
+      "text": "No page numbers this week: Windsor.ai reads are paused (Free plan includes 1 account, 5 are connected)."
     }
   ]
 }
