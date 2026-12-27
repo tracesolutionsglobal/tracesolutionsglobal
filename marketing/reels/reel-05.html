@@ -1,0 +1,88 @@
+<!DOCTYPE html><html><head><meta charset="utf-8">
+<style>
+@font-face{font-family:PB;font-weight:700;src:url('file:///usr/share/fonts/truetype/google-fonts/Poppins-Bold.ttf')}
+@font-face{font-family:PB;font-weight:600;src:url('file:///usr/share/fonts/truetype/google-fonts/Poppins-Medium.ttf')}
+@font-face{font-family:DM;src:url('file:///usr/share/fonts/truetype/google-fonts/ofl/dmsans/DMSans[opsz,wght].ttf');font-weight:100 1000}
+body{margin:0;background:#000}</style></head><body>
+<canvas id="c" width="720" height="1280"></canvas>
+<img id="wm" src="wordmark-light.png" style="display:none">
+<script src="engine.js"></script>
+<script>
+// reel-05: Before/after – a business card vs. a phone website. Made-up demo business: Saffron & Thread (tailoring). Scene starts set by setStarts or defaults.
+function pill(x,y,s,a,col=P.coral,size=22,sc=1){if(a<=0)return;X.save();X.globalAlpha*=a;X.font=F(700,size);const w=X.measureText(s).width+size*1.6;X.translate(x,y);X.scale(sc,sc);X.fillStyle=col==P.coral?'rgba(251,114,80,.18)':'rgba(45,190,108,.18)';rr(-w/2,-size*1.1,w,size*2.2,size*1.1);X.fill();txt(s,0,1,size,col,700,'center');X.restore()}
+function check(x,y,r,a){A(a,()=>{X.fillStyle=P.g;X.beginPath();X.arc(x,y,r,0,7);X.fill();X.strokeStyle=P.bg;X.lineWidth=r*.16;X.lineCap='round';X.beginPath();X.moveTo(x-r*.5,y);X.lineTo(x-r*.14,y+r*.36);X.lineTo(x+r*.54,y-r*.32);X.stroke()})}
+function needle(x,y,s,col='#C2410C'){X.save();X.translate(x,y);X.rotate(-.7);X.fillStyle=col;rr(-s*.08,-s*.5,s*.16,s,s*.08);X.fill();X.strokeStyle=col;X.lineWidth=s*.06;X.beginPath();X.arc(0,-s*.38,s*.1,0,7);X.stroke();X.restore()}
+function mark(x,y,s){X.fillStyle='#F5B841';X.beginPath();X.arc(x,y,s,0,7);X.fill();needle(x,y,s*1.3,'#7C2D12')}
+// business card: front (name, number) or back (with website)
+function bizCard(cx,cy,w,sc=1,rot=0,side=0,hl=0){const h=w*.58;X.save();X.translate(cx,cy);X.rotate(rot);X.scale(sc,1*Math.abs(sc)>0?1:1);X.scale(1,1);
+ X.shadowColor='rgba(0,0,0,.45)';X.shadowBlur=40;X.shadowOffsetY=18;X.fillStyle=side?'#012228':'#FCFBF6';rr(-w/2,-h/2,w,h,18);X.fill();X.shadowBlur=0;X.shadowOffsetY=0;if(side){X.strokeStyle='rgba(45,190,108,.55)';X.lineWidth=3;X.stroke()}
+ const u=w/440;
+ if(!side){X.fillStyle='#F5B841';X.fillRect(-w/2,-h/2,w*.04,h);mark(-w/2+70*u,-h/2+70*u,28*u);
+  if(hl>0){A(hl,()=>{X.fillStyle='rgba(45,190,108,.25)';rr(-w/2+36*u,-h/2+120*u,280*u,46*u,10*u);X.fill();rr(-w/2+36*u,-h/2+182*u,250*u,40*u,10*u);X.fill()})}
+  txt('Saffron & Thread',-w/2+40*u,-h/2+144*u,30*u,'#012228',700);txt('📞 077 ••• ••••',-w/2+40*u,-h/2+203*u,24*u,'#012228',500);txt('Tailoring · Kandy',-w/2+120*u,-h/2+72*u,20*u,'rgba(1,34,40,.6)',500)}
+ else{mark(-w/2+70*u,-h/2+70*u,28*u);txt('Saffron & Thread',-w/2+120*u,-h/2+72*u,24*u,P.paper,700);
+  X.fillStyle='rgba(45,190,108,.2)';rr(-w/2+30*u,-h/2+120*u,w-180*u,60*u,30*u);X.fill();txt('saffronthread.lk',-w/2+52*u,-h/2+151*u,26*u,P.g,700);
+  txt('Prices · Photos · Map',-w/2+40*u,-h/2+214*u,19*u,P.mint,500);
+  const q=104*u,qx=w/2-q-26*u,qy=h/2-q-26*u;X.fillStyle=P.paper;rr(qx-8*u,qy-8*u,q+16*u,q+16*u,10*u);X.fill();X.fillStyle='#012228';const n=13,c=q/n;for(let i=0;i<n;i++)for(let j=0;j<n;j++){if((i<5&&j<5)||(i>7&&j<5)||(i<5&&j>7))continue;const r=Math.sin(i*7.1+j*3.7)*43758.5;if((r-Math.floor(r))>.52)X.fillRect(qx+i*c,qy+j*c,c+.4,c+.4)}
+  [[0,0],[8,0],[0,8]].forEach(f=>{const fx=qx+f[0]*c,fy=qy+f[1]*c;X.fillRect(fx,fy,5*c,5*c);X.fillStyle=P.paper;X.fillRect(fx+c,fy+c,3*c,3*c);X.fillStyle='#012228';X.fillRect(fx+1.8*c,fy+1.8*c,1.4*c,1.4*c)})}
+ X.restore()}
+function siteTop(x,y,w,lt,t0=0){X.fillStyle='#012228';X.fillRect(x,y,w,56);mark(x+30,y+28,13);txt('Saffron & Thread',x+56,y+29,19,P.paper,700);
+ const hk=oc(pr(lt,t0+.1,.4));X.fillStyle='#FBE7B0';rr(x+14,y+70,w-28,120*hk,16);X.fill();A(pr(lt,t0+.35,.3),()=>{txt('Tailored to fit.',x+32,y+108,24,'#012228',700);txt('Made in Kandy.',x+32,y+142,20,'rgba(1,34,40,.7)',500)})}
+const SERVS=[['Shirt stitching','from Rs 2,500'],['Saree blouses','from Rs 3,000'],['Alterations','from Rs 800']];
+const TILE=['#FBE7B0','#CDEFD9','#F7C6CF','#BFE3F0','#E8E6EF','#F4D9C6'];
+function garment(x,y,s,col){X.fillStyle=col;X.beginPath();X.moveTo(x-s*.5,y-s*.45);X.lineTo(x-s*.18,y-s*.55);X.quadraticCurveTo(x,y-s*.38,x+s*.18,y-s*.55);X.lineTo(x+s*.5,y-s*.45);X.lineTo(x+s*.62,y-s*.12);X.lineTo(x+s*.38,y-s*.05);X.lineTo(x+s*.36,y+s*.55);X.lineTo(x-s*.36,y+s*.55);X.lineTo(x-s*.38,y-s*.05);X.lineTo(x-s*.62,y-s*.12);X.closePath();X.fill()}
+const GCOL=['#B45309','#158A49','#BE185D','#1D4ED8','#6D28D9','#C2410C'];
+function waBtn(x,y,b,press=1,label='WhatsApp us'){if(b<=0)return;X.save();X.translate(x,y);X.scale(b*press,b*press);X.fillStyle='#25D366';X.shadowColor='rgba(37,211,102,.6)';X.shadowBlur=30;rr(-140,-32,280,64,32);X.fill();X.shadowBlur=0;txt('💬 '+label,0,2,22,'#012228',700,'center');X.restore()}
+function mapView(x,y,w,h,lt,t0){X.fillStyle='#E3EFE6';X.fillRect(x,y,w,h);X.strokeStyle='#FFFFFF';X.lineWidth=14;X.lineCap='round';
+ [[0,.3,1,.45],[.2,0,.35,1],[.6,0,.75,1],[0,.8,1,.7]].forEach(r=>{X.beginPath();X.moveTo(x+r[0]*w,y+r[1]*h);X.lineTo(x+r[2]*w,y+r[3]*h);X.stroke()});
+ X.fillStyle='#BFE3F0';X.beginPath();X.ellipse(x+w*.85,y+h*.18,60,36,0,0,7);X.fill();X.fillStyle='#CDEFD9';rr(x+w*.05,y+h*.5,70,60,10);X.fill();
+ const b=back(pr(lt,t0,.45)),px=x+w*.5,py=y+h*.52-(1-b)*60+Math.sin(lt*4)*3*b;if(b>0)A(b,()=>{X.fillStyle='rgba(0,0,0,.15)';X.beginPath();X.ellipse(px,y+h*.52+4,16,6,0,0,7);X.fill();X.fillStyle=P.coral;X.beginPath();X.arc(px,py-38,22,Math.PI*.85,Math.PI*2.15);X.lineTo(px,py);X.closePath();X.fill();X.fillStyle='#FFF';X.beginPath();X.arc(px,py-38,8,0,7);X.fill()})}
+const DEF=[
+ {head:"Still handing out|*business cards*?",hs:58,draw:(lt)=>{const k=back(pr(lt,.1,.55));const fl=lt*.9;
+   [[-.16,-90,'#E8E6EF'],[.12,70,'#FBE7B0']].forEach((c,i)=>A(oc(pr(lt,.05+i*.08,.4))*.55,()=>{X.save();X.translate(360+c[1],780+i*20);X.rotate(c[0]);X.fillStyle=c[2];rr(-200,-116,400,232,18);X.fill();X.restore()}));
+   if(k>0)bizCard(360,760+Math.sin(fl)*8,440*k,1,-.05+Math.sin(fl*.7)*.03);
+   const h=oc(pr(lt,.8,.4));A(h,()=>{X.save();X.translate(360,1060);X.fillStyle=P.card;rr(-120,-36,240,72,36);X.fill();txt('🤝 Here you go',0,2,24,P.mint,600,'center');X.restore()})}},
+ {head:"A card fits a *name*|and a *number*.",hs:54,draw:(lt)=>{bizCard(360,700,520,1,0,0,oc(pr(lt,.4,.4)));
+   const q=['Prices?','Photos?','Location?'];q.forEach((s,i)=>{const b=back(pr(lt,1.1+i*.2,.4));if(b>0)pill(170+i*190,1000,s,1,P.coral,22,b)});
+   A(oc(pr(lt,1.0,.4)),()=>txt('…and that\'s all.',360,1100,28,P.dim,500,'center'))}},
+ {head:"Then it ends up|in a *drawer*.",hs:58,draw:(lt)=>{const fall=io(pr(lt,.25,.6));const dk=oc(pr(lt,.0,.35));
+   A(dk,()=>{X.fillStyle='#2A1F17';rr(110,840,500,90,12);X.fill();X.fillStyle='#120C08';rr(130,850,460,60,8);X.fill()});
+   if(fall<1||lt<.9){X.save();X.beginPath();X.rect(0,0,720,880);X.clip();bizCard(360,lerp(560,960,fall),380,1,lerp(-.05,.12,fall));X.restore()}
+   const shut=io(pr(lt,.9,.4));A(dk,()=>{const fy=lerp(900,860,shut);X.fillStyle='#5B4636';rr(90,fy,540,200,16);X.fill();X.strokeStyle='rgba(0,0,0,.25)';X.lineWidth=3;X.stroke();X.fillStyle='#C9A98A';rr(310,fy+86,100,22,11);X.fill()});
+   const b=back(pr(lt,1.1,.4));if(b>0)pill(360,1150,'Out of sight. Out of mind.',1,P.coral,24,b)}},
+ {head:"A phone website|shows *everything*.",hs:56,draw:(lt)=>{const k=back(pr(lt,.1,.55));glow(360,780,360*Math.min(1,k),.3);
+   if(k>0){X.save();X.translate(360,800);X.scale(k,k);X.translate(-360,-800);phone(360,800,340,620,1,(x,y,w,h)=>{siteTop(x,y,w,lt,.3);
+    for(let i=0;i<3;i++){const q=oq(pr(lt,.7+i*.15,.4));X.fillStyle='#EEF3EF';rr(x+14,y+206+i*92,(w-28)*q,78,14);X.fill()}
+    const b=back(pr(lt,1.3,.4));waBtn(x+w/2,y+h-56,b)});X.restore()}
+   const sw=pr(lt,.8,.8);if(sw>0&&sw<1){X.save();X.globalCompositeOperation='lighter';const gx=lerp(-100,820,io(sw));const g=X.createLinearGradient(gx-80,0,gx+80,0);g.addColorStop(0,'rgba(255,255,255,0)');g.addColorStop(.5,'rgba(255,255,255,.22)');g.addColorStop(1,'rgba(255,255,255,0)');X.fillStyle=g;X.fillRect(0,480,720,640);X.restore()}}},
+ {head:"Services, *prices*,|photos of your *work*.",hs:52,draw:(lt)=>{phone(360,820,340,620,1,(x,y,w,h)=>{const sc=io(pr(lt,1.7,.6))*250;X.save();X.translate(0,-sc);siteTop(x,y,w,99);
+   SERVS.forEach((s,i)=>{const k=oq(pr(lt,.15+i*.25,.45));A(k,()=>{X.save();X.translate((1-k)*60,0);const yy=y+206+i*92;X.fillStyle='#EEF3EF';rr(x+14,yy,w-28,78,14);X.fill();X.fillStyle=TILE[i];rr(x+24,yy+10,58,58,10);X.fill();garment(x+53,yy+39,34,GCOL[i]);
+    txt(s[0],x+96,yy+28,19,'#012228',700);txt(s[1],x+96,yy+54,17,P.g2,700);X.restore()})});
+   const gs=(w-28-12)/3;for(let i=0;i<6;i++){const k=back(pr(lt,1.9+i*.1,.4));if(k<=0)continue;const cx=x+14+(i%3)*(gs+6)+gs/2,cy=y+490+Math.floor(i/3)*(gs+6)+gs/2;X.save();X.translate(cx,cy);X.scale(k,k);X.fillStyle=TILE[i];rr(-gs/2,-gs/2,gs,gs,10);X.fill();garment(0,4,gs*.55,GCOL[i]);X.restore()}
+   X.restore()});
+   const b=back(pr(lt,2.3,.4));if(b>0)pill(360,1190,'📸 Your real work',1,P.g,22,b)}},
+ {head:"A *map*. And a|*WhatsApp* button.",hs:54,draw:(lt)=>{phone(360,820,340,620,1,(x,y,w,h)=>{siteTop(x,y,w,99);
+   const mk=oc(pr(lt,.05,.4));X.save();rr(x+14,y+206,w-28,260*mk,16);X.clip();mapView(x+14,y+206,w-28,260,lt,.3);X.restore();
+   A(oc(pr(lt,.7,.3)),()=>{txt('📍 Peradeniya Rd, Kandy',x+20,y+490,17,'#012228',600);txt('Open today · Get directions',x+20,y+516,15,P.g2,700)});
+   const press=lt>1.35&&lt<1.5?.93:1;waBtn(x+w/2,y+h-56,back(pr(lt,1.0,.4)),press)});tap(360,1074,lt,1.35);spark(360,1074,lt,1.4,12)}},
+ {head:"Share *one link*,|anywhere.",hs:58,draw:(lt)=>{const b=back(pr(lt,.1,.45));if(b>0){X.save();X.translate(360,560);X.scale(b,b);glow(0,0,220,.3);X.fillStyle=P.card;rr(-220,-46,440,92,46);X.fill();X.strokeStyle=P.g;X.lineWidth=3;X.stroke();txt('🔗 saffronthread.lk',0,2,30,P.paper,700,'center');X.restore()}
+   const D=[['💬','Chats','Sent to a customer',-1],['👤','Bio','Link in your profile',0],['📣','Posts','In every caption',1]];
+   D.forEach((d,i)=>{const t0=.3+i*.22;
+    const q=oc(pr(lt,t0+.4,.35));notif(80,730+i*120,560,d[0],d[1],d[2],q,(1-q)*30);if(q>=1)check(600,776+i*120,16,oc(pr(lt,t0+.6,.3)))})}},
+ {head:"It loads in|*seconds*.",hs:66,draw:(lt)=>{phone(360,820,340,620,oc(pr(lt,.0,.3)),(x,y,w,h)=>{X.fillStyle='#E8ECE9';X.fillRect(x,y,w,56);X.fillStyle='#FFF';rr(x+14,y+10,w-28,36,18);X.fill();txt('saffronthread.lk',x+40,y+29,16,'#012228',600);
+   const ld=io(pr(lt,.25,.55));X.fillStyle=P.g;X.fillRect(x,y+54,w*ld,4);
+   if(ld>=1){X.save();X.translate(0,56);siteTop(x,y,w,lt,.75);for(let i=0;i<3;i++){const q=oq(pr(lt,.95+i*.1,.35));X.fillStyle='#EEF3EF';rr(x+14,y+206+i*92,(w-28)*q,78,14);X.fill()}X.restore()}
+   else{X.strokeStyle=P.g;X.lineWidth=6;X.lineCap='round';X.beginPath();X.arc(x+w/2,y+h/2,30,lt*8,lt*8+4);X.stroke()}});
+   const b=back(pr(lt,1.1,.4));if(b>0)pill(360,1190,'⚡ Fast on any phone',1,P.g,24,b)}},
+ {head:"Keep the card.|Print your *website* on it.",hs:52,draw:(lt)=>{const f=io(pr(lt,.5,.7));const sx=Math.cos(f*Math.PI);const side=f>.5?1:0;
+   X.save();X.translate(360,700);X.scale(Math.max(.02,Math.abs(sx)),1);X.translate(-360,-700);bizCard(360,700,500,1,0,side);X.restore();
+   if(side)glow(360,700,320,.22*oc(pr(lt,1.0,.5)));spark(360,700,lt,1.0,12);
+   const b=back(pr(lt,1.3,.4));if(b>0)pill(360,1010,'One card. Your whole business.',1,P.g,24,b)}},
+ {head:"Built for you in|*1–2 days*.",hs:58,draw:(lt)=>{const k=back(pr(lt,.2,.6));glow(360,620,300*k,.3);logo(360,600,520*Math.min(1,k),oc(pr(lt,.2,.4)));
+   ['Services, prices and photos','A map and WhatsApp button','One link to share'].forEach((s,i)=>{const q=oq(pr(lt,.8+i*.35,.45));A(q,()=>{X.save();X.translate((1-q)*40,0);check(150,790+i*80,18,1);txt(s,184,791+i*80,28,P.paper,600);X.restore()})})}},
+ {draw:(lt)=>endCard(lt,'Build your free concept','tracesolutionsglobal.com',['Build your free','website concept'])}
+];
+window.SCENES=DEF.map((s,i)=>Object.assign({},s,{t0:(window.STARTS||[0,2.1,4.35,5.85,8.3,11.45,13.65,15.85,17.5,19.85,23.15])[i]}));
+function fixDur(){const S=window.SCENES;S.forEach((s,i)=>{s.dur=i+1<S.length?S[i+1].t0-s.t0:99})}fixDur();
+window.setStarts=(a)=>{window.SCENES.forEach((s,i)=>s.t0=a[i]);fixDur()};
+</script></body></html>
