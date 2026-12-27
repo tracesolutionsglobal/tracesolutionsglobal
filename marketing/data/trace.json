@@ -17,12 +17,14 @@
       "summary": "Christmas campaign day 12 (garages & auto repair) in Piliyandala, Kottawa, Kuliyapitiya and Embilipitiya: 80 places found, 11 had their own website and 1 was a duplicate listing, 68 new leads with no website saved to the lead sheet. All 68 were double-checked on Google. 9 had a public business email (from their Facebook page contact info); 59 are saved for calling or WhatsApp. Leads saved as source 'finder' (tagged 'TRACE xmas-2026' in notes) and status 'New', as the lead sheet requires."
     },
     "arjun": {
-      "last_run": "2026-12-26T09:23:00+05:30",
-      "summary": "No new enquiries today. Nothing to plan, no drafts, no owner alert.",
+      "last_run": "2026-12-27T09:23:00+05:30",
+      "summary": "Doctor Strange: checked website enquiries. 0 new (0 real, 0 spam, 0 test). No plans, drafts or owner alert needed.",
       "planned": 0,
       "drafts": 0,
       "spam": 0,
-      "test": 0
+      "test": 0,
+      "new_enquiries": 0,
+      "real": 0
     },
     "kasun": {
       "last_run": "2026-12-26T11:05:00+05:30",
