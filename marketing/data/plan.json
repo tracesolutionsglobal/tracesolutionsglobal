@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27 10:51",
+  "updated": "2026-12-27T16:51:00+05:30",
   "image_base": "https://raw.githubusercontent.com/tracesolutionsglobal/tracesolutionsglobal/main/marketing/assets/",
   "cycle": {
     "anchor": "2026-12-14",
@@ -510,10 +510,14 @@
       "caption": "New year, a page that posts itself. 📅\nWe plan, design and post your Facebook and Instagram content every week, so your business stays visible while you run it.\n\nBuild a free concept of your website in 2 minutes 👉 tracesolutionsglobal.com\n\n#TraceSolutionsGlobal #WebDesign #SmallBusiness #WebsiteDesign #SriLankaBusiness",
       "status": "ready",
       "made_by": "Scarlet Witch",
-      "posted": {},
+      "posted": {
+        "ig_media_id": "18120619310612830",
+        "at": "2026-12-27 16:51"
+      },
       "slot": "evening",
       "approved": "2026-12-22",
-      "note": "Rescheduled after the Instagram/Facebook sign-in outage (owner asked 26 Dec to get posts back online)."
+      "note": "Rescheduled after the Instagram/Facebook sign-in outage (owner asked 26 Dec to get posts back online).",
+      "error": "Facebook not posted: Trace Solutions Global page needs sign-in in Windsor.ai (password changed). Instagram permalink not read: Windsor.ai reads paused (Free plan, 2 accounts)."
     },
     {
       "id": "ba-05",
@@ -980,6 +984,11 @@
       "when": "2026-12-27T10:51:00+05:30",
       "who": "Spider-Man",
       "text": "Christmas day 13: 5 Christmas offer emails sent to clothing boutiques via Resend (Rs. 35,000, ends 31 Dec). Follow-up set for 1 Jan."
+    },
+    {
+      "when": "2026-12-27T16:51:00+05:30",
+      "who": "Falcon",
+      "text": "TSG evening: \"Social media management\" (tsg-07) posted to Instagram (media 18120619310612830). Facebook not posted: the Trace Solutions Global page is still disconnected in Windsor.ai (password changed). Owner must reconnect it at onboard.windsor.ai."
     }
   ]
 }
