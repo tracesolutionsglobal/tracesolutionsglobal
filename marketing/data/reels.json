@@ -50,15 +50,15 @@
    "id": "reel-03",
    "date": "2026-12-25",
    "concept": "The 3 a.m. customer: your website takes bookings while you sleep",
-   "status": "awaiting_approval",
-   "approval_status": "awaiting_approval",
+   "status": "posted",
+   "approval_status": "approved",
    "voice_status": "voiced",
    "note": "Voiced 2026-12-27 (Lowen, eleven_v4); scenes timed to the voice word timings; 28.5 s.",
    "script": "It's three a.m. You're asleep. But someone just found your business... and wants to book. Without a website, they wait until morning. Or they book someone else. With a website, they see your services, pick a time, and book. Done. You wake up to a new booking on your phone. Trace Solutions Global builds it in one to two days. Build your free website concept today, at tracesolutionsglobal dot com.",
    "caption": "It's 3 a.m. Someone wants to book you, and you're asleep. With a website, they see your services, pick a time and book, and you wake up to the booking. Build your free website concept today: tracesolutionsglobal.com #SmallBusiness #SriLanka #WebDesign #OnlineBooking",
    "html": "marketing/reels/reel-03.html",
    "video": "https://raw.githubusercontent.com/tracesolutionsglobal/tracesolutionsglobal/main/marketing/assets/reels/reel-03.mp4",
-   "notes": "2026-12-26 00:05 Asia/Colombo: not posted. No owner reply by midnight, but the reel has no voiceover (voice file could not be made: ElevenLabs out of credits). Owner emailed. Post after it is voiced, or if the owner explicitly says to post it as is. | 2026-12-27 00:05 Asia/Colombo: still held. No owner reply; no voiceover yet. Owner emailed again. | 2026-12-27 16:55 Asia/Colombo: voiced and re-rendered; sent to owner for approval. Posts at midnight if no reply (owner rule).",
+   "notes": "2026-12-26 00:05 Asia/Colombo: not posted. No owner reply by midnight, but the reel has no voiceover (voice file could not be made: ElevenLabs out of credits). Owner emailed. Post after it is voiced, or if the owner explicitly says to post it as is. | 2026-12-27 00:05 Asia/Colombo: still held. No owner reply; no voiceover yet. Owner emailed again. | 2026-12-27 16:55 Asia/Colombo: voiced and re-rendered; sent to owner for approval. Posts at midnight if no reply (owner rule). | 2026-12-27 16:55 Asia/Colombo: owner said post now; published to Instagram tracesolutionsglobal (media 18146404369714705).",
    "voice": {
     "flow": "https://elevenlabs.io/app/flows/Wzc7k1LHJBBmTFFgROX5",
     "generation_id": "7QZguGRLHFlIW6iHTuav",
@@ -162,7 +162,9 @@
      14.6,
      20.9
     ]
-   }
+   },
+   "instagram_media_id": "18146404369714705",
+   "posted_at": "2026-12-27T16:55+05:30"
   },
   {
    "id": "reel-04",
