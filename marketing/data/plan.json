@@ -959,6 +959,11 @@
       "at": "2026-12-26 23:05",
       "who": "Claude",
       "what": "Rescheduled 3 TSG posts that failed during the sign-in outage: tsg-06 27 Dec morning, tsg-07 27 Dec evening, tsg-08 28 Dec morning."
+    },
+    {
+      "when": "2026-12-27T08:30:00+05:30",
+      "who": "War Machine",
+      "text": "Daily check: site and 8 demos up, Supabase healthy, 12 jobs fine. All three Facebook pages now disconnected in Windsor.ai (Trace Street and Bake Away newly), so today's tsg-06, tsg-07 and tsc-10 will fail until the owner reconnects them. Bake Away images ba-02/03/04 missing; reels 02-04 held with no voiceover."
     }
   ]
 }
