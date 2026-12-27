@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26 23:05",
+  "updated": "2026-12-27 09:53",
   "image_base": "https://raw.githubusercontent.com/tracesolutionsglobal/tracesolutionsglobal/main/marketing/assets/",
   "cycle": {
     "anchor": "2026-12-14",
@@ -467,12 +467,13 @@
       "title": "Booking app concept",
       "image": "tsg/tsg-06-fitness.jpg",
       "caption": "Free trials booked while you sleep. 🌙\nA fitness studio concept we designed, with programs, coaches and online booking that works around the clock.\n\nBuild a free concept of your website in 2 minutes 👉 tracesolutionsglobal.com\n\n#TraceSolutionsGlobal #WebDesign #SmallBusiness #WebsiteDesign #SriLankaBusiness",
-      "status": "ready",
+      "status": "failed",
       "made_by": "Kavi",
       "posted": {},
       "slot": "morning",
       "approved": "2026-12-22",
-      "note": "Rescheduled after the Instagram/Facebook sign-in outage (owner asked 26 Dec to get posts back online)."
+      "note": "Rescheduled after the Instagram/Facebook sign-in outage (owner asked 26 Dec to get posts back online).",
+      "error": "Facebook and Instagram need sign-in: Windsor.ai sessions invalidated after a password change (owner must reconnect at onboard.windsor.ai)"
     },
     {
       "id": "ba-04",
@@ -964,6 +965,11 @@
       "when": "2026-12-27T08:30:00+05:30",
       "who": "War Machine",
       "text": "Daily check: site and 8 demos up, Supabase healthy, 12 jobs fine. All three Facebook pages now disconnected in Windsor.ai (Trace Street and Bake Away newly), so today's tsg-06, tsg-07 and tsc-10 will fail until the owner reconnects them. Bake Away images ba-02/03/04 missing; reels 02-04 held with no voiceover."
+    },
+    {
+      "when": "2026-12-27T09:53:00+05:30",
+      "who": "Falcon",
+      "text": "TSG morning: \"Booking app concept\" (tsg-06) not posted. Trace Solutions Global Facebook is disconnected in Windsor.ai (password changed) and Instagram refused the post (session invalidated after a password change). Windsor.ai reads are also paused: Free plan allows 1 connected account. Owner must reconnect the pages at onboard.windsor.ai; tonight's tsg-07 will fail too until then."
     }
   ]
 }
