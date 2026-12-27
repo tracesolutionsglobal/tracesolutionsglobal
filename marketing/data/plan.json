@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27 09:53",
+  "updated": "2026-12-27 10:51",
   "image_base": "https://raw.githubusercontent.com/tracesolutionsglobal/tracesolutionsglobal/main/marketing/assets/",
   "cycle": {
     "anchor": "2026-12-14",
@@ -970,6 +970,16 @@
       "when": "2026-12-27T09:53:00+05:30",
       "who": "Falcon",
       "text": "TSG morning: \"Booking app concept\" (tsg-06) not posted. Trace Solutions Global Facebook is disconnected in Windsor.ai (password changed) and Instagram refused the post (session invalidated after a password change). Windsor.ai reads are also paused: Free plan allows 1 connected account. Owner must reconnect the pages at onboard.windsor.ai; tonight's tsg-07 will fail too until then."
+    },
+    {
+      "when": "2026-12-27T10:50:00+05:30",
+      "who": "Black Widow",
+      "text": "Christmas day 13, clothing boutiques in Rajagiriya, Mount Lavinia, Kaduwela, Gampola: 80 found, 28 have a website, 39 new no-website leads saved (5 with email, 34 for calling). 13 not checked: Firecrawl credits ran out."
+    },
+    {
+      "when": "2026-12-27T10:51:00+05:30",
+      "who": "Spider-Man",
+      "text": "Christmas day 13: 5 Christmas offer emails sent to clothing boutiques via Resend (Rs. 35,000, ends 31 Dec). Follow-up set for 1 Jan."
     }
   ]
 }

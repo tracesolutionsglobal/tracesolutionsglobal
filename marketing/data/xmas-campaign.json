@@ -279,6 +279,22 @@
    "with_email": 9,
    "emailed": 9,
    "skipped_have_website": 11
+  },
+  {
+   "date": "2026-12-27",
+   "niche": "Clothing boutiques",
+   "cities": [
+    "Rajagiriya",
+    "Mount Lavinia",
+    "Kaduwela",
+    "Gampola"
+   ],
+   "found": 80,
+   "no_website": 39,
+   "with_email": 5,
+   "emailed": 5,
+   "skipped_have_website": 28,
+   "not_checked": 13
   }
  ],
  "price_html": "<p style=\"font-size:18px;margin:16px 0\">Our normal price: <s style=\"color:#888\">Rs. 65,000</s><br><b style=\"font-size:24px;color:#158A49\">Christmas price: Rs. 35,000</b></p>",
