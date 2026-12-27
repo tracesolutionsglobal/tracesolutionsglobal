@@ -82,6 +82,7 @@ a{color:var(--green)}
 .form textarea{min-height:120px;resize:vertical}
 .form input:focus,.form textarea:focus{outline:none;border-color:var(--green);box-shadow:0 0 0 4px rgba(13,139,118,.12)}
 .form .is-bad{border-color:#D3542A}
+#c-refwrap[hidden]{display:none}
 .hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
 .send{display:inline-flex;align-items:center;justify-content:center;gap:.4rem;min-height:48px;padding:0 1.4rem;border:0;border-radius:999px;background:#E4572E;color:#fff;font-family:var(--f-display);font-weight:700;font-size:1.02rem;line-height:1.1;cursor:pointer}
 .send:disabled{opacity:.6;cursor:progress}
@@ -146,6 +147,9 @@ a{color:var(--green)}
           <div><label for="c-email">Email</label><input id="c-email" name="email" type="email" autocomplete="email" placeholder="you@business.com"></div>
           <div class="full"><label for="c-country">Where is your business?</label>
             <select id="c-country" name="country"><option value="">Choose one…</option><option>United Kingdom</option><option>United States</option><option>Australia</option><option>Sri Lanka</option><option>Somewhere else</option></select></div>
+          <div><label for="c-source">How did you find us?</label>
+            <select id="c-source" name="source"><option value="">Choose one…</option><option>Instagram</option><option>Facebook</option><option>LinkedIn</option><option>Google search</option><option>Someone referred me</option><option>Other</option></select></div>
+          <div id="c-refwrap"><label for="c-ref">Who told you about us? <span style="opacity:.6">(optional)</span></label><input id="c-ref" name="referred_by" autocomplete="off" placeholder="Their name"></div>
           <div class="full"><label for="c-message">How can we help?</label><textarea id="c-message" name="message" placeholder="We need a website with online booking and a menu…"></textarea></div>
           <div class="hp" aria-hidden="true"><label for="c-website">Leave this empty</label><input id="c-website" name="website" tabindex="-1" autocomplete="off"></div>
           <div class="full f-foot"><small>We'll only use your details to reply to you. <a href="privacy.html">Privacy policy</a></small><button class="send" type="submit">Send message →</button></div>
@@ -205,6 +209,10 @@ a{color:var(--green)}
   const form = $("#contactForm"), status = $("#status");
   const show = (m, bad) => { status.hidden = false; status.textContent = m; status.classList.toggle("is-bad", !!bad); };
   const fetchT = window.fetchWithTimeout || fetch;
+  try { if (document.referrer && !document.referrer.includes(location.host) && !sessionStorage.getItem("ts_ref")) sessionStorage.setItem("ts_ref", document.referrer); } catch (err) {}
+  const srcSel = $("#c-source"), refWrap = $("#c-refwrap");
+  const syncRef = () => { refWrap.hidden = srcSel.value !== "Someone referred me"; };
+  srcSel.addEventListener("change", syncRef); syncRef();
   form.addEventListener("submit", async e => {
     e.preventDefault();
     const v = id => $(id).value.trim();
@@ -219,6 +227,10 @@ a{color:var(--green)}
     if (!email && !phone) return show("Add an email or a phone number so we can reply.", true);
     const btn = form.querySelector('[type="submit"]'); btn.disabled = true;
     const business = v("#c-business"), country = v("#c-country"), message = v("#c-message") || "(no message)";
+    const source = v("#c-source"), referredBy = v("#c-ref");
+    const qs = new URLSearchParams(location.search);
+    const utm = ["utm_source","utm_medium","utm_campaign","ref"].map(k => qs.get(k) && `${k}=${qs.get(k)}`).filter(Boolean).join(" ");
+    let cameFrom = ""; try { const r = sessionStorage.getItem("ts_ref") || document.referrer; if (r && !r.includes(location.host)) cameFrom = new URL(r).hostname; } catch (err) {}
     let sent = false;
     try {
       const fd = new FormData();
@@ -228,6 +240,7 @@ a{color:var(--green)}
       fd.append("name", name);
       if (email) { fd.append("email", email); fd.append("replyto", email); }
       fd.append("phone", phone); fd.append("business", business); fd.append("country", country);
+      fd.append("found_us", source || "(not chosen)"); fd.append("referred_by", referredBy); fd.append("came_from_site", cameFrom); fd.append("link_tags", utm);
       fd.append("message", message); fd.append("botcheck", "");
       const res = await fetchT("https://api.web3forms.com/submit", { method: "POST", body: fd, headers: { Accept: "application/json" } });
       const data = await res.json().catch(() => ({}));
@@ -235,18 +248,18 @@ a{color:var(--green)}
     } catch (err) { sent = false; }
     if (window.TSDB && TSDB.ready()) {
       try {
-        const notes = ["Contact page", `Name: ${name}`, business && `Business: ${business}`, phone && `Phone: ${phone}`, email && `Email: ${email}`, country && `Country: ${country}`].filter(Boolean).join("\n") + "\n\n" + message;
+        const notes = ["Contact page", `Name: ${name}`, business && `Business: ${business}`, phone && `Phone: ${phone}`, email && `Email: ${email}`, country && `Country: ${country}`, source && `Found us: ${source}`, referredBy && `Referred by: ${referredBy}`, cameFrom && `Came from: ${cameFrom}`, utm && `Link tags: ${utm}`].filter(Boolean).join("\n") + "\n\n" + message;
         await TSDB.rest("rpc/submit_website_lead", { method: "POST", body: { payload: {
           origin: "contact", name: `${business || name} enquiry`, client: business, businessType: "", stage: "lead", priority: "normal",
           contactName: name, phone, email, value: 0, paid: 0, startDate: new Date().toISOString().slice(0, 10), dueDate: "",
-          domain: "", brandColor: "#0D8B76", previewUrl: "", liveUrl: "", pages: "", features: "", notes,
+          leadSource: source, referredBy, cameFrom, utm, domain: "", brandColor: "#0D8B76", previewUrl: "", liveUrl: "", pages: "", features: "", notes,
           tasks: [{ t: "Reply to the enquiry", done: false }, { t: "Discovery call & brief", done: false }, { t: "Send proposal & quote", done: false }]
         } } });
         sent = true;
       } catch (err) { /* email may still have gone */ }
     }
     btn.disabled = false;
-    if (sent) { form.reset(); show(thanks); }
+    if (sent) { form.reset(); syncRef(); show(thanks); }
     else show("We couldn't send your message just now. Please try again or message us on WhatsApp.", true);
   });
 })();
