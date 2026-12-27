@@ -37,20 +37,97 @@
    "id": "reel-02",
    "date": "2026-12-24",
    "concept": "\"Message me for price\" loses customers",
-   "status": "needs_voice",
-   "voice_status": "needs_voice",
+   "status": "ready_hold",
+   "voice_status": "voiced",
    "note": "ElevenLabs workspace out of credits; rendered with music and sound effects only, scene timing estimated from the script.",
    "script": "\"Message me for price.\" Those four words are costing you customers. Some people will ask. Others just scroll on, to someone who shows the price. So show it. A clear menu, every item, every price, and an order button straight to your WhatsApp. They pick, they tap, and the order lands on your phone. Trace Solutions Global builds it in one to two days. Build your free website concept today, at tracesolutionsglobal dot com.",
    "caption": "\"Message me for price\" makes customers do the work, and many just scroll on. Show your menu and prices, with an order button straight to WhatsApp. Build your free website concept today: tracesolutionsglobal.com #SmallBusiness #SriLanka #WebDesign #WhatsAppOrders",
    "html": "marketing/reels/reel-02.html",
    "video": "https://raw.githubusercontent.com/tracesolutionsglobal/tracesolutionsglobal/main/marketing/assets/reels/reel-02.mp4",
-   "notes": "2026-12-25 00:05 Asia/Colombo: not posted. No owner reply by midnight, but the reel has no voiceover (ElevenLabs out of credits), and the posting rule holds reels without a voiceover. Owner emailed. Post after it is voiced, or if the owner explicitly says to post it as is. | 2026-12-26 00:05 Asia/Colombo: still held. No owner reply; no voiceover yet. Owner emailed again. | 2026-12-27 00:05 Asia/Colombo: still held. No owner reply; no voiceover yet. Owner emailed again. | 2026-12-27 17:03: voice generated (423 credits); waiting for owner to attach the MP3 (sandbox cannot download ElevenLabs files).",
+   "notes": "2026-12-25 00:05 Asia/Colombo: not posted. No owner reply by midnight, but the reel has no voiceover (ElevenLabs out of credits), and the posting rule holds reels without a voiceover. Owner emailed. Post after it is voiced, or if the owner explicitly says to post it as is. | 2026-12-26 00:05 Asia/Colombo: still held. No owner reply; no voiceover yet. Owner emailed again. | 2026-12-27 00:05 Asia/Colombo: still held. No owner reply; no voiceover yet. Owner emailed again. | 2026-12-27 17:03: voice generated (423 credits); waiting for owner to attach the MP3 (sandbox cannot download ElevenLabs files). | 2026-12-27 17:10 Asia/Colombo: voiced and rendered (29.5 s). Owner said do NOT post; keep ready. Emailed to owner. Do not auto-post at midnight; post only when the owner says so.",
    "voice": {
     "flow": "https://elevenlabs.io/app/flows/fqffQ8DyeerKgJ3toHos",
     "session_id": "OdEJR5MC8irax1fdAClb",
     "generation_id": "AeZ8LeQoeXiX4orLhAL7",
     "voice": "Lowen",
     "model": "eleven_v4"
+   },
+   "approval_status": "hold_owner",
+   "starts": [
+    0,
+    1.75,
+    4.8,
+    6.3,
+    9.6,
+    10.7,
+    13.75,
+    16.15,
+    19.5,
+    22.6
+   ],
+   "events": {
+    "dur": 29.5,
+    "whoosh": [
+     1.75,
+     4.8,
+     6.3,
+     9.6,
+     10.7,
+     13.75,
+     16.15,
+     19.5,
+     22.6
+    ],
+    "pop": [
+     0.35,
+     1.1,
+     2.05,
+     2.23,
+     2.41,
+     2.59,
+     5.25,
+     5.7,
+     8.2,
+     11.1,
+     11.35,
+     11.6,
+     14.25,
+     20.3
+    ],
+    "ping": [
+     6.0,
+     15.4,
+     16.5,
+     17.15
+    ],
+    "click": [
+     [
+      8.3,
+      1,
+      0.1
+     ],
+     [
+      15.25,
+      1,
+      0.1
+     ]
+    ],
+    "boom": [
+     9.8
+    ],
+    "fail": [
+     3.4
+    ],
+    "chime": [
+     10.2,
+     17.9,
+     19.7,
+     22.7
+    ],
+    "riser": [
+     9.0,
+     21.9
+    ]
    }
   },
   {
@@ -177,8 +254,8 @@
    "id": "reel-04",
    "date": "2026-12-26",
    "concept": "Instagram-only business: the algorithm decides who sees you; a website you own",
-   "status": "needs_voice",
-   "voice_status": "needs_voice",
+   "status": "ready_hold",
+   "voice_status": "voiced",
    "note": "Voiceover generated in ElevenLabs (Lowen, eleven_v4, one take, 26.9 s) but the MP3 download is blocked from the cloud workspace (host not allowed). Rendered with music and sound effects only. Scene starts ARE taken from the real word timings, so the voice can be muxed in without re-timing: reel_audio.py events (in this entry) + voice.mp3, then ffmpeg mux.",
    "script": "Your whole business lives on Instagram? Then an algorithm decides who sees you. You post, and you don't control who sees it. A website is different. It's yours. Your services, your prices, a message button, found on Google, any time. Keep Instagram, and link it to a home you own. Trace Solutions Global builds it in one to two days. Build your free website concept today, at tracesolutionsglobal dot com.",
    "caption": "On Instagram, an algorithm decides who sees your posts. A website is yours: your services, your prices, a message button, found on Google any time. Keep Instagram and link it to a home you own. Build your free website concept today: tracesolutionsglobal.com #SmallBusiness #SriLanka #WebDesign #InstagramBusiness",
@@ -270,8 +347,8 @@
      18.4
     ]
    },
-   "approval_status": "awaiting_approval",
-   "notes": "2026-12-27 00:05 Asia/Colombo: not posted. No owner reply by midnight, but the video has no voiceover (voice generated in ElevenLabs but the MP3 could not be downloaded to the cloud workspace). Owner emailed. Post after the voice is muxed in, or if the owner explicitly says to post it as is."
+   "approval_status": "hold_owner",
+   "notes": "2026-12-27 00:05 Asia/Colombo: not posted. No owner reply by midnight, but the video has no voiceover (voice generated in ElevenLabs but the MP3 could not be downloaded to the cloud workspace). Owner emailed. Post after the voice is muxed in, or if the owner explicitly says to post it as is. | 2026-12-27 17:10 Asia/Colombo: voiced and rendered (29.5 s). Owner said do NOT post; keep ready. Emailed to owner. Do not auto-post at midnight; post only when the owner says so."
   },
   {
    "id": "reel-05",
