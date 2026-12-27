@@ -1,0 +1,491 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Salon Neat by Harsha Perera</title>
+<meta name="robots" content="noindex,nofollow">
+<meta name="claude:search" content="A website concept for Salon Neat, a unisex hair, beauty and grooming salon in Nugegoda, Sri Lanka. Visitors browse services, watch reels, book a chair online and try a digital stamp card that gives a free visit after nine. Black and white editorial look with serif headings, like a salon or barbershop website with online booking and a loyalty card.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,500;6..96,700&family=Cinzel:wght@600&family=Inter:wght@400;500;600;700&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0b0b0b);--ink:light-dark(#0b0b0b,#f4f4f2);--mute:light-dark(#5c5c5c,#a9a9a6);--line:light-dark(#e3e3e0,#262626);--soft:light-dark(#f4f4f2,#151515);--blk:#0b0b0b;--wht:#fff;--red:#c9a96e}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Bodoni Moda",Georgia,serif;font-weight:500;line-height:1.05;margin:0}
+h2{font-size:clamp(32px,5vw,50px)}
+a{color:inherit}img,video{display:block;max-width:100%}
+.wrap{max-width:1240px;margin:0 auto;padding:0 20px}
+section{padding:88px 0}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 24px;border-radius:999px;font:600 15px Inter,sans-serif;text-decoration:none;border:1.5px solid currentColor;background:none;color:inherit;cursor:pointer}
+.btn.fill{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.btn:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+.lead{color:var(--mute);max-width:60ch;margin:14px 0 0;font-size:17px}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.demo{background:var(--red);color:#0b0b0b;font-size:13px;text-align:center;padding:7px 16px}
+header{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;gap:24px;height:68px}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none}
+.logo b{font:600 19px/1 Cinzel,serif;letter-spacing:.14em}
+.logo small{display:block;font-size:11px;color:var(--mute);margin-top:3px}
+nav{display:flex;gap:22px;margin-left:auto;font-size:15px}
+nav a{text-decoration:none;color:var(--mute)}nav a:hover{color:var(--ink)}
+header .btn{min-height:42px;padding:0 18px}
+@media(max-width:860px){nav{display:none}header .btn{margin-left:auto}}
+</style>
+<style>
+#ld{position:fixed;inset:0;z-index:100;background:#0b0b0b;color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:22px;transition:opacity .6s,visibility .6s;animation:ldfs 0s linear 3s forwards}
+#ld.done{opacity:0;visibility:hidden}
+@keyframes ldfs{to{opacity:0;visibility:hidden}}
+#ld b{font:600 22px Cinzel,serif;letter-spacing:.22em}
+#ld .n{font:500 64px/1 "Bodoni Moda",serif;font-variant-numeric:tabular-nums}
+#ld .bar{width:200px;height:2px;background:#2a2a2a;overflow:hidden}#ld .bar i{display:block;height:100%;width:0;background:#c9a96e}
+#ld small{font-size:12px;color:#8a8a8a;letter-spacing:.04em}
+</style>
+<div id="ld" aria-hidden="true">
+  <svg width="54" height="54" viewBox="0 0 34 34"><circle cx="17" cy="17" r="15.5" fill="none" stroke="#fff" stroke-width="1.4"/><path d="M11 24V10l12 14V10" fill="none" stroke="#fff" stroke-width="2.2" stroke-linejoin="round"/></svg>
+  <b>SALON NEAT</b>
+  <div class="n"><span id="ldn">0</span></div>
+  <div class="bar"><i id="ldb"></i></div>
+  <small>Hair · Beauty · Grooming</small>
+</div>
+<div class="demo">Website concept made for Salon Neat by Trace Solutions Global. This is a demo, so no booking is really sent.</div>
+<header><div class="wrap">
+  <a class="logo" href="#top" aria-label="Salon Neat home">
+    <svg width="34" height="34" viewBox="0 0 34 34" aria-hidden="true"><circle cx="17" cy="17" r="15.5" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M11 24V10l12 14V10" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round"/></svg>
+    <span><b>SALON NEAT</b><small>by Harsha Perera · Unisex</small></span>
+  </a>
+  <nav><a href="#services">Services</a><a href="#book">Book</a><a href="#card">Neat Card</a><a href="#weddings">Weddings</a><a href="#visit">Visit</a></nav>
+  <a class="btn fill" href="#book">Book a chair</a>
+</div></header>
+
+<style>
+.story{position:relative;height:420vh;background:#0b0b0b;color:#fff}
+.stage{position:sticky;top:68px;height:calc(100vh - 68px);overflow:hidden}
+.stage canvas{position:absolute;inset:0;width:100%;height:100%}
+.ch{position:absolute;left:0;right:0;top:9%;text-align:center;padding:0 20px;pointer-events:none}
+.ch h2{font-size:clamp(48px,9vw,120px);transition:opacity .35s,transform .35s}
+.ch p{margin:10px auto 0;color:#bdbdbd;max-width:40ch;font-size:17px;transition:opacity .35s}
+.dots{position:absolute;right:20px;top:50%;transform:translateY(-50%);display:grid;gap:10px}
+.dots i{width:8px;height:8px;border-radius:50%;background:#3a3a3a;transition:.3s}.dots i.on{background:#c9a96e;transform:scale(1.3)}
+.hint{position:absolute;left:50%;bottom:22px;transform:translateX(-50%);font-size:13px;color:#9b9b9b;display:flex;flex-direction:column;align-items:center;gap:6px;transition:opacity .3s}
+.hint span{width:22px;height:34px;border:1.5px solid #666;border-radius:12px;position:relative}.hint span::after{content:"";position:absolute;left:50%;top:7px;width:3px;height:7px;margin-left:-1.5px;background:#c9a96e;border-radius:2px;animation:wh 1.4s infinite}
+@keyframes wh{50%{transform:translateY(8px);opacity:.3}}
+.go{position:absolute;left:50%;bottom:9%;transform:translateX(-50%);opacity:0;transition:opacity .4s;pointer-events:none}
+.go.on{opacity:1;pointer-events:auto}
+@media(max-width:860px){.hint{bottom:84px}.go{bottom:96px}}
+.go .btn{background:#c9a96e;color:#0b0b0b;border-color:#c9a96e}
+</style>
+<section class="story" id="story" aria-label="Scroll through a cut at Salon Neat">
+  <div class="stage">
+    <canvas id="sc"></canvas>
+    <div class="ch"><h2 id="chT">Take a seat.</h2><p id="chP">Scroll down and watch a cut come together.</p></div>
+    <div class="dots" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+    <div class="hint" id="hint"><span></span>Scroll</div>
+    <div class="go" id="go"><a class="btn" href="#book">Book your chair</a></div>
+  </div>
+</section>
+
+<style>
+.hero{background:var(--blk);color:var(--wht);padding:0}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:48px;align-items:center;min-height:calc(100vh - 110px);padding-top:48px;padding-bottom:48px}
+.hero h1{font-size:clamp(44px,6.4vw,84px)}
+.hero h1 i{font-style:italic}
+.hero .lead{color:#bdbdbd}
+.hero .row{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.hero .btn.fill{background:#fff;color:#0b0b0b;border-color:#fff}
+.facts{display:flex;flex-wrap:wrap;gap:28px;margin-top:44px;padding-top:24px;border-top:1px solid #2a2a2a}
+.facts div{font-size:13px;color:#9b9b9b}.facts b{display:block;font:500 30px/1.1 "Bodoni Moda",serif;color:#fff}
+.reel{position:relative;justify-self:center;width:min(100%,380px);aspect-ratio:9/16;border-radius:28px;overflow:hidden;background:#1a1a1a;box-shadow:0 30px 80px rgba(0,0,0,.6)}
+.reel video{width:100%;height:100%;object-fit:cover}
+.reel span{position:absolute;left:14px;bottom:14px;right:14px;font-size:13px;background:rgba(0,0,0,.55);padding:10px 12px;border-radius:14px;backdrop-filter:blur(6px)}
+.snd{position:absolute;top:12px;right:12px;display:flex;align-items:center;gap:6px;min-height:44px;padding:0 14px;border-radius:99px;border:0;background:rgba(0,0,0,.6);color:#fff;font:600 13px Inter;cursor:pointer;backdrop-filter:blur(6px)}.snd[aria-pressed=true]{background:#c9a96e;color:#0b0b0b}
+.reel em{position:absolute;top:14px;left:14px;font:600 12px Inter;background:var(--red);color:#0b0b0b;padding:5px 10px;border-radius:99px;font-style:normal}
+@media(max-width:860px){.hero .wrap{grid-template-columns:1fr;min-height:0}.reel{width:min(100%,330px)}}
+</style>
+<section class="hero" id="top"><div class="wrap">
+  <div>
+    <h1>Hair, beauty and grooming. <i>Done neat.</i></h1>
+    <p class="lead">Cuts, colour, Hair Botox and wedding-day styling for ladies and gents, by Harsha Perera and team at Jubilee Post, Nugegoda.</p>
+    <div class="row"><a class="btn fill" href="#book">Book a chair</a><a class="btn" href="#services">See services</a></div>
+    <div class="facts">
+      <div><b><span data-to="4.7" data-dec="1">0</span> ★</b>Google, <span data-to="78">0</span> reviews</div>
+      <div><b>5/5</b>Facebook</div>
+      <div><b><span data-to="4">0</span> years</b>in Nugegoda</div>
+    </div>
+  </div>
+  <div class="reel"><video id="heroV" src="vid/botox.mp4" poster="img/botox-poster.jpg" autoplay muted loop playsinline></video><button class="snd" id="snd" type="button" aria-label="Turn sound on" aria-pressed="false"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 9v6h4l5 4V5L8 9z" fill="currentColor"/><path id="sndW" d="M17 9l4 6M21 9l-4 6"/></svg><span id="sndL">Sound on</span></button><em>Most watched</em><span>Hair Botox day: a little treatment, a lot of shine.</span></div>
+</div></section>
+
+<style>
+.svc{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1px;background:var(--line);border:1px solid var(--line);margin-top:44px}
+.svc article{background:var(--bg);padding:30px 26px;display:flex;flex-direction:column;gap:10px}
+.svc h3{font-size:26px}
+.svc p{margin:0;color:var(--mute);flex:1}
+.svc small{color:var(--ink);font-weight:600;font-size:14px}
+.svc button{align-self:flex-start;margin-top:8px;background:none;border:0;padding:6px 0;font:600 15px Inter;color:var(--ink);border-bottom:1.5px solid var(--red);cursor:pointer;min-height:44px}
+.note{font-size:13px;color:var(--mute);margin-top:14px}
+@media(max-width:860px){.svc{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="services"><div class="wrap">
+  <h2>What we do</h2>
+  <p class="lead">For ladies, gents and kids. One chair, every look. Pick a service and book it in under a minute.</p>
+  <div class="svc" id="svcList"></div>
+  <p class="note">Rates are flexible, and every price is confirmed before we start.</p>
+</div></section>
+
+<style>
+#book{background:var(--soft)}
+.bk{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:48px;align-items:start}
+.panel{background:var(--bg);border:1px solid var(--line);border-radius:22px;padding:28px}
+.step{font-size:13px;color:var(--mute);margin:20px 0 10px}.step:first-child{margin-top:0}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips button{min-height:44px;padding:0 16px;border-radius:12px;border:1px solid var(--line);background:var(--bg);color:var(--ink);font:500 15px Inter;cursor:pointer}
+.chips button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.chips button:disabled{opacity:.35;text-decoration:line-through;cursor:not-allowed}
+.days button{display:flex;flex-direction:column;align-items:center;justify-content:center;min-width:64px;height:64px;line-height:1.2}
+.days small{font-size:12px;opacity:.7}
+.f2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px}
+label{display:block;font-size:13px;color:var(--mute)}
+input,select{width:100%;margin-top:6px;height:48px;border-radius:12px;border:1px solid var(--line);background:var(--bg);color:var(--ink);font:16px Inter;padding:0 14px}
+.sum{margin-top:22px;padding-top:18px;border-top:1px solid var(--line);display:flex;flex-wrap:wrap;gap:14px;align-items:center;justify-content:space-between}
+.sum p{margin:0;font-size:15px}
+.done{text-align:center;padding:20px 0}
+.done .tick{width:72px;height:72px;border-radius:50%;background:var(--ink);color:var(--bg);display:grid;place-items:center;margin:0 auto 18px;font-size:34px}
+.done h3{font-size:32px}
+.wa{margin:18px auto 0;max-width:360px;text-align:left;background:#e7f7ec;color:#0b2b16;border-radius:16px 16px 16px 4px;padding:14px 16px;font-size:14px}
+.wa b{display:block;font-size:12px;color:#1f7a3d;margin-bottom:4px}
+@media(max-width:860px){.bk{grid-template-columns:1fr}.f2{grid-template-columns:1fr}}
+</style>
+<section id="book"><div class="wrap bk">
+  <div>
+    <h2>Book a chair</h2>
+    <p class="lead">Choose your service, a day and a time. The booking lands straight on the salon's WhatsApp, so there's no waiting for a reply.</p>
+    <p class="lead">Rather call? 071 731 0661 or 071 900 0210.</p>
+  </div>
+  <div class="panel" id="bkPanel">
+    <form id="bkForm">
+      <p class="step">1. Service</p><div class="chips" id="bkSvc"></div>
+      <p class="step">2. Stylist</p><div class="chips" id="bkWho"></div>
+      <p class="step">3. Day</p><div class="chips days" id="bkDay"></div>
+      <p class="step">4. Time</p><div class="chips" id="bkTime"></div>
+      <p class="note">Open every day, 8:30 AM to 8 PM. Sample free slots; booked ones are crossed out.</p>
+      <p class="step">5. Your details</p>
+      <div class="f2"><label>Name<input id="bkName" autocomplete="name" required></label><label>Mobile<input id="bkPhone" type="tel" inputmode="tel" autocomplete="tel" placeholder="07X XXX XXXX" required></label></div>
+      <div class="sum"><p id="bkSum">Pick a service to start.</p><button class="btn fill" id="bkGo" type="submit">Confirm booking</button></div>
+    </form>
+    <div class="done" id="bkDone" hidden></div>
+  </div>
+</div></section>
+
+<style>
+.cardsec{background:var(--blk);color:#fff}
+.cardsec .lead{color:#bdbdbd}
+.cs{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:56px;align-items:center}
+.ncard{aspect-ratio:1.6;max-width:520px;width:100%;border-radius:22px;padding:26px;background:linear-gradient(135deg,#1c1c1c,#050505);border:1px solid #333;display:flex;flex-direction:column;justify-content:space-between;box-shadow:0 24px 60px rgba(0,0,0,.5)}
+.ncard .top{display:flex;justify-content:space-between;align-items:center}
+.ncard .top b{font:600 17px Cinzel,serif;letter-spacing:.14em}
+.ncard .top span{font-size:13px;color:#aaa}
+.stamps{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px}
+.stamps i{aspect-ratio:1;border-radius:50%;border:1.5px dashed #555;display:grid;place-items:center;font:600 11px Inter;font-style:normal;color:#777;transition:.25s}
+.stamps i.on{background:#fff;border:0;color:#0b0b0b}
+.stamps i.free{border-color:var(--red);color:var(--red)}
+.stamps i.free.on{background:var(--red);color:#0b0b0b}
+.ncard .bot{font-size:12px;color:#999;display:flex;justify-content:space-between}
+.cbtns{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.cardsec .btn.fill{background:#fff;color:#0b0b0b;border-color:#fff}
+.perks{display:grid;gap:14px;margin-top:30px}
+.perk{display:flex;gap:14px;background:#151515;border:1px solid #262626;border-radius:16px;padding:16px}
+.perk .ic{flex:none;width:40px;height:40px;border-radius:12px;background:#fff;color:#0b0b0b;display:grid;place-items:center;font:700 15px Inter}
+.perk p{margin:2px 0 0;color:#aaa;font-size:14px}
+.notif{margin-top:10px;background:#f4f4f2;color:#0b0b0b;border-radius:14px;padding:10px 12px;font-size:13px}
+.notif b{font-size:12px}
+.ap{margin-top:16px}.apc{background:#151515;border:1px solid #333;border-radius:18px;padding:20px}
+.apk{font-size:13px;color:#c9a96e;margin:0 0 6px}
+.owner{background:#f4f4f2;color:#0b0b0b;border-radius:14px;padding:10px 14px;font-size:14px;margin-bottom:14px}.owner b{display:block;font-size:12px;color:#5c5c5c}
+.aprow{display:flex;gap:10px}.aprow input{flex:1;letter-spacing:.4em;font-size:20px;text-align:center;background:#0b0b0b;color:#fff;border-color:#444}
+.cardsec label{color:#aaa}.aperr{min-height:1.4em;font-size:14px;color:#e8c98a;margin:8px 0 0}
+.aplink{background:none;border:0;color:#aaa;text-decoration:underline;font:14px Inter;cursor:pointer;min-height:44px;padding:0}
+@media(max-width:860px){.cs{grid-template-columns:1fr}}
+</style>
+<section class="cardsec" id="card"><div class="wrap cs">
+  <div>
+    <h2>The Neat Card</h2>
+    <p class="lead">A stamp card that lives on your phone. Scan the QR code at the counter after each visit. Your tenth visit is on us.</p>
+    <div class="perks">
+      <div class="perk"><div class="ic">1</div><div><b>Scan at the counter</b><p>No app to download and no paper card to lose. Every stamp is approved by the salon with a one-time code, so nobody can add their own.</p></div></div>
+      <div class="perk"><div class="ic">2</div><div><b>A reminder when it's time</b><p>Four weeks after your cut, we send you a WhatsApp message.</p><div class="notif"><b>Salon Neat</b><br>Hi Nimal, it's been 4 weeks since your last cut. Want your usual Saturday slot?</div></div></div>
+      <div class="perk"><div class="ic">3</div><div><b>Bring a friend</b><p>Share your own link. When they book, you both get a treat.</p></div></div>
+    </div>
+    <p class="note" style="color:#888">Example rewards and messages. Harsha chooses the real ones.</p>
+  </div>
+  <div>
+    <div class="ncard" aria-live="polite">
+      <div class="top"><b>SALON NEAT</b><span id="cCount">3 of 10</span></div>
+      <div class="stamps" id="stamps"></div>
+      <div class="bot"><span>Nimal P. · member since 2026</span><span>10th visit free</span></div>
+    </div>
+    <div class="cbtns"><button class="btn fill" id="addStamp" type="button">Add a visit (demo)</button><button class="btn" id="resetStamp" type="button" style="color:#fff">Start again</button></div>
+    <div class="ap" id="ap" hidden>
+      <div class="apc">
+        <p class="apk">Salon approval needed</p>
+        <p style="margin:0 0 12px">We sent a 4-digit code to the salon (071 731 0661). Ask at the counter and type it in.</p>
+        <div class="owner"><b>Salon's phone · demo</b><span id="apMsg"></span></div>
+        <label for="apCode">Code from the salon</label>
+        <div class="aprow"><input id="apCode" inputmode="numeric" maxlength="4" autocomplete="off" placeholder="0000"><button class="btn fill" id="apOk" type="button">Add stamp</button></div>
+        <p class="aperr" id="apErr" aria-live="polite"></p>
+        <button class="aplink" id="apCancel" type="button">Cancel</button>
+      </div>
+    </div>
+    <p id="cMsg" class="lead" style="min-height:1.6em"></p>
+  </div>
+</div></section>
+
+<style>
+.reels{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:40px}
+.reels figure{margin:0}
+.reels video{width:100%;aspect-ratio:9/16;object-fit:cover;border-radius:18px;background:#111}
+.reels figcaption{font-size:14px;color:var(--mute);margin-top:10px}
+@media(max-width:860px){.reels{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:12px}.reels figure{flex:0 0 72%;scroll-snap-align:start}}
+</style>
+<section id="work"><div class="wrap">
+  <h2>Fresh from the chair</h2>
+  <p class="lead">Recent work from the salon's Instagram. Tap a reel to play it.</p>
+  <div class="reels">
+    <figure><video src="vid/botox.mp4" poster="img/botox-poster.jpg" muted loop playsinline preload="none"></video><figcaption>Hair Botox treatment: soft, shiny and smooth.</figcaption></figure>
+    <figure><video src="vid/spike.mp4" poster="img/spike-poster.jpg" muted loop playsinline preload="none"></video><figcaption>Precision cut and Messi spike.</figcaption></figure>
+    <figure><video src="vid/colour.mp4" poster="img/colour-poster.jpg" muted loop playsinline preload="none"></video><figcaption>Cut, colour and a little hair magic.</figcaption></figure>
+  </div>
+</div></section>
+
+<style>
+#weddings{background:var(--soft)}
+.wg{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr) minmax(0,1fr);gap:14px;margin-top:40px}
+.wg img{width:100%;height:100%;object-fit:cover;border-radius:18px;aspect-ratio:4/5}
+.wg img:first-child{grid-row:span 2;aspect-ratio:auto}
+.wtop{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:20px}
+@media(max-width:860px){.wg{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.wg img:first-child{grid-column:span 2;grid-row:auto;aspect-ratio:4/5}}
+</style>
+<section id="weddings"><div class="wrap">
+  <div class="wtop"><div><h2>Ready for the big day</h2><p class="lead">Grooming and styling for grooms, brides and the whole wedding party. Book a trial before the day, then relax on the morning.</p></div><button class="btn fill" type="button" data-svc="Wedding grooming">Book a wedding trial</button></div>
+  <div class="wg">
+    <img src="img/couple.jpg" alt="Groom in a white embroidered jacket beside his bride, styled at Salon Neat">
+    <img src="img/groom.jpg" alt="Groom portrait with a sharp, clean cut and beard">
+    <img src="img/wedding.jpg" alt="Groom in a grey suit with his bride holding white roses">
+    <img src="img/lounge.jpg" alt="Couple on a leather sofa on their wedding day" style="grid-column:span 2;aspect-ratio:16/10">
+  </div>
+</div></section>
+
+<style>
+.rv{border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:56px 0}
+.rvg{display:grid;grid-template-columns:minmax(0,.8fr) repeat(2,minmax(0,1fr));gap:36px 40px;align-items:start}.rvg>div:first-child{grid-row:span 2}
+.rvg .big{font:500 64px/1 "Bodoni Moda",serif}
+.rvg p{margin:0;color:var(--mute);font-size:15px}.rvg figure{margin:0}.rvg blockquote{margin:0;font:500 21px/1.35 "Bodoni Moda",serif}.rvg figcaption{margin-top:12px;font-size:13px;color:var(--mute);padding-top:10px;border-top:1.5px solid var(--red);display:inline-block}
+@media(max-width:860px){.rvg{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="rv" id="reviews"><div class="wrap rvg">
+  <div><div class="big">4.7 ★</div><p>78 Google reviews</p><a class="btn" style="margin-top:16px" href="https://maps.google.com/maps?cid=15319168682385954124">Read them on Google</a></div>
+  <figure><blockquote>“Harsha ayya is the person who truly understands what hairstyle suits me best.”</blockquote><figcaption>Thisara K. · client since day one</figcaption></figure>
+  <figure><blockquote>“The hair colour turned out almost exactly like the reference photo I showed them.”</blockquote><figcaption>Gayani P. · cut, colour and curls</figcaption></figure>
+  <figure><blockquote>“Rates are very flexible and reasonable, and you guys go above and beyond with your service.”</blockquote><figcaption>Nipuni L. · colour and a new look</figcaption></figure>
+  <figure><blockquote>“He did a fantastic job. His team was also very friendly, welcoming and helpful.”</blockquote><figcaption>Sanoja D. · haircut with Harsha</figcaption></figure>
+</div></section>
+
+<style>
+.tm{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:56px;align-items:center}
+.tm img{border-radius:22px;width:100%;aspect-ratio:4/5;object-fit:cover;object-position:center 30%}
+.quote{font:500 italic clamp(22px,2.6vw,30px)/1.3 "Bodoni Moda",serif;margin:26px 0 0;padding-left:20px;border-left:2px solid var(--red)}
+@media(max-width:860px){.tm{grid-template-columns:1fr}}
+</style>
+<section id="team"><div class="wrap tm">
+  <img src="img/team.jpg" alt="Harsha Perera, seated in the centre, with the Salon Neat team at the salon's 4th anniversary">
+  <div>
+    <h2>Meet Harsha and the team</h2>
+    <p class="lead">Harsha Perera started Salon Neat four years ago at Jubilee Post. Today a small team of stylists looks after ladies and gents, from a quick trim to a full wedding look.</p>
+    <p class="quote">“Thank you for every chair you sat in, and every look you trusted us with.”</p>
+    <p class="note">From the salon's anniversary post. Harsha is in the centre of the photo.</p>
+  </div>
+</div></section>
+
+<style>
+.visit{background:var(--blk);color:#fff}
+.vg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1px;background:#262626;border:1px solid #262626;margin-top:40px}
+.vg div{background:var(--blk);padding:28px}
+.vg small{color:#9b9b9b;font-size:13px}
+.vg p{margin:8px 0 0;font:500 22px/1.3 "Bodoni Moda",serif}
+.vg a{display:inline-block;margin-top:14px;font-size:14px;border-bottom:1.5px solid var(--red);text-decoration:none;padding:6px 0}
+@media(max-width:860px){.vg{grid-template-columns:1fr}}
+.map{display:block;position:relative;margin-top:24px;border-radius:20px;overflow:hidden;border:1px solid #262626;text-decoration:none}.map svg{display:block;width:100%;height:auto;min-height:220px}.map span{position:absolute;right:16px;bottom:16px;background:#fff;color:#0b0b0b;font:600 14px Inter;padding:10px 16px;border-radius:99px}
+.mbar{display:none}@media(max-width:860px){.mbar{display:flex;position:fixed;left:12px;right:12px;bottom:12px;z-index:30;gap:8px}.mbar a{flex:1;min-height:50px;border-radius:99px;display:grid;place-items:center;font:600 15px Inter;text-decoration:none;background:#0b0b0b;color:#fff;border:1px solid #333}.mbar a+a{background:#fff;color:#0b0b0b}footer{padding-bottom:90px}}
+footer{background:var(--blk);color:#8a8a8a;font-size:13px;border-top:1px solid #222;padding:26px 0}
+footer .wrap{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between}
+</style>
+<section class="visit" id="visit"><div class="wrap">
+  <h2>Find us at Jubilee Post</h2>
+  <div class="vg">
+    <div><small>Address</small><p>No. 339/1/1, Kotte Road,<br>Jubilee Post, Nugegoda</p><a href="https://maps.google.com/maps?cid=15319168682385954124">Get directions</a></div>
+    <div><small>Call or WhatsApp · appointments recommended</small><p>071 731 0661<br>071 900 0210</p><a href="https://www.instagram.com/salon_neat_by_harsha/">Instagram @salon_neat_by_harsha</a></div>
+    <div><small>Opening hours</small><p>Every day<br>8:30 AM to 8 PM</p><a href="#book">Book a chair</a><p style="font:14px Inter;color:#9b9b9b;margin-top:12px">Cards accepted</p></div>
+  </div>
+  <a class="map" href="https://maps.google.com/maps?cid=15319168682385954124" aria-label="Open Salon Neat in Google Maps">
+    <svg viewBox="0 0 1200 360" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+      <rect width="1200" height="360" fill="#141414"/>
+      <g stroke="#2b2b2b" stroke-width="2" fill="none"><path d="M0 70H1200M0 290H1200M150 0V360M420 0V360M760 0V360M1040 0V360M0 210L1200 140"/></g>
+      <path d="M0 175C260 190 420 160 600 182S980 210 1200 168" stroke="#5a5a5a" stroke-width="16" fill="none" stroke-linecap="round"/>
+      <path d="M600 0V360" stroke="#3d3d3d" stroke-width="10"/>
+      <text x="80" y="160" fill="#8a8a8a" font-family="Inter,sans-serif" font-size="18">Kotte Road</text>
+      <text x="616" y="330" fill="#8a8a8a" font-family="Inter,sans-serif" font-size="16">to Nugegoda junction</text>
+      <circle cx="640" cy="178" r="46" fill="#c9a96e" opacity=".18"/>
+      <path d="M640 120c-22 0-40 17-40 39 0 30 40 66 40 66s40-36 40-66c0-22-18-39-40-39z" fill="#c9a96e"/>
+      <circle cx="640" cy="159" r="14" fill="#fff"/>
+      <rect x="690" y="120" width="260" height="62" rx="12" fill="#fff"/>
+      <text x="708" y="146" fill="#0b0b0b" font-family="Inter,sans-serif" font-size="18" font-weight="700">Salon Neat</text>
+      <text x="708" y="168" fill="#5c5c5c" font-family="Inter,sans-serif" font-size="14">339/1/1 Kotte Rd, Jubilee Post</text>
+    </svg>
+    <span>Open in Google Maps →</span>
+  </a>
+</div></section>
+<div class="mbar"><a href="#book">Book a chair</a><a href="#visit">Find us</a></div>
+<footer><div class="wrap"><span>© Salon Neat by Harsha Perera · Hair, beauty and grooming · Nugegoda</span><span>Website concept by Trace Solutions Global</span></div></footer>
+
+<script>
+{
+const SV=[
+ ["Haircut and styling","Ladies and gents. A cut that suits your face and is easy to style at home.","Gents from Rs 2,000"],
+ ["Precision cut and fade","Sharp lines, clean fades and on-trend spikes.","From Rs 2,000"],
+ ["Hair colour","Global colour, highlights and bold shades, from sun-kissed to full pink.","Price after a quick consult"],
+ ["Hair Botox and keratin","A deep treatment for soft, shiny, frizz-free hair. Our most-watched service.","Price after a quick consult"],
+ ["Hair setting","Party and event styling that holds all night.","Ask for a price"],
+ ["Facials","A fresh, glowing face before an event, or just because.","Ask for a price"],
+ ["Wedding grooming","Trial, cut, beard and day-of styling for grooms, brides and the wedding party.","Packages on request"]];
+const $=i=>document.getElementById(i);
+$('svcList').innerHTML=SV.map(s=>`<article><h3>${s[0]}</h3><p>${s[1]}</p><small>${s[2]}</small><button type="button" data-svc="${s[0]}">Book this</button></article>`).join('');
+const st={svc:null,who:'Any stylist',day:0,time:null};
+const WHO=['Any stylist','Harsha Perera'];
+const TIMES=['8:30','9:30','10:30','11:30','12:30','2:00','3:00','4:00','5:00','6:00','7:00'];
+const now=new Date();const days=[...Array(7)].map((_,i)=>{const d=new Date(now);d.setDate(now.getDate()+i);return d});
+const fmt=d=>d.toLocaleDateString('en-GB',{weekday:'short'});
+const BOOKED=new Set();
+const mins=t=>{let[h,m]=t.split(':').map(Number);if(h<8)h+=12;return h*60+m};
+const taken=(d,t)=>((d*7+t*3)%5)==0||BOOKED.has(d+'|'+TIMES[t])||(d==0&&mins(TIMES[t])<=now.getHours()*60+now.getMinutes()+30);
+function chips(id,items,key,label){$(id).innerHTML=items.map((v,i)=>`<button type="button" data-k="${key}" data-v="${i}" aria-pressed="${label(v,i)[1]}" ${label(v,i)[2]?'disabled':''}>${label(v,i)[0]}</button>`).join('')}
+function render(){
+ chips('bkSvc',SV,'svc',(s)=>[s[0],st.svc===s[0]]);
+ chips('bkWho',WHO,'who',(w)=>[w,st.who===w]);
+ chips('bkDay',days,'day',(d,i)=>[`${i==0?'Today':fmt(d)}<small>${d.getDate()} ${d.toLocaleDateString('en-GB',{month:'short'})}</small>`,st.day===i]);
+ chips('bkTime',TIMES,'time',(t,i)=>[t,st.time===t,taken(st.day,i)]);
+ const d=days[st.day];
+ $('bkSum').textContent=st.svc?`${st.svc} with ${st.who}, ${st.day==0?'today':d.toLocaleDateString('en-GB',{weekday:'long',day:'numeric',month:'long'})}${st.time?' at '+st.time:''}`:'Pick a service to start.';
+}
+document.addEventListener('click',e=>{
+ const b=e.target.closest('button');if(!b)return;
+ if(b.dataset.svc){st.svc=b.dataset.svc;render();$('book').scrollIntoView();return}
+ const k=b.dataset.k;if(!k)return;const i=+b.dataset.v;
+ if(k=='svc')st.svc=SV[i][0];if(k=='who')st.who=WHO[i];if(k=='day'){st.day=i;st.time=null}if(k=='time')st.time=TIMES[i];render();
+});
+$('bkForm').addEventListener('submit',e=>{
+ e.preventDefault();
+ const n=$('bkName').value.trim(),ph=$('bkPhone').value.replace(/[\s-]/g,'');
+ const err=!st.svc?'Please pick a service.':!st.time?'Please pick a time.':n.length<2?'Please type your name.':!/^(\+94|0)7\d{8}$/.test(ph)?'Please type a Sri Lankan mobile number, like 071 234 5678.':'';
+ if(err){$('bkSum').textContent=err;$('bkSum').style.color='#b8862b';return}
+ $('bkSum').style.color='';const d=days[st.day];BOOKED.add(st.day+'|'+st.time);
+ const when=`${st.day==0?'today':d.toLocaleDateString('en-GB',{weekday:'long',day:'numeric',month:'long'})} at ${st.time}`;
+ const ref='SN-'+String(Math.floor(1000+Math.random()*9000));const esc=x=>x.replace(/[<>&"']/g,'');
+ const box=$('bkDone');box.hidden=false;$('bkForm').hidden=true;
+ box.innerHTML=`<div class="tick">✓</div><h3>You're booked, ${esc(n.split(' ')[0])}</h3><p class="lead" style="margin:10px auto 0">${st.svc} with ${st.who}, ${when}.<br>Booking ref ${ref}</p><div class="wa"><b>New booking, sent to the salon's WhatsApp</b>${esc(n)} · ${esc(ph)}<br>${st.svc} · ${st.who}<br>${when} · ${ref}</div><p class="note">Demo only: on the live site this goes to 071 731 0661, the customer gets a WhatsApp confirmation, and a reminder the day before. To change or cancel, they reply to that message.</p><button class="btn" type="button" id="again" style="margin-top:14px">Make another booking</button>`;
+ $('bkPanel').scrollIntoView({block:'start'});
+ $('again').onclick=()=>{box.hidden=true;$('bkForm').hidden=false;$('bkForm').reset();st.time=null;render()};
+});
+render();
+// loader 0-100
+const ldn=$('ldn'),ldb=$('ldb'),LD=$('ld'),rm=matchMedia('(prefers-reduced-motion:reduce)').matches,T0=performance.now(),DUR=rm?1:1100;
+function countUp(){document.querySelectorAll('[data-to]').forEach(el=>{const to=+el.dataset.to,dec=+(el.dataset.dec||0),t1=performance.now();(function f(t){const k=Math.min(1,(t-t1)/1200),e=1-(1-k)**3;el.textContent=(to*e).toFixed(dec);if(k<1)requestAnimationFrame(f)})(t1)})}
+(function tick(t){const k=Math.min(1,(t-T0)/DUR),p=Math.round(100*(1-(1-k)**2));ldn.textContent=p;ldb.style.width=p+'%';if(k<1)requestAnimationFrame(tick);else setTimeout(()=>{LD.classList.add('done');countUp()},200)})(T0);
+// scroll story with salon tools
+const SC=$('sc'),cx=SC.getContext('2d'),story=$('story'),dots=[...document.querySelectorAll('.dots i')];
+const CH=[["Take a seat.","Scroll down and watch a cut come together."],["The cut.","Precise lines, shaped to your face."],["The style.","Blow-dried, combed and set to last."],["The finish.","Every cut, done neat."]];
+let W=0,H=0,dpr=1,mx=0,my=0,cur=-1;
+function size(){dpr=Math.min(2,devicePixelRatio||1);W=SC.clientWidth;H=SC.clientHeight;SC.width=W*dpr;SC.height=H*dpr;cx.setTransform(dpr,0,0,dpr,0,0)}
+new ResizeObserver(size).observe(SC);size();
+addEventListener('pointermove',e=>{mx=e.clientX/innerWidth-.5;my=e.clientY/innerHeight-.5});
+const cl=(v,a=0,b=1)=>Math.max(a,Math.min(b,v)),seg=(p,a,b)=>cl((p-a)/(b-a)),ease=t=>t<.5?2*t*t:1-(-2*t+2)**2/2;
+function gold(x0,y0,x1,y1){const g=cx.createLinearGradient(x0,y0,x1,y1);g.addColorStop(0,'#f3e3bd');g.addColorStop(.45,'#c9a96e');g.addColorStop(1,'#8a6a35');return g}
+function scissors(x,y,S,rot,open){cx.save();cx.translate(x,y);cx.rotate(rot);
+ for(const sgn of[-1,1]){cx.save();cx.rotate(sgn*open);
+  cx.fillStyle=gold(0,-S*.06,S,S*.06);cx.beginPath();cx.moveTo(-S*.04,-sgn*S*.055);cx.lineTo(S,-sgn*S*.006);cx.quadraticCurveTo(S*1.01,sgn*S*.004,S*.97,sgn*S*.012);cx.lineTo(0,sgn*S*.05);cx.closePath();cx.fill();
+  cx.strokeStyle=gold(-S*.6,0,0,0);cx.lineWidth=S*.045;cx.lineCap='round';cx.beginPath();cx.moveTo(0,0);cx.quadraticCurveTo(-S*.2,sgn*S*.03,-S*.34,sgn*S*.11);cx.stroke();
+  cx.beginPath();cx.ellipse(-S*.47,sgn*S*.17,S*.14,S*.1,sgn*.5,0,7);cx.stroke();cx.restore()}
+ cx.fillStyle='#0b0b0b';cx.beginPath();cx.arc(0,0,S*.035,0,7);cx.fill();cx.fillStyle='#f3e3bd';cx.beginPath();cx.arc(0,0,S*.02,0,7);cx.fill();cx.restore()}
+function comb(x,y,S,rot,a){if(a<=0)return;cx.save();cx.globalAlpha=a;cx.translate(x,y);cx.rotate(rot);cx.fillStyle='#f4f4f2';
+ cx.beginPath();cx.roundRect(-S/2,-S*.09,S,S*.1,S*.03);cx.fill();for(let i=0;i<22;i++){const tx=-S/2+S*.03+i*S*.043;cx.fillRect(tx,0,S*.018,S*(i<6?.13:.18))}cx.restore()}
+function dryer(x,y,S,rot,a,t){if(a<=0)return;cx.save();cx.globalAlpha=a;cx.translate(x,y);cx.rotate(rot);
+ cx.strokeStyle='rgba(201,169,110,.55)';cx.lineWidth=2;for(let i=0;i<5;i++){const k=(t*1.6+i/5)%1,yy=(i-2)*S*.07;cx.globalAlpha=a*(1-k);cx.beginPath();cx.moveTo(S*.62+k*S*.9,yy);cx.quadraticCurveTo(S*.82+k*S*.9,yy+S*.04*Math.sin(k*9),S*1+k*S*.9,yy);cx.stroke()}
+ cx.globalAlpha=a;cx.fillStyle='#f4f4f2';cx.beginPath();cx.arc(0,0,S*.26,0,7);cx.fill();cx.beginPath();cx.moveTo(S*.1,-S*.15);cx.lineTo(S*.62,-S*.1);cx.lineTo(S*.62,S*.1);cx.lineTo(S*.1,S*.15);cx.fill();
+ cx.fillStyle=gold(-S*.1,0,S*.1,S*.6);cx.beginPath();cx.roundRect(-S*.09,S*.12,S*.18,S*.62,S*.06);cx.fill();
+ cx.fillStyle='#0b0b0b';cx.beginPath();cx.arc(0,0,S*.12,0,7);cx.fill();cx.strokeStyle='#c9a96e';cx.lineWidth=S*.02;cx.beginPath();cx.arc(0,0,S*.08,0,7);cx.stroke();cx.restore()}
+let PTS=[];const HAIR=[...Array(1800)].map((_,i)=>({x:Math.sin(i*12.9898)%1,d:Math.abs(Math.sin(i*78.233))%1,a:Math.sin(i*4.1)*1.2,l:4+(i*37%7),w:i%5?1.1:1.7,g:i%3==0}));
+function buildPts(){const o=document.createElement('canvas'),w=Math.round(Math.min(W*.86,900)),h=Math.round(w*.2);o.width=w;o.height=h;const c=o.getContext('2d');c.fillStyle='#000';c.font=`600 ${Math.round(h*.72)}px Cinzel,Georgia,serif`;c.textAlign='center';c.textBaseline='middle';
+ c.letterSpacing=Math.round(h*.06)+'px';c.fillText('SALON NEAT',w/2,h/2);const d=c.getImageData(0,0,w,h).data,pts=[],st=Math.max(2,Math.round(w/330));
+ for(let y=0;y<h;y+=st)for(let x=0;x<w;x+=st)if(d[(y*w+x)*4+3]>140)pts.push([x-w/2,y-h/2]);
+ for(let i=pts.length-1;i>0;i--){const j=Math.floor(Math.abs(Math.sin(i*91.7))*i);[pts[i],pts[j]]=[pts[j],pts[i]]}PTS=pts}
+document.fonts&&document.fonts.ready.then(buildPts);new ResizeObserver(buildPts).observe(SC);
+function hair(p,ox,oy,S){const fall=seg(p,.2,.52),gat=ease(seg(p,.55,.86));if(fall<=0)return;cx.lineCap='round';const fy=H*.93,LX=W/2,LY=H*.42;
+ const NH=W>700?1800:1100;HAIR.forEach((h,i)=>{if(i>=NH)return;const st=h.d*.62,q=cl((fall-st)/.38);if(q<=0)return;
+  const x1=LX+h.x*W*.44,y0=oy-S*.3+h.d*S*.25,y1=fy-h.d*14;
+  let x=x1+Math.sin(q*6+i)*16*(1-q),y=y0+(y1-y0)*(q*q);
+  let ang=h.a+q*3,l=h.l,lw=h.w;
+  const T=PTS.length?PTS[i%PTS.length]:null;
+  if(T&&gat>0){const k=cl((gat-h.d*.25)/.75),e=ease(k),sw=Math.sin(k*Math.PI)*(60+h.d*80);x=L(x,LX+T[0],e)+Math.cos(i)*sw;y=L(y,LY+T[1],e)-Math.abs(Math.sin(i*.7))*sw;ang=L(ang,h.a*.9,e);l=L(h.l,W>700?3.4:2.4,e);lw=L(h.w,W>700?2.2:1.9,e)}
+  const al=Math.min(1,q*5);cx.strokeStyle=h.g?`rgba(222,196,140,${al})`:`rgba(240,240,236,${al*.9})`;cx.lineWidth=lw;
+  cx.beginPath();cx.moveTo(x-Math.cos(ang)*l,y-Math.sin(ang)*l);cx.quadraticCurveTo(x,y+2,x+Math.cos(ang)*l,y+Math.sin(ang)*l);cx.stroke()})}
+const L=(x,y,k)=>x+(y-x)*k;
+function frame(t){
+ const r=story.getBoundingClientRect(),tot=story.offsetHeight-SC.clientHeight,p=cl(-r.top/Math.max(1,tot));
+ cx.clearRect(0,0,W,H);const S=Math.min(W*.4,H*.42),cX=W/2+mx*30,cY=H*.6+my*20;
+ const g=cx.createRadialGradient(cX,cY,0,cX,cY,S*1.6);g.addColorStop(0,'rgba(201,169,110,'+(.10+.08*Math.sin(t/900))+')');g.addColorStop(1,'rgba(0,0,0,0)');cx.fillStyle=g;cx.fillRect(0,0,W,H);
+ const e1=ease(seg(p,0,.18)),snip=seg(p,.2,.5),mid=ease(seg(p,.5,.64)),fin=ease(seg(p,.8,.95)),sweep=seg(p,.55,.8);
+ // scissors
+ let sx=L(L(cX-S*.1,cX-S*.15,e1),cX-W*.27,mid),sy=L(L(cY,cY-S*.1,e1),cY-S*.5,mid),sr=L(L(-.15,-.35,e1)+mx*.2,-.8,mid),sS=L(S,S*.62,mid);
+ sx=L(sx,cX-S*.8,fin);sy=L(sy,cY+S*.35,fin);sr=L(sr,-Math.PI/2,fin);sS=L(sS,S*.48,fin);
+ const open=snip>0&&snip<1?.08+.28*Math.abs(Math.sin(snip*Math.PI*7)):(p<.2?.14+.06*Math.sin(t/500):L(.1,.03,fin));
+ hair(p,sx+Math.cos(sr)*sS*.85,sy+Math.sin(sr)*sS*.85,S);
+ scissors(sx,sy,sS,sr,open);
+ // comb
+ let qx=L(cX+W*.6,cX+S*.15,mid)+Math.sin(sweep*Math.PI*3)*S*.22*(1-fin),qy=cY+S*.1,qr=-.2+Math.sin(sweep*Math.PI*3)*.12,qS=S*.9;
+ qx=L(qx,cX-S*.12,fin);qy=L(qy,cY+S*.25,fin);qr=L(qr,Math.PI/2,fin);qS=L(qS,S*.5,fin);
+ comb(qx,qy,qS,qr,mid);
+ // dryer
+ let dx=L(cX-W*.6,cX-S*.45,mid),dy=cY+S*.45,dr=-.15,dS=S;
+ dx=L(dx,cX+S*.5,fin);dy=L(dy,cY+S*.18,fin);dr=L(dr,0,fin);dS=L(dS,S*.46,fin);
+ dryer(dx,dy,dS,dr,mid,t/1000);
+ // finish sparkle
+ const f=seg(p,.85,1);if(f>0){for(let i=0;i<10;i++){const a=i/10*Math.PI*2+t/3000,rr=Math.min(W*.46,480)*(.95+.05*Math.sin(t/400+i));const x=W/2+Math.cos(a)*rr,y=H*.42+Math.sin(a)*rr*.22,z=f*(3+2*Math.sin(t/300+i));cx.fillStyle='rgba(243,227,189,'+f+')';cx.beginPath();cx.moveTo(x,y-z*2);cx.lineTo(x+z*.6,y);cx.lineTo(x,y+z*2);cx.lineTo(x-z*.6,y);cx.fill()}}
+ const c=p<.2?0:p<.5?1:p<.8?2:3;if(c!==cur){cur=c;$('chT').textContent=CH[c][0];$('chP').textContent=CH[c][1];dots.forEach((d,i)=>d.classList.toggle('on',i==c))}
+ $('hint').style.opacity=p>.04?0:1;$('go').classList.toggle('on',p>.9);
+ requestAnimationFrame(frame)}
+requestAnimationFrame(frame);
+// hero sound
+$('snd').onclick=()=>{const v=$('heroV'),on=v.muted;v.muted=!on;if(on){v.play().catch(()=>{})}$('snd').setAttribute('aria-pressed',on);$('sndL').textContent=on?'Sound off':'Sound on';$('snd').setAttribute('aria-label',on?'Turn sound off':'Turn sound on');$('sndW').setAttribute('d',on?'M16 9a4 4 0 0 1 0 6M18.5 6.5a8 8 0 0 1 0 11':'M17 9l4 6M21 9l-4 6')};
+// Neat Card
+let n=3;
+function card(){$('stamps').innerHTML=[...Array(10)].map((_,i)=>`<i class="${i<n?'on':''} ${i==9?'free':''}">${i==9?'FREE':i<n?'✓':i+1}</i>`).join('');$('cCount').textContent=`${n} of 10`;
+ $('cMsg').textContent=n>=10?'Your 10th visit is free. Show this card at the counter.':n==9?'One more visit and the next one is free.':''}
+let code='';
+$('addStamp').onclick=()=>{if(n>=10){$('cMsg').textContent='Card full. Your free visit is ready.';return}code=String(1000+Math.floor(Math.random()*9000));$('apMsg').textContent=`Salon Neat: Approve a stamp for Nimal P. Code ${code}`;$('apCode').value='';$('apErr').textContent='';$('ap').hidden=false;$('apCode').focus()};
+$('apOk').onclick=()=>{if($('apCode').value.trim()!==code){$('apErr').textContent='That code doesn\'t match. Ask the salon again.';return}n++;card();$('ap').hidden=true;$('cMsg').textContent=n>=10?$('cMsg').textContent:'Stamp added, approved by the salon.'};
+$('apCode').addEventListener('keydown',e=>{if(e.key=='Enter')$('apOk').click()});
+$('apCancel').onclick=()=>{$('ap').hidden=true};$('resetStamp').onclick=()=>{n=0;card()};card();
+// reels play on tap
+document.querySelectorAll('.reels video').forEach(v=>v.addEventListener('click',()=>{v.paused?v.play().catch(()=>{}):v.pause()}));
+}
+</script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body>
+</html>
