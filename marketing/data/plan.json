@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T17:45:00+05:30",
+  "updated": "2026-12-27T18:53:00+05:30",
   "image_base": "https://raw.githubusercontent.com/tracesolutionsglobal/tracesolutionsglobal/main/marketing/assets/",
   "cycle": {
     "anchor": "2026-12-14",
@@ -368,9 +368,12 @@
       "title": "More Spaghetti",
       "image": "tsc/more-spaghetti.jpg",
       "caption": "More spaghetti, less upsetti. 🍝\nComfort food energy, streetwear fit.\n\nDM us to order 📩\n\n#TraceStreetClothing #TraceStreet #StreetwearSriLanka #OversizedTee #MadeInSriLanka",
-      "status": "ready",
+      "status": "posted",
       "made_by": "Kavi",
-      "posted": {}
+      "posted": {
+        "fb_post_id": "549538418231809_122193079466676703",
+        "at": "2026-12-27 18:53"
+      }
     },
     {
       "id": "tsg-04",
@@ -399,10 +402,10 @@
       "image": "ba/ba-02.jpg",
       "photo_prompt": "Close-up home-kitchen phone photo of fudgy chocolate brownie squares with crackly tops stacked on baking paper, warm daylight, no text",
       "caption": "Fudgy, crackly-topped brownies, cut fresh today. 🍫\nPerfect with tea, perfect for sharing (or not).\n\n📲 WhatsApp 077 648 0144 to order\n📍 22/5A Shramadana Mawatha, Pagoda Road, Nugegoda\n\n#BakeAway #NugegodaBakery #SriLankaBakery #HomeBaked",
-      "status": "needs_image",
+      "status": "skipped",
       "made_by": "Kavi",
       "posted": {},
-      "error": "Photo regenerated 27 Dec (Canva media MAHe64ZqN8c) but the cloud runner can't download Canva exports, so it is not in the repo. Bake Away Facebook also needs reconnecting in Windsor.ai."
+      "error": "No image: the cloud runner can't download Canva exports (network blocks Canva's export sites), so the brownie photo isn't in the repo. Bake Away Instagram also needs sign-in in Windsor.ai."
     },
     {
       "id": "tsc-11",
@@ -1325,6 +1328,11 @@
       "when": "2026-12-27T18:40:00+05:30",
       "who": "Black Panther",
       "text": "Weekly audit 21–27 Dec: 36 upcoming posts checked, no new rule breaks; 'Star Girl' (2 Jan) still held; wording note on the 1 Jan 'Bakery website' post. Ads read-only, no 'Do not contact' leads touched, no personal data, no agent emails except to the owner. Weekly brief written. Most urgent: reconnect the three Facebook pages in Windsor.ai."
+    },
+    {
+      "when": "2026-12-27T18:53:00+05:30",
+      "who": "Falcon",
+      "text": "Posted Trace Street Clothing 'More Spaghetti' to Facebook. Bake Away 'Brownie squares' skipped: no image (Canva exports can't be downloaded from the cloud runner). TSG slot posts are left to the twice-daily task."
     }
   ]
 }
