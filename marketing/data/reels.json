@@ -460,7 +460,7 @@
         ]
       },
       "approval_status": "awaiting_approval",
-      "notes": "2026-12-28 00:05 Asia/Colombo: not posted. No owner reply by midnight, but the video has no voiceover (voice generated in ElevenLabs but the MP3 could not be downloaded to the cloud workspace). Owner emailed. Post after the voice is muxed in, or if the owner explicitly says to post it as is."
+      "notes": "2026-12-28 00:05 Asia/Colombo: not posted. No owner reply by midnight, but the video has no voiceover (voice generated in ElevenLabs but the MP3 could not be downloaded to the cloud workspace). Owner emailed. Post after the voice is muxed in, or if the owner explicitly says to post it as is. | 2026-12-29 00:05 Asia/Colombo: still held, no owner reply, still no voiceover."
     },
     {
       "id": "reel-06",
@@ -564,7 +564,8 @@
           8.6,
           18.0
         ]
-      }
+      },
+      "notes": "2026-12-29 00:05 Asia/Colombo: not posted. No owner reply by midnight, but the video has no voiceover (voice generated in ElevenLabs but the MP3 could not be downloaded to the cloud workspace). Owner emailed. Post after the voice is muxed in, or if the owner explicitly says to post it as is."
     }
   ]
 }
