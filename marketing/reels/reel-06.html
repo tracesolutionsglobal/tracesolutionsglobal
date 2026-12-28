@@ -1,0 +1,87 @@
+<!DOCTYPE html><html><head><meta charset="utf-8">
+<style>
+@font-face{font-family:PB;font-weight:700;src:url('file:///usr/share/fonts/truetype/google-fonts/Poppins-Bold.ttf')}
+@font-face{font-family:PB;font-weight:600;src:url('file:///usr/share/fonts/truetype/google-fonts/Poppins-Medium.ttf')}
+@font-face{font-family:DM;src:url('file:///usr/share/fonts/truetype/google-fonts/ofl/dmsans/DMSans[opsz,wght].ttf');font-weight:100 1000}
+body{margin:0;background:#000}</style></head><body>
+<canvas id="c" width="720" height="1280"></canvas>
+<img id="wm" src="wordmark-light.png" style="display:none">
+<script src="engine.js"></script>
+<script>
+// reel-06: "Where are you located?" asked again and again – a map, hours and directions on one page.
+// Made-up demo business: Kola Kitchen (café, Galle). Scene starts set by setStarts or defaults.
+const INK='#012228';
+function pill(x,y,s,a,col=P.coral,size=22,sc=1){if(a<=0)return;X.save();X.globalAlpha*=a;X.font=F(700,size);const w=X.measureText(s).width+size*1.6;X.translate(x,y);X.scale(sc,sc);X.fillStyle=col==P.coral?'rgba(251,114,80,.18)':'rgba(45,190,108,.18)';rr(-w/2,-size*1.1,w,size*2.2,size*1.1);X.fill();txt(s,0,1,size,col,700,'center');X.restore()}
+function check(x,y,r,a){A(a,()=>{X.fillStyle=P.g;X.beginPath();X.arc(x,y,r,0,7);X.fill();X.strokeStyle=P.bg;X.lineWidth=r*.16;X.lineCap='round';X.beginPath();X.moveTo(x-r*.5,y);X.lineTo(x-r*.14,y+r*.36);X.lineTo(x+r*.54,y-r*.32);X.stroke()})}
+function cup(x,y,s,col='#F5B841'){X.fillStyle=col;X.beginPath();X.moveTo(x-s*.5,y-s*.3);X.lineTo(x+s*.5,y-s*.3);X.lineTo(x+s*.38,y+s*.45);X.lineTo(x-s*.38,y+s*.45);X.closePath();X.fill();X.strokeStyle=col;X.lineWidth=s*.12;X.beginPath();X.arc(x+s*.52,y,s*.2,-1.4,1.4);X.stroke();
+ X.strokeStyle='rgba(252,251,246,.8)';X.lineWidth=s*.07;X.lineCap='round';for(let i=-1;i<=1;i++){X.beginPath();X.moveTo(x+i*s*.22,y-s*.42);X.quadraticCurveTo(x+i*s*.22+s*.1,y-s*.58,x+i*s*.22,y-s*.74);X.stroke()}}
+// --- chat screen (generic messaging app, original design) ---
+const WHO=[['Nimali','#F5B841'],['Ruwan','#7DD3FC'],['Ayesha','#F9A8D4'],['Dilan','#A7F3D0'],['Kasun','#C4B5FD'],['Tharu','#FDBA74']];
+const MSGS=[[0,.25,0,'Hi! Where are you located? 📍'],[0,.95,1,'Where is your café?'],[0,1.55,2,'What time do you open?'],[0,2.2,3,'Are you open now?'],[0,2.95,4,'Are you open on Sunday?'],[0,3.5,5,'Sunday hours?? 🙏']];
+function msgT(m){const S=window.SCENES;return S[m[0]].t0+m[1]}
+function chatScreen(x,y,w,h,t,list,quiet=0){X.fillStyle='#EEF2EF';X.fillRect(x,y,w,h);
+ X.fillStyle=INK;X.fillRect(x,y,w,64);X.fillStyle='#F5B841';X.beginPath();X.arc(x+34,y+33,17,0,7);X.fill();cup(x+34,y+36,16,INK);txt('Kola Kitchen',x+62,y+24,19,P.paper,700);txt('Messages',x+62,y+46,14,P.mint,500);
+ const bh=74,gap=12,base=y+h-80;let stack=0;const vis=list.filter(m=>t>=msgT(m));
+ X.save();X.beginPath();X.rect(x,y+64,w,h-64-66);X.clip();
+ for(let i=vis.length-1;i>=0;i--){const m=vis[i],k=oc(pr(t,msgT(m),.35)),b=back(pr(t,msgT(m),.4));const yy=base-stack-bh;stack+=(bh+gap)*k;
+  X.save();X.translate(x+20,yy+bh/2);X.scale(b,b);const wh=WHO[m[2]];X.fillStyle=wh[1];X.beginPath();X.arc(18,0,18,0,7);X.fill();txt(wh[0][0],18,1,18,INK,700,'center');
+  X.font=F(500,18);const tw=Math.min(w-110,X.measureText(m[3]).width+32);X.fillStyle='#FFFFFF';X.shadowColor='rgba(0,0,0,.08)';X.shadowBlur=8;rr(44,-bh/2+4,tw,bh-8,18);X.fill();X.shadowBlur=0;
+  txt(wh[0],60,-14,13,'rgba(1,34,40,.55)',700);txt(m[3],60,12,18,INK,500);X.restore()}
+ X.restore();
+ X.fillStyle='#FFFFFF';X.fillRect(x,y+h-66,w,66);X.fillStyle='#EEF2EF';rr(x+14,y+h-52,w-28,40,20);X.fill();txt(quiet?'All caught up ✓':'Type a reply…',x+34,y+h-32,15,quiet?P.g2:'rgba(1,34,40,.4)',600)}
+// --- website pieces ---
+function siteTop(x,y,w,compact=0){X.fillStyle=INK;X.fillRect(x,y,w,56);X.fillStyle='#F5B841';X.beginPath();X.arc(x+30,y+28,15,0,7);X.fill();cup(x+30,y+31,14,INK);txt('Kola Kitchen',x+56,y+29,19,P.paper,700);
+ if(!compact){X.fillStyle='#FBE7B0';rr(x+14,y+68,w-28,96,16);X.fill();txt('Fresh coffee & rice and curry',x+30,y+102,17,INK,700);txt('Harbour Rd, Galle',x+30,y+132,16,'rgba(1,34,40,.65)',500)}}
+function mapView(x,y,w,h,lt,t0,pin=1){X.fillStyle='#E3EFE6';X.fillRect(x,y,w,h);X.strokeStyle='#FFFFFF';X.lineWidth=14;X.lineCap='round';
+ [[0,.3,1,.42],[.22,0,.34,1],[.64,0,.74,1],[0,.82,1,.7]].forEach(r=>{X.beginPath();X.moveTo(x+r[0]*w,y+r[1]*h);X.lineTo(x+r[2]*w,y+r[3]*h);X.stroke()});
+ X.fillStyle='#BFE3F0';X.beginPath();X.ellipse(x+w*.88,y+h*.16,w*.16,h*.12,0,0,7);X.fill();X.fillStyle='#CDEFD9';rr(x+w*.04,y+h*.48,w*.14,h*.2,10);X.fill();rr(x+w*.8,y+h*.5,w*.12,h*.16,10);X.fill();
+ if(pin){const b=back(pr(lt,t0,.45)),px=x+w*.5,py=y+h*.56-(1-b)*60+Math.sin(lt*4)*3*b;if(b>0)A(b,()=>{X.fillStyle='rgba(0,0,0,.15)';X.beginPath();X.ellipse(px,y+h*.56+4,16,6,0,0,7);X.fill();X.fillStyle=P.coral;X.beginPath();X.arc(px,py-38,22,Math.PI*.85,Math.PI*2.15);X.lineTo(px,py);X.closePath();X.fill();X.fillStyle='#FFF';X.beginPath();X.arc(px,py-38,8,0,7);X.fill()})}}
+const HOURS=[['Mon – Fri','7:00 am – 9:00 pm'],['Saturday','8:00 am – 10:00 pm'],['Sunday','8:00 am – 10:00 pm']];
+function hoursCard(x,y,w,lt,t0,hl){X.fillStyle='#FFFFFF';rr(x,y,w,214,16);X.fill();txt('🕒 Opening hours',x+18,y+30,18,INK,700);
+ const ok=back(pr(lt,t0+.5,.35));if(ok>0){X.save();X.translate(x+w-70,y+30);X.scale(ok,ok);X.fillStyle='rgba(45,190,108,.18)';rr(-56,-15,112,30,15);X.fill();txt('● Open now',0,1,13,P.g2,700,'center');X.restore()}
+ HOURS.forEach((r,i)=>{const k=oq(pr(lt,t0+.15+i*.15,.4));A(k,()=>{X.save();X.translate((1-k)*50,0);const yy=y+62+i*48;if(i==2&&hl>0){X.fillStyle='rgba(45,190,108,'+(.2*hl)+')';rr(x+8,yy-2,w-16,44,12);X.fill()}
+  txt(r[0],x+18,yy+20,17,INK,i==2&&hl>0?700:500);txt(r[1],x+w-18,yy+20,17,i==2&&hl>0?P.g2:INK,700,'right');X.restore()})})}
+function dirBtn(x,y,b,press=1){if(b<=0)return;X.save();X.translate(x,y);X.scale(b*press,b*press);X.fillStyle=P.g;X.shadowColor='rgba(45,190,108,.6)';X.shadowBlur=30;rr(-140,-32,280,64,32);X.fill();X.shadowBlur=0;txt('🧭 Get directions',0,2,22,INK,700,'center');X.restore()}
+function tile(x,y,ic,lab,a,sc){if(a<=0)return;X.save();X.globalAlpha*=a;X.translate(x,y);X.scale(sc,sc);X.fillStyle=P.card;rr(-90,-90,180,180,28);X.fill();X.strokeStyle=P.g;X.lineWidth=3;X.stroke();txt(ic,0,-22,56,P.paper,500,'center');txt(lab,0,50,22,P.mint,700,'center');X.restore()}
+const DEF=[
+ {draw:(lt,t)=>{const H=[["\"*Where* are you|*located*?\"",0],["\"What time|do you *open*?\"",1.42],["\"Are you open|on *Sunday*?\"",2.86]],D=window.SCENES[0].dur;
+   H.forEach((h,k)=>{const nx=k<2?H[k+1][1]:D-.45;if(lt>=h[1]-.05&&lt<nx+.3)headline(h[0],lt-h[1],150,60,.07,cl((lt-nx+.05)/.3))});
+   phone(360,820,360,640,oc(pr(lt,0,.4)),(x,y,w,h)=>chatScreen(x,y,w,h,t,MSGS));
+   const b=back(pr(lt,3.5,.4));if(b>0){X.save();X.translate(590,520);X.scale(b,b);X.fillStyle=P.coral;X.beginPath();X.arc(0,0,30,0,7);X.fill();txt('💬',0,2,26,P.paper,500,'center');X.restore()}}},
+ {head:"The same questions.|*Every day.*",hs:54,draw:(lt,t)=>{const D=['M','T','W','T','F','S','S'];
+   D.forEach((d,i)=>{const k=back(pr(lt,.1+i*.12,.35));if(k<=0)return;const cx=96+i*88;X.save();X.translate(cx,420);X.scale(k,k);X.fillStyle=P.card;rr(-36,-36,72,72,18);X.fill();X.strokeStyle=P.line;X.lineWidth=2;X.stroke();txt(d,0,2,26,P.paper,700,'center');
+    X.fillStyle=P.coral;X.beginPath();X.arc(26,-28,13,0,7);X.fill();txt('?',26,-27,16,P.paper,700,'center');X.restore()});
+   for(let i=0;i<3;i++){const q=oc(pr(lt,.6+i*.35,.35));A(q,()=>{const yy=560+i*130+(1-q)*40;X.fillStyle=P.g;rr(150,yy,480,96,24);X.fill();txt('You',176,yy+28,15,'rgba(1,34,40,.6)',700);txt("We're on Harbour Rd, open 7 to 9 🙏",176,yy+62,21,INK,600)})}
+   const b=back(pr(lt,1.9,.4));if(b>0)pill(360,1000+0,'Copy. Paste. Repeat.',1,P.coral,26,b)}},
+ {head:"Your customers are|telling you *something*.",hs:52,draw:(lt)=>{
+   ['Where?','When?','Sunday?'].forEach((s,i)=>{const k=oc(pr(lt,.1+i*.12,.35)),f=io(pr(lt,.6,.35));if(f<1)pill(160+i*200,470,s,k*(1-f),P.coral,24,1)});
+   [['📍','Location'],['🕒','Hours'],['🧭','Directions']].forEach((c,i)=>{const b=back(pr(lt,.7+i*.12,.45));tile(150+i*210,640,c[0],c[1],b>0?1:0,b)});
+   const b=back(pr(lt,1.35,.4));if(b>0)pill(360,860,'They just want to find you.',1,P.g,26,b)}},
+ {head:"A website puts|your *map*…",hs:60,draw:(lt)=>{const k=back(pr(lt,.05,.55));glow(360,800,360*Math.min(1,k),.3);
+   if(k>0){X.save();X.translate(360,820);X.scale(k,k);X.translate(-360,-820);phone(360,820,340,620,1,(x,y,w,h)=>{siteTop(x,y,w);
+    const mk=oc(pr(lt,.35,.4));X.save();rr(x+14,y+178,w-28,300*mk,16);X.clip();mapView(x+14,y+178,w-28,300,lt,.6);X.restore();
+    A(oc(pr(lt,.9,.3)),()=>{txt('📍 Harbour Rd, Galle',x+20,y+506,18,INK,700);txt('Next to the bus stand',x+20,y+534,15,'rgba(1,34,40,.6)',500)})});X.restore()}}},
+ {head:"…your *opening*|*hours*…",hs:60,draw:(lt)=>{phone(360,820,340,620,1,(x,y,w,h)=>{siteTop(x,y,w,1);
+   const mh=lerp(300,150,io(pr(lt,0,.5)));X.save();rr(x+14,y+70,w-28,mh,16);X.clip();mapView(x+14,y+70,w-28,mh,99,0);X.restore();
+   hoursCard(x+14,y+84+mh,w-28,lt,-.1,oc(pr(lt,.55,.3)))});
+   const b=back(pr(lt,.5,.35));if(b>0)pill(360,1190,'✅ Yes, open on Sunday',1,P.g,24,b)}},
+ {head:"…and a *directions*|button. One page.",hs:54,draw:(lt)=>{phone(360,820,340,620,1,(x,y,w,h)=>{siteTop(x,y,w,1);X.save();rr(x+14,y+70,w-28,150,16);X.clip();mapView(x+14,y+70,w-28,150,99,0);X.restore();hoursCard(x+14,y+234,w-28,99,0,1);
+   const press=lt>1.1&&lt<1.25?.93:1;dirBtn(x+w/2,y+h-60,back(pr(lt,.25,.45)),press)});tap(360,1070,lt,1.1);spark(360,1070,lt,1.15,12);
+   const ic=['📍','🕒','🧭'];ic.forEach((s,i)=>{const b=back(pr(lt,1.5+i*.12,.4));if(b>0){X.save();X.translate(240+i*120,1196);X.scale(b,b);X.fillStyle=P.card;X.beginPath();X.arc(0,0,34,0,7);X.fill();X.strokeStyle=P.g;X.lineWidth=3;X.stroke();txt(s,0,2,30,P.paper,500,'center');X.restore()}})}},
+ {head:"Tap once. They find|their *way to you*.",hs:54,draw:(lt)=>{const k=oc(pr(lt,0,.4));A(k,()=>{X.save();rr(80,360,560,620,30);X.clip();mapView(80,360,560,620,lt,.15);X.restore();X.strokeStyle=P.line;X.lineWidth=3;rr(80,360,560,620,30);X.stroke();
+   const pts=[[180,900],[275,880],[300,720],[370,700],[370,700]];const r=io(pr(lt,.3,1.2));const tot=pts.length-2;const seg=r*tot;let px=pts[0][0],py=pts[0][1];
+   X.strokeStyle='#1D4ED8';X.lineWidth=9;X.lineCap='round';X.lineJoin='round';X.setLineDash([2,16]);X.beginPath();X.moveTo(pts[0][0],pts[0][1]);for(let i=0;i<tot;i++){const f=cl(seg-i);if(f<=0)break;px=lerp(pts[i][0],pts[i+1][0],f);py=lerp(pts[i][1],pts[i+1][1],f);X.lineTo(px,py)}X.stroke();X.setLineDash([]);
+   glow(px,py,40,.5,'29,78,216');X.fillStyle='#FFF';X.beginPath();X.arc(px,py,15,0,7);X.fill();X.fillStyle='#1D4ED8';X.beginPath();X.arc(px,py,10,0,7);X.fill();
+   if(r<.15)txt('You',180,940,20,INK,700,'center')});
+   const q=oc(pr(lt,1.55,.4));notif(80,1030,560,'🧭','You have arrived','Kola Kitchen · Harbour Rd',q,(1-q)*30)}},
+ {head:"You get your|*time back*.",hs:62,draw:(lt,t)=>{const k=back(pr(lt,.05,.5));if(k>0){X.save();X.translate(360,520);X.scale(k,k);glow(0,0,200,.3);X.fillStyle=P.card;X.beginPath();X.arc(0,0,110,0,7);X.fill();X.strokeStyle=P.g;X.lineWidth=6;X.stroke();
+    for(let i=0;i<12;i++){const a=i/12*6.283;X.fillStyle=P.mint;X.beginPath();X.arc(Math.cos(a)*88,Math.sin(a)*88,4,0,7);X.fill()}
+    const rw=io(pr(lt,.1,.9));const ha=-1.57+2.2-rw*2.2,ma=-1.57+rw*-12.57+12.57;X.strokeStyle=P.paper;X.lineCap='round';X.lineWidth=9;X.beginPath();X.moveTo(0,0);X.lineTo(Math.cos(ha)*50,Math.sin(ha)*50);X.stroke();X.lineWidth=6;X.beginPath();X.moveTo(0,0);X.lineTo(Math.cos(ma)*76,Math.sin(ma)*76);X.stroke();X.fillStyle=P.g;X.beginPath();X.arc(0,0,10,0,7);X.fill();X.restore()}
+   const q=oc(pr(lt,.35,.35));notif(80,720,560,'💬','Messages','All caught up ✓',q,(1-q)*30);if(q>=1)check(600,766,16,oc(pr(lt,.6,.25)));
+   const b=back(pr(lt,.75,.35));if(b>0){X.save();X.translate(360,940);X.scale(b,b);cup(-205,4,40);X.restore();pill(400,940,'Back to what you do best',b,P.g,24,b)}}},
+ {draw:(lt)=>endCard(lt,'Build your free concept','tracesolutionsglobal.com',['Build your free','website concept'])}
+];
+window.SCENES=DEF.map((s,i)=>Object.assign({},s,{t0:(window.STARTS||[0,4.4,7.1,9.25,10.85,12.3,14.4,17.15,18.7])[i]}));
+function fixDur(){const S=window.SCENES;S.forEach((s,i)=>{s.dur=i+1<S.length?S[i+1].t0-s.t0:99})}fixDur();
+window.setStarts=(a)=>{window.SCENES.forEach((s,i)=>s.t0=a[i]);fixDur()};
+</script></body></html>
