@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T18:40:00+05:30",
+  "updated": "2026-12-28T08:16:00+05:30",
   "name": "TRACE",
   "note": "Counts and plain summaries only. Names and contact details stay in Supabase and Gmail.",
   "pipeline": {
@@ -35,8 +35,8 @@
       "summary": "Second website concept built: a vegetarian restaurant in Colombo (menu by time of day, WhatsApp order builder). The pull request is open for review. Last week's gym concept is still not merged, so no leads were moved to Demo ready."
     },
     "oshan": {
-      "last_run": "2026-12-27T08:30:00+05:30",
-      "summary": "All 13 pages up, Supabase healthy, all 12 TRACE and marketing jobs enabled and none failed. New: Trace Street Clothing and Bake Away Facebook are now disconnected too, so all three Facebook pages need reconnecting in Windsor.ai; Bake Away images ba-03 and ba-04 also missing; reel-04 held with no voiceover. Still wrong: TSG Instagram login, Bake Away Instagram sign-in, ba-02 image missing."
+      "last_run": "2026-12-28T08:16:00+05:30",
+      "summary": "All 13 pages up, Supabase healthy, all 12 TRACE and marketing jobs enabled and none failed. Better: Trace Solutions Global Facebook and Instagram are working again. Still wrong: Trace Street Clothing and Bake Away Facebook not connected in Windsor.ai, Bake Away Instagram needs sign-in, images ba-03 and ba-04 missing, TSG posts tsg-09 to tsg-15 waiting for approval, reels 02/04 held and reel-05 still awaiting approval."
     },
     "gaya": {
       "last_run": "2026-12-27T18:40:00+05:30",
@@ -44,14 +44,14 @@
     }
   },
   "ops": {
-    "checked": "2026-12-27T08:30:00+05:30",
+    "checked": "2026-12-28T08:16:00+05:30",
     "ok": false,
     "problems": [
-      "All three Facebook pages (Trace Solutions Global, Trace Street Clothing, Bake Away) are disconnected in Windsor.ai after a password change. Reconnect them at onboard.windsor.ai before 9:47 AM, or today's tsg-06, tsg-07 and Trace Street's tsc-10 (7 PM) will fail.",
-      "Trace Solutions Global Instagram shows as connected in Windsor.ai, but it refused yesterday's posts: log in at instagram.com and follow the security steps.",
+      "Trace Street Clothing and Bake Away Facebook pages are no longer connected in Windsor.ai (only Trace Solutions Global is listed). Reconnect both at onboard.windsor.ai before 7 PM tomorrow, or Trace Street's tsc-11 (29 Dec) will fail.",
       "Bake Away Instagram (bake_away_sl) still needs to sign in again on Windsor.ai (password changed).",
-      "Bake Away images ba-02 (today), ba-03 (29 Dec) and ba-04 (30 Dec) are not in the repo (404). Add marketing/assets/ba/ba-02.jpg, ba-03.jpg and ba-04.jpg, or Falcon will skip them.",
-      "Reels reel-02, reel-03 and now reel-04 are held with no voiceover (ElevenLabs). Top up ElevenLabs, or reply to the approval emails saying to post them as they are."
+      "Bake Away images ba-03 (29 Dec) and ba-04 (30 Dec) are still missing from the repo (404). Add marketing/assets/ba/ba-03.jpg and ba-04.jpg, or Falcon will skip them.",
+      "TSG slot posts tsg-09 (tonight 4:47 PM) to tsg-15 are on hold waiting for your approval; only approved posts go out.",
+      "Reels reel-02 and reel-04 are still held with no voiceover, and reel-05 (27 Dec) still shows 'awaiting approval' after the midnight run: check its approval email."
     ],
     "pages": [
       {
@@ -137,17 +137,17 @@
       {
         "name": "Trace Solutions Global",
         "channel": "Facebook",
-        "status": "needs sign-in"
+        "status": "connected"
       },
       {
         "name": "Trace Solutions Global",
         "channel": "Instagram",
-        "status": "needs sign-in"
+        "status": "connected"
       },
       {
         "name": "Trace Street Clothing",
         "channel": "Facebook",
-        "status": "needs sign-in"
+        "status": "not connected"
       },
       {
         "name": "Trace Street Clothing",
@@ -157,7 +157,7 @@
       {
         "name": "Bake Away",
         "channel": "Facebook",
-        "status": "needs sign-in"
+        "status": "not connected"
       },
       {
         "name": "Bake Away",
@@ -175,43 +175,43 @@
         "name": "Falcon daily posting (7 PM)",
         "enabled": true,
         "last_status": "succeeded",
-        "last_run": "2026-12-26T18:49:53+05:30"
+        "last_run": "2026-12-27T18:49:58+05:30"
       },
       {
         "name": "Falcon TSG twice daily (9:47 and 4:47 PM)",
         "enabled": true,
         "last_status": "succeeded",
-        "last_run": "2026-12-26T16:50:45+05:30"
+        "last_run": "2026-12-27T16:50:41+05:30"
       },
       {
         "name": "Marketing team Sundays (Captain America, Scarlet Witch, Hawkeye, Vision)",
         "enabled": true,
         "last_status": "succeeded",
-        "last_run": "2026-12-20T17:23:17+05:30"
+        "last_run": "2026-12-27T17:23:22+05:30"
       },
       {
         "name": "Daily concept reel: make + send for approval",
         "enabled": true,
         "last_status": "succeeded",
-        "last_run": "2026-12-26T11:13:56+05:30"
+        "last_run": "2026-12-27T11:13:46+05:30"
       },
       {
         "name": "Daily concept reel: post at midnight",
         "enabled": true,
         "last_status": "succeeded",
-        "last_run": "2026-12-27T00:03:27+05:30"
+        "last_run": "2026-12-28T00:03:36+05:30"
       },
       {
         "name": "War Machine daily health check",
         "enabled": true,
         "last_status": "running",
-        "last_run": "2026-12-27T08:14:07+05:30"
+        "last_run": "2026-12-28T08:13:58+05:30"
       },
       {
         "name": "Doctor Strange new enquiries",
         "enabled": true,
         "last_status": "succeeded",
-        "last_run": "2026-12-26T09:23:28+05:30"
+        "last_run": "2026-12-27T09:23:22+05:30"
       },
       {
         "name": "Black Widow weekly leads",
@@ -223,7 +223,7 @@
         "name": "Christmas outreach (Black Widow + Spider-Man)",
         "enabled": true,
         "last_status": "succeeded",
-        "last_run": "2026-12-26T10:39:59+05:30"
+        "last_run": "2026-12-27T10:39:59+05:30"
       },
       {
         "name": "Spider-Man sales drafts",
@@ -241,7 +241,7 @@
         "name": "Black Panther guardian + weekly brief",
         "enabled": true,
         "last_status": "succeeded",
-        "last_run": "2026-12-20T18:15:22+05:30"
+        "last_run": "2026-12-27T18:14:00+05:30"
       }
     ]
   },
