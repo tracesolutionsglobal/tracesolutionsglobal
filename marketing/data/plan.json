@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T09:52:00+05:30",
+ "updated": "2026-12-28T10:45:00+05:30",
  "image_base": "https://raw.githubusercontent.com/tracesolutionsglobal/tracesolutionsglobal/main/marketing/assets/",
  "cycle": {
   "anchor": "2026-12-14",
@@ -1373,6 +1373,16 @@
    "when": "2026-12-28T10:25:00+05:30",
    "who": "Black Widow",
    "text": "Weekly leads: 15 new no-website leads (10 cafés in Nugegoda, 5 estate agents in Kandy) added to the lead sheet. Pipeline now 597 leads."
+  },
+  {
+   "when": "2026-12-28T10:45:00+05:30",
+   "who": "Black Widow",
+   "text": "Christmas day 14 (Pharmacies): Google Maps search blocked, Firecrawl out of credits. No leads found today yet; retry set for ~17:36."
+  },
+  {
+   "when": "2026-12-28T10:45:00+05:30",
+   "who": "Spider-Man",
+   "text": "Christmas day 14: no emails sent (no leads). Will send after the evening retry."
   }
  ]
 }
