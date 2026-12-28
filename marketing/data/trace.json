@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-28T10:45:00+05:30",
+ "updated": "2026-12-28T17:50:00+05:30",
  "name": "TRACE",
  "note": "Counts and plain summaries only. Names and contact details stay in Supabase and Gmail.",
  "pipeline": {
-  "Leads": 597,
-  "New": 594,
+  "Leads": 657,
+  "New": 654,
   "Draft ready": 0,
   "Contacted": 0,
   "Called": 1,
@@ -13,8 +13,8 @@
  },
  "agents": {
   "dilini": {
-   "last_run": "2026-12-28T10:25:00+05:30",
-   "summary": "Weekly research: cafés & restaurants in Nugegoda and estate agents in Kandy (sectors not in the Christmas campaign). 40 places checked on Google Maps; 15 new leads with no own website (Maps lists no website; 7 spot-checked on Google showed only Facebook/Instagram pages) saved to the lead sheet: 10 cafés, 5 estate agents. None had a public email, so all are for calling or WhatsApp. Saved as source 'finder' (the lead sheet only allows finder/manual/harvey/import; tagged 'TRACE research' in notes), status 'New'."
+   "last_run": "2026-12-28T17:50:00+05:30",
+   "summary": "Christmas campaign day 14 (Pharmacies), run at 17:30 after Firecrawl credits refreshed: 73 places checked on Google Maps in Vavuniya, Hambantota, Avissawella and Minuwangoda. 60 new no-website pharmacies saved to the lead sheet (7 skipped for having their own or a chain website, 6 not pharmacies or state-run). 14 double-checked on Google; 5 had a public business email (Facebook page contact info), 55 are for calling or WhatsApp."
   },
   "arjun": {
    "last_run": "2026-12-28T09:23:00+05:30",
@@ -27,8 +27,8 @@
    "real": 0
   },
   "kasun": {
-   "last_run": "2026-12-28T10:45:00+05:30",
-   "summary": "Christmas campaign day 14 (Pharmacies) did not run at 10:40: the Firecrawl account is out of credits (Google Maps search refused, HTTP 402), so no leads were found and no emails were sent. A retry is set for about 17:36 today, after the daily credits refresh."
+   "last_run": "2026-12-28T17:50:00+05:30",
+   "summary": "Christmas campaign day 14: sent 5 Christmas offer emails (Rs. 65,000 crossed out, Rs. 35,000 until 31 Dec) to pharmacies with no website, from sales@ via Resend. All accepted by Resend. Each lead has last_contacted 28 Dec, follow-up 2 Jan and the Resend id in notes (status stays 'New' because the lead sheet has no 'Contacted' status)."
   },
   "sahan": {
    "last_run": "2026-12-23T11:30:00+05:30",
