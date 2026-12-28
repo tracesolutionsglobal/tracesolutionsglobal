@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T18:53:00+05:30",
+ "updated": "2026-12-28T09:52:00+05:30",
  "image_base": "https://raw.githubusercontent.com/tracesolutionsglobal/tracesolutionsglobal/main/marketing/assets/",
  "cycle": {
   "anchor": "2026-12-14",
@@ -559,9 +559,13 @@
    "title": "Google & Meta ads",
    "image": "tsg/tsg-08-ads.jpg",
    "caption": "Ads that send people to a page that works. 🎯\nWe set up and look after your Google and Meta ads, pointed at a website built to turn visitors into enquiries.\n\nBuild a free concept of your website in 2 minutes 👉 tracesolutionsglobal.com\n\n#TraceSolutionsGlobal #WebDesign #SmallBusiness #WebsiteDesign #SriLankaBusiness",
-   "status": "ready",
+   "status": "posted",
    "made_by": "Scarlet Witch",
-   "posted": {},
+   "posted": {
+    "fb_post_id": "1443664422160330_122121948603522515",
+    "ig_media_id": "18151070599730476",
+    "at": "2026-12-28 09:52"
+   },
    "slot": "morning",
    "approved": "2026-12-22",
    "note": "Rescheduled after the Instagram/Facebook sign-in outage (owner asked 26 Dec to get posts back online)."
@@ -1359,6 +1363,11 @@
    "when": "2026-12-28T08:16:00+05:30",
    "who": "War Machine",
    "text": "Health check: 13/13 pages up, Supabase healthy, 12/12 jobs fine. Trace Solutions Global Facebook and Instagram are back. Still needed: reconnect Trace Street Clothing and Bake Away Facebook in Windsor.ai (tsc-11 posts 29 Dec), sign Bake Away Instagram in again, add images ba-03 and ba-04, approve TSG posts tsg-09 to tsg-15."
+  },
+  {
+   "when": "2026-12-28T09:52:00+05:30",
+   "who": "Falcon",
+   "text": "TSG morning: \"Google & Meta ads\" (tsg-08) posted to Facebook and Instagram (media 18151070599730476). Instagram link not saved: Windsor.ai reads are paused (Free plan allows 1 connected account)."
   }
  ]
 }
