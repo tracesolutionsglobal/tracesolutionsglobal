@@ -566,6 +566,105 @@
         ]
       },
       "notes": "2026-12-29 00:05 Asia/Colombo: not posted. No owner reply by midnight, but the video has no voiceover (voice generated in ElevenLabs but the MP3 could not be downloaded to the cloud workspace). Owner emailed. Post after the voice is muxed in, or if the owner explicitly says to post it as is."
+    },
+    {
+      "id": "reel-07",
+      "date": "2026-12-29",
+      "concept": "The 5-second test: what a visitor needs to see first",
+      "status": "awaiting_approval",
+      "approval_status": "awaiting_approval",
+      "voice_status": "needs_voice",
+      "note": "Voiceover generated in ElevenLabs (Lowen, eleven_v4, one take, 26.88 s) but the MP3 download is blocked from the cloud workspace (host not allowed). Rendered with music and sound effects only. Scene starts are taken from the real word timings, so the voice can be muxed in without re-timing: reel_audio.py events (in this entry) + voice.mp3, then ffmpeg mux.",
+      "script": "Five seconds. That's the test. A visitor lands on your website and decides: stay, or leave. In those five seconds, they need to see three things. What you do. Where you are. And how to reach you. No slow photos. No wall of text. A clear headline, your location, and one big WhatsApp button. Pass the test, and they stay. Build your free website concept today, at tracesolutionsglobal dot com.",
+      "caption": "Five seconds: that's how fast a visitor decides to stay or leave. Show what you do, where you are and how to reach you, with one big WhatsApp button. Build your free website concept today: tracesolutionsglobal.com #SmallBusiness #SriLanka #WebDesign #WhatsAppBusiness",
+      "html": "marketing/reels/reel-07.html",
+      "video": "https://raw.githubusercontent.com/tracesolutionsglobal/tracesolutionsglobal/main/marketing/assets/reels/reel-07.mp4",
+      "voice": {
+        "flow": "https://elevenlabs.io/app/flows/R2kE51JeFGGOpQXG817g",
+        "history": "https://elevenlabs.io/app/speech-synthesis/text-to-speech?historyItemId=fJBvHVfoJcvC7SE0QuTk",
+        "generation_id": "OvkrSd6bojfOyO0WVk3I",
+        "voice": "Lowen nk0usweVNvjT3nFiGiVj",
+        "model": "eleven_v4",
+        "duration_secs": 26.88
+      },
+      "starts": [
+        0,
+        2.45,
+        5.05,
+        6.8,
+        10.05,
+        13.55,
+        16.1,
+        20.5,
+        22.6
+      ],
+      "events": {
+        "dur": 29.5,
+        "whoosh": [
+          2.45,
+          5.05,
+          6.8,
+          10.05,
+          13.55,
+          16.1,
+          20.5,
+          22.6
+        ],
+        "pop": [
+          0.2,
+          0.6,
+          0.7,
+          0.8,
+          0.9,
+          1.0,
+          2.9,
+          5.15,
+          5.4,
+          5.3,
+          8.75,
+          8.9,
+          9.05,
+          10.3,
+          11.45,
+          12.4,
+          15.35,
+          19.8
+        ],
+        "ping": [
+          10.3,
+          11.4,
+          12.35
+        ],
+        "click": [
+          [
+            2.95,
+            4,
+            0.15
+          ],
+          [
+            19.7,
+            1,
+            0.1
+          ]
+        ],
+        "boom": [
+          0.05
+        ],
+        "fail": [
+          14.0,
+          15.3
+        ],
+        "chime": [
+          16.45,
+          17.55,
+          19.45,
+          21.2
+        ],
+        "riser": [
+          9.4,
+          21.9
+        ]
+      }
     }
   ]
 }
