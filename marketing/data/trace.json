@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T08:20:00+05:30",
+ "updated": "2026-12-29T10:50:00+05:30",
  "name": "TRACE",
  "note": "Counts and plain summaries only. Names and contact details stay in Supabase and Gmail.",
  "pipeline": {
@@ -27,8 +27,8 @@
    "real": 0
   },
   "kasun": {
-   "last_run": "2026-12-28T17:50:00+05:30",
-   "summary": "Christmas campaign day 14: sent 5 Christmas offer emails (Rs. 65,000 crossed out, Rs. 35,000 until 31 Dec) to pharmacies with no website, from sales@ via Resend. All accepted by Resend. Each lead has last_contacted 28 Dec, follow-up 2 Jan and the Resend id in notes (status stays 'New' because the lead sheet has no 'Contacted' status)."
+   "last_run": "2026-12-29T10:50:00+05:30",
+   "summary": "Tuesday sales run: 0 drafts. All 83 leads with an email are in the Christmas campaign, which the daily Christmas task handles until 31 Dec; no other leads with an email and no follow-ups due. No replies from leads in Gmail in the last 30 days."
   },
   "sahan": {
    "last_run": "2026-12-23T11:30:00+05:30",
