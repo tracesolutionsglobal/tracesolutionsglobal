@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T10:50:00+05:30",
+  "updated": "2026-12-29T18:55:00+05:30",
   "image_base": "https://raw.githubusercontent.com/tracesolutionsglobal/tracesolutionsglobal/main/marketing/assets/",
   "cycle": {
     "anchor": "2026-12-14",
@@ -415,9 +415,10 @@
       "title": "Love",
       "image": "tsc/love.jpg",
       "caption": "Love, loud and clear. ❤️\nThe Love tee from our Stand Out capsule. Heavyweight cotton, oversized cut.\n\nDM us to order 📩\n\n#TraceStreetClothing #TraceStreet #StreetwearSriLanka #OversizedTee #MadeInSriLanka",
-      "status": "ready",
+      "status": "failed",
       "made_by": "Kavi",
-      "posted": {}
+      "posted": {},
+      "error": "Facebook needs sign-in: the Trace Street Clothing page is no longer connected in Windsor.ai - reconnect it at onboard.windsor.ai"
     },
     {
       "id": "tsg-05",
@@ -446,10 +447,10 @@
       "image": "ba/ba-03.jpg",
       "photo_prompt": "Home-kitchen phone photo of six assorted frosted cupcakes in a white box, natural window light, slightly angled, no text",
       "caption": "A box of six, every one different. 🧁\nRed velvet, chocolate, vanilla and more, piped fresh to order.\n\n📲 WhatsApp 077 648 0144 to order\n📍 22/5A Shramadana Mawatha, Pagoda Road, Nugegoda\n\n#BakeAway #NugegodaBakery #SriLankaBakery #HomeBaked",
-      "status": "needs_image",
+      "status": "skipped",
       "made_by": "Kavi",
       "posted": {},
-      "error": "No image: Canva makes the photo, but the cloud runner can't download Canva exports (network blocks export-download.canva.com). Bake Away Facebook/Instagram also need reconnecting in Windsor.ai."
+      "error": "No image: the cloud runner can't download Canva exports. Bake Away Facebook is also not connected in Windsor.ai and Bake Away Instagram needs sign-in (password changed)."
     },
     {
       "id": "tsc-12",
@@ -1418,6 +1419,11 @@
       "when": "2026-12-29T17:55:00+05:30",
       "who": "Spider-Man",
       "text": "Christmas day 15: 0 emails sent (no public emails found); 26 spas saved for calling or WhatsApp."
+    },
+    {
+      "when": "2026-12-29T18:55:00+05:30",
+      "who": "Falcon",
+      "text": "Posting day: nothing went out. Trace Street Clothing \"Love\" (tsc-11) failed: its Facebook page is disconnected in Windsor.ai again. Bake Away cupcakes (ba-03) skipped: no image, and Bake Away Facebook/Instagram need reconnecting. TSG slot posts are left to the twice-daily task (both on hold for approval)."
     }
   ]
 }
