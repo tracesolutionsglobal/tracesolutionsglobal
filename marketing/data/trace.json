@@ -3,8 +3,8 @@
  "name": "TRACE",
  "note": "Counts and plain summaries only. Names and contact details stay in Supabase and Gmail.",
  "pipeline": {
-  "Leads": 657,
-  "New": 654,
+  "Leads": 683,
+  "New": 680,
   "Draft ready": 0,
   "Contacted": 0,
   "Called": 1,
@@ -13,8 +13,8 @@
  },
  "agents": {
   "dilini": {
-   "last_run": "2026-12-28T17:50:00+05:30",
-   "summary": "Christmas campaign day 14 (Pharmacies), run at 17:30 after Firecrawl credits refreshed: 73 places checked on Google Maps in Vavuniya, Hambantota, Avissawella and Minuwangoda. 60 new no-website pharmacies saved to the lead sheet (7 skipped for having their own or a chain website, 6 not pharmacies or state-run). 14 double-checked on Google; 5 had a public business email (Facebook page contact info), 55 are for calling or WhatsApp."
+   "last_run": "2026-12-29T17:55:00+05:30",
+   "summary": "Christmas campaign day 15 (Spas & wellness centres), run at 17:30 after Firecrawl credits refreshed: 80 places checked on Google Maps in Unawatuna, Weligama, Beruwala and Tangalle (Beruwala returned resort hotels, all with websites). 26 new no-website spas saved to the lead sheet; 44 skipped for having their own website, 10 duplicates or not a fit. All 26 double-checked on Google. No public business email could be found (Firecrawl credits ran out again and Facebook/Instagram pages could not be read), so all 26 are for calling or WhatsApp."
   },
   "arjun": {
    "last_run": "2026-12-29T09:23:00+05:30",
@@ -27,8 +27,8 @@
    "real": 0
   },
   "kasun": {
-   "last_run": "2026-12-29T10:50:00+05:30",
-   "summary": "Tuesday sales run: 0 drafts. All 83 leads with an email are in the Christmas campaign, which the daily Christmas task handles until 31 Dec; no other leads with an email and no follow-ups due. No replies from leads in Gmail in the last 30 days."
+   "last_run": "2026-12-29T17:55:00+05:30",
+   "summary": "Christmas campaign day 15: no emails sent, because none of today's 26 no-website spas had a public business email we could confirm. Nothing was guessed. All 26 are in the lead sheet with their phone for calling or WhatsApp."
   },
   "sahan": {
    "last_run": "2026-12-23T11:30:00+05:30",

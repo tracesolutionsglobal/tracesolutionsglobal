@@ -1408,6 +1408,16 @@
       "when": "2026-12-29T10:50:00+05:30",
       "who": "Spider-Man",
       "text": "Sales run: 0 drafts (all emailable leads are in the Christmas campaign, no follow-ups due). No lead replies in Gmail."
+    },
+    {
+      "when": "2026-12-29T17:55:00+05:30",
+      "who": "Black Widow",
+      "text": "Christmas day 15 (spas): 80 places checked in Unawatuna, Weligama, Beruwala and Tangalle; 26 new no-website spas saved, 44 skipped for having a website. Firecrawl ran low, no emails found."
+    },
+    {
+      "when": "2026-12-29T17:55:00+05:30",
+      "who": "Spider-Man",
+      "text": "Christmas day 15: 0 emails sent (no public emails found); 26 spas saved for calling or WhatsApp."
     }
   ]
 }

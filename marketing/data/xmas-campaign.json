@@ -311,6 +311,22 @@
    "emailed": 5,
    "skipped_have_website": 7,
    "not_checked": 46
+  },
+  {
+   "date": "2026-12-29",
+   "niche": "Spas & wellness centres",
+   "cities": [
+    "Unawatuna",
+    "Weligama",
+    "Beruwala",
+    "Tangalle"
+   ],
+   "found": 80,
+   "no_website": 26,
+   "with_email": 0,
+   "emailed": 0,
+   "skipped_have_website": 44,
+   "not_checked": 10
   }
  ],
  "price_html": "<p style=\"font-size:18px;margin:16px 0\">Our normal price: <s style=\"color:#888\">Rs. 65,000</s><br><b style=\"font-size:24px;color:#158A49\">Christmas price: Rs. 35,000</b></p>",
