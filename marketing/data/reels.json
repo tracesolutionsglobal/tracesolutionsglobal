@@ -672,6 +672,121 @@
         ]
       },
       "notes": "2026-12-30 00:05 Asia/Colombo: not posted. No owner reply by midnight, but the video has no voiceover (voice generated in ElevenLabs but the MP3 could not be downloaded to the cloud workspace). Owner emailed. Post after the voice is muxed in, or if the owner explicitly says to post it as is."
+    },
+    {
+      "id": "reel-08",
+      "date": "2026-12-30",
+      "concept": "Google Business Profile + website = found twice",
+      "status": "needs_voice",
+      "approval_status": "awaiting_approval",
+      "voice_status": "needs_voice",
+      "note": "ElevenLabs refused the voice generation (free generations busy; the take did not start and nothing was charged), so no voice exists yet. Rendered with music and sound effects only; scene starts estimated from the script. When the voice is generated, retime with setStarts from its word timings, re-mix with reel_audio.py and re-mux.",
+      "script": "Your Google listing has a Website button. Where does it go? Right now, maybe nowhere. Your Google Business Profile gets you on the map: your name, your hours, your reviews. A website gets you everything else: your services, your prices, photos of your work, and a WhatsApp button. Put them together, and you're found twice. On the map, and in search. Build your free website concept today, at tracesolutionsglobal dot com.",
+      "caption": "Your Google listing has a Website button. Where does it go? Google Business Profile puts you on the map; a website shows your services, prices, photos and a WhatsApp button. Together, you're found twice. Build your free website concept today: tracesolutionsglobal.com #SmallBusiness #SriLanka #WebDesign #GoogleBusinessProfile",
+      "html": "marketing/reels/reel-08.html",
+      "video": "https://raw.githubusercontent.com/tracesolutionsglobal/tracesolutionsglobal/main/marketing/assets/reels/reel-08.mp4",
+      "voice": {
+        "voice": "Lowen nk0usweVNvjT3nFiGiVj",
+        "model": "eleven_v4",
+        "failed_flow": "https://elevenlabs.io/app/flows/aJMNGk9JTz9ErUW7Lx3l"
+      },
+      "starts": [
+        0,
+        2.6,
+        4.0,
+        6.0,
+        8.6,
+        11.6,
+        13.6,
+        18.2,
+        20.9,
+        23.4
+      ],
+      "events": {
+        "dur": 28.5,
+        "whoosh": [
+          2.6,
+          4.0,
+          6.0,
+          8.6,
+          11.6,
+          13.6,
+          18.2,
+          20.9,
+          23.4
+        ],
+        "pop": [
+          0.3,
+          3.05,
+          6.4,
+          6.5,
+          6.65,
+          6.8,
+          7.1,
+          7.5,
+          8.75,
+          9.55,
+          10.35,
+          12.0,
+          12.4,
+          12.6,
+          12.8,
+          13.0,
+          13.7,
+          14.45,
+          15.45,
+          16.6,
+          20.4,
+          21.3,
+          22.1,
+          22.8
+        ],
+        "ping": [
+          1.45,
+          7.45,
+          9.0,
+          9.8,
+          10.6
+        ],
+        "click": [
+          [
+            2.95,
+            1,
+            0.1
+          ],
+          [
+            13.6,
+            1,
+            0.1
+          ],
+          [
+            16.9,
+            1,
+            0.1
+          ],
+          [
+            20.9,
+            6,
+            0.06
+          ]
+        ],
+        "boom": [
+          6.05
+        ],
+        "fail": [
+          4.65
+        ],
+        "chime": [
+          16.95,
+          19.1,
+          22.4,
+          23.5
+        ],
+        "riser": [
+          5.3,
+          22.6
+        ]
+      }
     }
   ]
 }

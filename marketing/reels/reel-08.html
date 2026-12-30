@@ -1,0 +1,90 @@
+<!DOCTYPE html><html><head><meta charset="utf-8">
+<style>
+@font-face{font-family:PB;font-weight:700;src:url('file:///usr/share/fonts/truetype/google-fonts/Poppins-Bold.ttf')}
+@font-face{font-family:PB;font-weight:600;src:url('file:///usr/share/fonts/truetype/google-fonts/Poppins-Medium.ttf')}
+@font-face{font-family:DM;src:url('file:///usr/share/fonts/truetype/google-fonts/ofl/dmsans/DMSans[opsz,wght].ttf');font-weight:100 1000}
+body{margin:0;background:#000}</style></head><body>
+<canvas id="c" width="720" height="1280"></canvas>
+<img id="wm" src="wordmark-light.png" style="display:none">
+<script src="engine.js"></script>
+<script>
+// reel-08: Google Business Profile + website = found twice.
+// Made-up demo business: Mango Tree Café. Scene starts set by setStarts or defaults.
+const INK='#012228';
+function pill(x,y,s,a,col=P.coral,size=22,sc=1){if(a<=0)return;X.save();X.globalAlpha*=a;X.font=F(700,size);const w=X.measureText(s).width+size*1.6;X.translate(x,y);X.scale(sc,sc);X.fillStyle=col==P.coral?'rgba(251,114,80,.18)':'rgba(45,190,108,.18)';rr(-w/2,-size*1.1,w,size*2.2,size*1.1);X.fill();txt(s,0,1,size,col,700,'center');X.restore()}
+function check(x,y,r,a,col=P.g){A(a,()=>{X.fillStyle=col;X.beginPath();X.arc(x,y,r,0,7);X.fill();X.strokeStyle=P.bg;X.lineWidth=r*.16;X.lineCap='round';X.beginPath();X.moveTo(x-r*.5,y);X.lineTo(x-r*.14,y+r*.36);X.lineTo(x+r*.54,y-r*.32);X.stroke()})}
+function cross(x,y,r,sc){if(sc<=0)return;X.save();X.translate(x,y);X.scale(sc,sc);X.rotate(-.12);X.fillStyle=P.coral;X.beginPath();X.arc(0,0,r,0,7);X.fill();X.strokeStyle=P.paper;X.lineWidth=r*.2;X.lineCap='round';X.beginPath();X.moveTo(-r*.4,-r*.4);X.lineTo(r*.4,r*.4);X.moveTo(r*.4,-r*.4);X.lineTo(-r*.4,r*.4);X.stroke();X.restore()}
+function pin(x,y,s,col=P.g){if(s<=0)return;X.save();X.translate(x,y);X.scale(s,s);X.fillStyle='rgba(0,0,0,.18)';X.beginPath();X.ellipse(0,4,12,5,0,0,7);X.fill();X.fillStyle=col;X.beginPath();X.moveTo(0,0);X.bezierCurveTo(-10,-16,-22,-26,-22,-42);X.arc(0,-42,22,Math.PI,0);X.bezierCurveTo(22,-26,10,-16,0,0);X.fill();X.fillStyle='#FFFFFF';X.beginPath();X.arc(0,-42,8.5,0,7);X.fill();X.restore()}
+// original map tile
+function mapBg(x,y,w,h){X.save();rr(x,y,w,h,0);X.clip();X.fillStyle='#E7EEE3';X.fillRect(x,y,w,h);
+ X.fillStyle='#C9E7D3';X.beginPath();X.ellipse(x+w*.18,y+h*.72,w*.16,h*.2,.3,0,7);X.fill();
+ X.fillStyle='#BFDDF2';X.beginPath();X.moveTo(x+w*.72,y);X.bezierCurveTo(x+w*.8,y+h*.3,x+w*.95,y+h*.4,x+w,y+h*.55);X.lineTo(x+w,y);X.fill();
+ X.strokeStyle='#FFFFFF';X.lineCap='round';[[.0,.38,1,.3,10],[.0,.8,1,.62,8],[.35,0,.45,1,10],[.62,0,.7,1,7],[.1,0,.2,1,6]].forEach(r=>{X.lineWidth=r[4];X.beginPath();X.moveTo(x+w*r[0],y+h*r[1]);X.lineTo(x+w*r[2],y+h*r[3]);X.stroke()});
+ X.strokeStyle='#F6D58E';X.lineWidth=9;X.beginPath();X.moveTo(x,y+h*.56);X.bezierCurveTo(x+w*.4,y+h*.5,x+w*.6,y+h*.66,x+w,y+h*.48);X.stroke();X.restore()}
+function stars(x,y,size,n=5){for(let i=0;i<n;i++)txt('★',x+i*size*1.05,y,size,'#F5B841',700)}
+// listing card (original design). st.web: highlight 0..1, st.fill: website button filled green
+function listing(x,y,w,st={}){const h=520;X.fillStyle=P.paper;X.shadowColor='rgba(0,0,0,.35)';X.shadowBlur=30;rr(x,y,w,h,26);X.fill();X.shadowBlur=0;
+ X.save();rr(x,y,w,h,26);X.clip();mapBg(x,y,w,170);X.restore();pin(x+w/2,y+118,1.2);
+ txt('Mango Tree Café',x+28,y+212,30,INK,700);txt('Café · Kurunegala',x+28,y+250,18,'rgba(1,34,40,.6)',500);
+ stars(x+28,y+284,20);txt('Reviews',x+150,y+285,17,'rgba(1,34,40,.6)',600);txt('Open · Closes 9 pm',x+28,y+320,18,'#158A49',700);
+ X.fillStyle='rgba(1,34,40,.08)';X.fillRect(x+20,y+352,w-40,2);
+ [['📞','Call'],['➤','Directions'],['🌐','Website']].forEach((b,i)=>{const bx=x+w*(1+2*i)/6,by=y+412;const hi=i==2?(st.web||0):0;
+  if(hi>0)glow(bx,by,90,.45*hi);X.fillStyle=i==2&&st.fill?P.g:'#E3F1E8';X.beginPath();X.arc(bx,by,34,0,7);X.fill();
+  if(hi>0){X.strokeStyle=P.g;X.lineWidth=4;X.beginPath();X.arc(bx,by,34+6+4*Math.sin((st.t||0)*8),0,7);X.stroke()}
+  txt(b[0],bx,by+2,i==1?28:26,i==1?'#158A49':INK,700,'center');txt(b[1],bx,y+470,17,INK,600,'center')})}
+const LW=540,LX=90,LY=380;const WEB=[LX+LW*5/6,LY+412];
+function cup(cx,cy,s){X.save();X.translate(cx,cy);X.scale(s,s);X.fillStyle='#FFFFFF';rr(-34,-20,68,56,12);X.fill();X.strokeStyle='#FFFFFF';X.lineWidth=8;X.beginPath();X.arc(38,6,14,-1.4,1.4);X.stroke();X.fillStyle='#8B5A2B';X.beginPath();X.ellipse(0,-20,30,7,0,0,7);X.fill();
+ X.strokeStyle='rgba(255,255,255,.8)';X.lineWidth=4;X.lineCap='round';for(let i=-1;i<=1;i++){X.beginPath();X.moveTo(i*14,-34);X.bezierCurveTo(i*14+8,-46,i*14-8,-54,i*14,-66);X.stroke()}X.restore()}
+function siteTop(x,y,w){X.fillStyle=INK;X.fillRect(x,y,w,56);X.fillStyle='#F5B841';X.beginPath();X.arc(x+28,y+28,13,0,7);X.fill();X.fillStyle='#2DBE6C';X.beginPath();X.ellipse(x+33,y+17,7,4,.6,0,7);X.fill();txt('Mango Tree Café',x+52,y+29,19,P.paper,700)}
+function hero(x,y,w,h){const g=X.createLinearGradient(x,y,x+w,y+h);g.addColorStop(0,'#F59E0B');g.addColorStop(1,'#EA580C');X.fillStyle=g;rr(x,y,w,h,16);X.fill();cup(x+w-48,y+h*.66,.62);
+ txt('Fresh coffee,',x+18,y+h*.38,23,'#FFFFFF',700);txt('home-style food',x+18,y+h*.38+30,23,'#FFFFFF',700)}
+function waBtn(x,y,w,sc,glowA=1){if(sc<=0)return;X.save();X.translate(x,y);X.scale(sc,sc);X.fillStyle='#22C55E';X.shadowColor='rgba(45,190,108,'+(.7*glowA)+')';X.shadowBlur=30;rr(-w/2,-30,w,60,30);X.fill();X.shadowBlur=0;txt('💬 Order on WhatsApp',0,2,20,'#FFFFFF',700,'center');X.restore()}
+// full site, st = {hero,svc,price,photo,wa} 0..1
+function site(x,y,w,h,st){siteTop(x,y,w);const k1=oc(st.hero);if(k1>0)A(k1,()=>{X.save();X.translate(0,(1-k1)*30);hero(x+12,y+66,w-24,140);X.restore()});
+ const k2=oc(st.svc);if(k2>0)A(k2,()=>{X.save();X.translate((1-k2)*40,0);txt('Services',x+16,y+228,16,INK,700);['Breakfast','Lunch','Catering'].forEach((s,i)=>{const tw=(w-40)/3;X.fillStyle='#FEF3C7';rr(x+12+i*(tw+8),y+244,tw,44,12);X.fill();txt(s,x+12+i*(tw+8)+tw/2,y+267,14,INK,700,'center')});X.restore()});
+ const k3=oc(st.price);if(k3>0)A(k3,()=>{X.save();X.translate((1-k3)*40,0);txt('Prices',x+16,y+312,16,INK,700);[['Rice & curry','Rs 650'],['Iced coffee','Rs 450']].forEach((r,i)=>{const yy=y+342+i*32;txt(r[0],x+16,yy,15,'rgba(1,34,40,.75)',500);txt(r[1],x+w-16,yy,15,'#158A49',700,'right');X.fillStyle='rgba(1,34,40,.07)';X.fillRect(x+16,yy+15,w-32,1.5)});X.restore()});
+ const k4=oc(st.photo);if(k4>0)A(k4,()=>{X.save();X.translate((1-k4)*40,0);txt('Photos',x+16,y+418,16,INK,700);const cols=[['#FDE68A','#F59E0B'],['#FECACA','#EF4444'],['#BBF7D0','#16A34A']];cols.forEach((c,i)=>{const tw=(w-40)/3,tx=x+12+i*(tw+8);X.fillStyle=c[0];rr(tx,y+434,tw,74,12);X.fill();X.fillStyle=c[1];X.beginPath();X.arc(tx+tw/2,y+476,18,0,7);X.fill();X.fillStyle='#FFFFFF';X.beginPath();X.arc(tx+tw/2-6,y+470,5,0,7);X.fill()});X.restore()});
+ waBtn(x+w/2,y+h-46,w-40,back(st.wa))}
+const DEF=[
+ {head:"Your Google listing has|a *Website* button.",hs:50,draw:(lt)=>{const k=oc(pr(lt,.05,.6));X.save();X.translate(0,(1-k)*220);A(k,()=>listing(LX,LY,LW,{web:oc(pr(lt,1.3,.4)),t:lt}));X.restore();
+   const a=back(pr(lt,1.45,.45));if(a>0)pill(WEB[0]-40,LY+600,'👆 Website',1,P.g,24,a)}},
+ {head:"Where does it *go*?",hs:66,draw:(lt)=>{listing(LX,LY,LW,{web:1,t:lt,fill:lt>.45});tap(WEB[0],WEB[1],lt,.35);
+   const k=oc(pr(lt,.55,.4));A(k,()=>{X.save();X.translate(0,(1-k)*40);card(90,960,540,96,1,48);X.save();X.translate(150,1008);X.rotate(lt*7);X.strokeStyle=P.g;X.lineWidth=6;X.lineCap='round';X.beginPath();X.arc(0,0,18,0,4.4);X.stroke();X.restore();txt('Opening website…',190,1010,26,P.paper,600);X.restore()})}},
+ {head:"Right now, maybe|*nowhere*.",hs:62,draw:(lt)=>{const k=oc(pr(lt,0,.45));X.save();X.translate(0,(1-k)*160);phone(360,800,340,600,k,(x,y,w,h)=>{X.fillStyle='#F1F3F2';X.fillRect(x,y,w,h);X.fillStyle='#E1E5E3';rr(x+14,y+16,w-28,40,20);X.fill();txt('🌐  —',x+32,y+37,16,'rgba(1,34,40,.4)',600);
+    X.save();X.translate(x+w/2,y+250);X.rotate(-.5);X.strokeStyle='#9CA3AF';X.lineWidth=12;X.lineCap='round';const sp=8+10*oc(pr(lt,.4,.5));rr(-58,-sp-30,44,60,22);X.stroke();rr(14,sp-30,44,60,22);X.stroke();X.strokeStyle=P.coral;X.lineWidth=5;[[-14,-34],[0,-40],[14,-34]].forEach(q=>{X.beginPath();X.moveTo(q[0]*.4,q[1]*.4+4);X.lineTo(q[0],q[1]);X.stroke()});X.restore();
+    txt('No website here',x+w/2,y+380,26,INK,700,'center');txt('Nothing to show the customer',x+w/2,y+416,16,'rgba(1,34,40,.55)',500,'center')});X.restore();
+   cross(545,560,46,back(pr(lt,.6,.4)));const b=back(pr(lt,1.1,.4));if(b>0)pill(360,1175,'A dead end',1,P.coral,26,b)}},
+ {head:"Google Business Profile|gets you *on the map*.",hs:50,draw:(lt)=>{const k=oc(pr(lt,0,.5));A(k,()=>{X.save();X.translate(0,(1-k)*80);X.save();rr(60,360,600,700,30);X.clip();mapBg(60,360,600,700);X.restore();X.strokeStyle=P.line;X.lineWidth=2;rr(60,360,600,700,30);X.stroke();
+    [[180,560,.35],[520,520,.5],[230,900,.65],[560,880,.8]].forEach(p=>pin(p[0],p[1],back(pr(lt,p[2],.35))*.9,'#94A3B8'));
+    const s=back(pr(lt,1.05,.5));pin(380,760,s*1.6);if(s>0)spark(380,690,lt,1.3,12);
+    const b=back(pr(lt,1.4,.4));if(b>0){X.save();X.translate(380,610);X.scale(b,b);X.fillStyle=P.paper;X.shadowColor='rgba(0,0,0,.3)';X.shadowBlur=16;rr(-130,-30,260,60,30);X.fill();X.shadowBlur=0;txt('Mango Tree Café',0,1,22,INK,700,'center');X.restore()}X.restore()})}},
+ {head:"Your *name*, your *hours*,|your *reviews*.",hs:50,draw:(lt)=>{listing(LX,LY,LW,{});
+   [[.15,LY+190,44,'Name'],[.95,LY+303,36,'Hours'],[1.75,LY+265,34,'Reviews']].forEach((b,i)=>{const k=oc(pr(lt,b[0],.35));if(k<=0)return;const yy=b[1];
+    A(k,()=>{X.strokeStyle=P.g;X.lineWidth=4;rr(LX+12,yy,LW*(.45+.4*k),b[2],14);X.stroke()});check(LX+LW-50,yy+b[2]/2,22*back(pr(lt,b[0]+.1,.4)),1)});
+   const n=[.15,.95,1.75].filter(t=>lt>t).length;const r=back(pr(lt,.2,.4));if(r>0)pill(360,1010,'✅ Found on Google Maps',1,P.g,24,r)}},
+ {head:"A *website* gets you|everything else.",hs:54,draw:(lt)=>{const k=oc(pr(lt,0,.5));X.save();X.translate(0,(1-k)*200);phone(360,840,340,620,k,(x,y,w,h)=>site(x,y,w,h,{hero:pr(lt,.4,.5),svc:pr(lt,.8,.4),price:pr(lt,1.0,.4),photo:pr(lt,1.2,.4),wa:pr(lt,1.4,.4)}));X.restore()}},
+ {head:"Services. Prices.|Photos. *WhatsApp*.",hs:56,draw:(lt)=>{phone(440,840,320,620,1,(x,y,w,h)=>site(x,y,w,h,{hero:1,svc:1,price:1,photo:1,wa:1}));
+   const pulse=1+.05*Math.sin(lt*8)*oc(pr(lt,3.0,.3));if(lt>3.0)waBtn(440,840+310-46,280,pulse,1.5);
+   [[.1,'Services',614],[.85,'Prices',700],[1.85,'Photos',800],[3.0,'WhatsApp',1104]].forEach(c=>{const k=back(pr(lt,c[0],.4)),q=oc(pr(lt,c[0],.3));A(q,()=>{check(62,c[2],24*k,1);txt(c[1],94,c[2]+1,22,P.paper,700)})});
+   tap(440,1104,lt,3.3);spark(440,1104,lt,3.35,12)}},
+ {head:"Put them together, and|you're found *twice*.",hs:50,draw:(lt)=>{X.save();X.translate(40,430);X.scale(.6,.6);listing(0,0,LW,{web:1,t:lt,fill:lt>.9});X.restore();
+   phone(545,720,250,450,oc(pr(lt,.1,.4)),(x,y,w,h)=>{X.save();X.translate(x,y);X.scale(w/340,w/340);site(0,0,340,h*340/w,{hero:1,svc:1,price:1,photo:1,wa:1});X.restore()});
+   const wx=40+WEB[0]*.6-LX*.6+0,wy=430+(WEB[1]-LY)*.6;const sx=wx,sy=wy,ex=420,ey=720;const d=oc(pr(lt,.3,.6));
+   if(d>0){X.setLineDash([12,10]);X.lineDashOffset=-lt*40;X.strokeStyle=P.g;X.lineWidth=4;X.beginPath();for(let i=0;i<=30;i++){const u=i/30*d;const px=lerp(sx,ex,u),py=lerp(sy,ey,u)-Math.sin(u*Math.PI)*60;i?X.lineTo(px,py):X.moveTo(px,py)}X.stroke();X.setLineDash([])}
+   if(d>=1)spark(ex,ey,lt,.9,10);
+   const b=back(pr(lt,1.5,.45));if(b>0){X.save();X.translate(360,1110);X.scale(b,b);glow(0,0,200,.35);X.fillStyle=P.g;rr(-150,-50,300,100,50);X.fill();txt('Found ×2',0,3,44,P.bg,700,'center');X.restore()}}},
+ {head:"On the *map*,|and in *search*.",hs:62,draw:(lt)=>{searchBar(56,350,608,'café near me',lt,0,.5,1);
+   const k1=oq(pr(lt,.2,.45));A(k1,()=>{X.save();X.translate(0,(1-k1)*50);X.fillStyle=P.card;rr(56,470,608,250,22);X.fill();X.strokeStyle=P.g;X.lineWidth=3;X.stroke();
+    X.save();rr(70,484,580,130,16);X.clip();mapBg(70,484,580,130);X.restore();pin(360,580,1);txt('Mango Tree Café',80,648,24,P.paper,700);txt('Open · Closes 9 pm · Directions',80,686,18,P.dim,500);X.restore()});
+   const b1=back(pr(lt,.5,.4));if(b1>0){X.save();X.translate(560,470);X.scale(b1,b1);X.fillStyle=P.g;rr(-92,-22,184,44,22);X.fill();txt('📍 On the map',0,1,18,P.bg,700,'center');X.restore()}
+   const k2=oq(pr(lt,1.2,.45));A(k2,()=>{X.save();X.translate(0,(1-k2)*50);X.fillStyle=P.card;rr(56,760,608,190,22);X.fill();X.strokeStyle=P.g;X.lineWidth=3;X.stroke();
+    X.fillStyle=P.g;rr(76,782,56,56,14);X.fill();txt('🌐',104,811,26,P.bg,700,'center');txt('Mango Tree Café',150,800,24,P.paper,700);txt('Website',150,830,17,P.mint,600);
+    txt('Menu, prices, photos and',80,880,19,P.dim,500);txt('an Order on WhatsApp button',80,910,19,P.dim,500);X.restore()});
+   const b2=back(pr(lt,1.5,.4));if(b2>0){X.save();X.translate(560,760);X.scale(b2,b2);X.fillStyle=P.g;rr(-92,-22,184,44,22);X.fill();txt('🔎 In search',0,1,18,P.bg,700,'center');X.restore()}
+   const q=back(pr(lt,1.9,.4));if(q>0)pill(360,1070,'Found twice',1,P.g,30,q)}},
+ {draw:(lt)=>endCard(lt,'Build your free concept','tracesolutionsglobal.com',['Build your free','website concept'])}
+];
+window.SCENES=DEF.map((s,i)=>Object.assign({},s,{t0:(window.STARTS||[0,2.6,4.0,6.0,8.6,11.6,13.6,18.2,20.9,23.4])[i]}));
+function fixDur(){const S=window.SCENES;S.forEach((s,i)=>{s.dur=i+1<S.length?S[i+1].t0-s.t0:99})}fixDur();
+window.setStarts=(a)=>{window.SCENES.forEach((s,i)=>s.t0=a[i]);fixDur()};
+</script></body></html>
