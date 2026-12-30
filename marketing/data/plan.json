@@ -1424,6 +1424,11 @@
       "when": "2026-12-29T18:55:00+05:30",
       "who": "Falcon",
       "text": "Posting day: nothing went out. Trace Street Clothing \"Love\" (tsc-11) failed: its Facebook page is disconnected in Windsor.ai again. Bake Away cupcakes (ba-03) skipped: no image, and Bake Away Facebook/Instagram need reconnecting. TSG slot posts are left to the twice-daily task (both on hold for approval)."
+    },
+    {
+      "when": "2026-12-30T08:15:25+05:30",
+      "who": "War Machine",
+      "text": "Health check: Trace Street Facebook still disconnected (tsc-11 failed, tsc-12 tonight will too); Bake Away images ba-04 to ba-06 missing; Bake Away accounts still need reconnecting; reels 05-07 waiting for approval. Site pages unchecked (Firecrawl out of credits). Supabase and all 12 jobs healthy."
     }
   ]
 }
