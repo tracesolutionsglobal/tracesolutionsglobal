@@ -1,270 +1,270 @@
 {
-  "updated": "2026-12-29T10:50:00+05:30",
-  "name": "TRACE",
-  "note": "Counts and plain summaries only. Names and contact details stay in Supabase and Gmail.",
-  "pipeline": {
-    "Leads": 683,
-    "New": 680,
-    "Draft ready": 0,
-    "Contacted": 0,
-    "Called": 1,
-    "Demo ready": 2,
-    "Won": 0
+ "updated": "2026-12-29T10:50:00+05:30",
+ "name": "TRACE",
+ "note": "Counts and plain summaries only. Names and contact details stay in Supabase and Gmail.",
+ "pipeline": {
+  "Leads": 683,
+  "New": 680,
+  "Draft ready": 0,
+  "Contacted": 0,
+  "Called": 1,
+  "Demo ready": 2,
+  "Won": 0
+ },
+ "agents": {
+  "dilini": {
+   "last_run": "2026-12-29T17:55:00+05:30",
+   "summary": "Christmas campaign day 15 (Spas & wellness centres), run at 17:30 after Firecrawl credits refreshed: 80 places checked on Google Maps in Unawatuna, Weligama, Beruwala and Tangalle (Beruwala returned resort hotels, all with websites). 26 new no-website spas saved to the lead sheet; 44 skipped for having their own website, 10 duplicates or not a fit. All 26 double-checked on Google. No public business email could be found (Firecrawl credits ran out again and Facebook/Instagram pages could not be read), so all 26 are for calling or WhatsApp."
   },
-  "agents": {
-    "dilini": {
-      "last_run": "2026-12-29T17:55:00+05:30",
-      "summary": "Christmas campaign day 15 (Spas & wellness centres), run at 17:30 after Firecrawl credits refreshed: 80 places checked on Google Maps in Unawatuna, Weligama, Beruwala and Tangalle (Beruwala returned resort hotels, all with websites). 26 new no-website spas saved to the lead sheet; 44 skipped for having their own website, 10 duplicates or not a fit. All 26 double-checked on Google. No public business email could be found (Firecrawl credits ran out again and Facebook/Instagram pages could not be read), so all 26 are for calling or WhatsApp."
-    },
-    "arjun": {
-      "last_run": "2026-12-29T09:23:00+05:30",
-      "summary": "Doctor Strange: checked website enquiries. 0 new (0 real, 0 spam, 0 test). No plans, drafts or owner alert needed.",
-      "planned": 0,
-      "drafts": 0,
-      "spam": 0,
-      "test": 0,
-      "new_enquiries": 0,
-      "real": 0
-    },
-    "kasun": {
-      "last_run": "2026-12-29T17:55:00+05:30",
-      "summary": "Christmas campaign day 15: no emails sent, because none of today's 26 no-website spas had a public business email we could confirm. Nothing was guessed. All 26 are in the lead sheet with their phone for calling or WhatsApp."
-    },
-    "sahan": {
-      "last_run": "2026-12-23T11:30:00+05:30",
-      "summary": "Second website concept built: a vegetarian restaurant in Colombo (menu by time of day, WhatsApp order builder). The pull request is open for review. Last week's gym concept is still not merged, so no leads were moved to Demo ready."
-    },
-    "oshan": {
-      "last_run": "2026-12-30T08:15:25+05:30",
-      "summary": "Pages unchecked (Firecrawl out of credits, site blocked from this runner). Supabase healthy; all 12 TRACE and marketing jobs enabled, none failed. Images for the next 3 days OK except Bake Away ba-04, ba-05 and ba-06 (missing). Still wrong: Trace Street Clothing and Bake Away Facebook not connected in Windsor.ai (tsc-11 failed yesterday, tsc-12 will fail tonight), Bake Away Instagram needs sign-in, TSG posts tsg-12 to tsg-19 waiting for approval. New: reels 05 to 07 now wait for your OK before posting."
-    },
-    "gaya": {
-      "last_run": "2026-12-27T18:40:00+05:30",
-      "summary": "Weekly audit 21–27 Dec: 36 upcoming posts checked, no new rule breaks (no invented reviews, prices or offers, brands and channels correct, no new duplicate titles); 'Star Girl' stays held and 1 wording note added to the 1 Jan 'Bakery website' post. Ads were read-only. Gmail: 1 TRACE draft waiting (enquiry reply); agents emailed only the owner from Gmail. Lead sheet: 0 'Do not contact' leads, none written to, no private personal data in the 312 new leads. 2 concept pull requests open. All 12 TRACE and marketing tasks enabled, last runs succeeded. Weekly brief written."
-    }
+  "arjun": {
+   "last_run": "2026-12-29T09:23:00+05:30",
+   "summary": "Doctor Strange: checked website enquiries. 0 new (0 real, 0 spam, 0 test). No plans, drafts or owner alert needed.",
+   "planned": 0,
+   "drafts": 0,
+   "spam": 0,
+   "test": 0,
+   "new_enquiries": 0,
+   "real": 0
   },
-  "ops": {
-    "checked": "2026-12-30T08:15:25+05:30",
-    "ok": false,
-    "problems": [
-      "Could not check the website or demo pages today: Firecrawl is out of credits and direct access is blocked here. Open tracesolutionsglobal.com yourself to confirm it loads, or top up Firecrawl.",
-      "Trace Street Clothing Facebook is still not connected in Windsor.ai, so yesterday's tsc-11 failed and today's tsc-12 (6:47 PM) will fail too. Reconnect it at onboard.windsor.ai before this evening.",
-      "Bake Away Facebook is still not connected and Bake Away Instagram (bake_away_sl) still needs to sign in again on Windsor.ai (password changed).",
-      "Bake Away images ba-04 (today), ba-05 (1 Jan) and ba-06 (2 Jan) are missing (404). Add them to marketing/assets/ba/, or Falcon will skip them.",
-      "TSG slot posts tsg-12 to tsg-19 (today to 2 Jan) are on hold waiting for your approval; only approved posts go out.",
-      "Reels reel-05, reel-06 and reel-07 are waiting for your OK by email reply; nothing is posted until you approve."
-    ],
-    "pages": [
-      {
-        "name": "Home",
-        "url": "https://tracesolutionsglobal.com/",
-        "status": "unchecked",
-        "note": "Could not check: Firecrawl is out of credits (daily allowance resets about 5:20 PM today) and this runner's network blocks the site"
-      },
-      {
-        "name": "Build",
-        "url": "https://tracesolutionsglobal.com/build.html",
-        "status": "unchecked",
-        "note": "Could not check: Firecrawl is out of credits (daily allowance resets about 5:20 PM today) and this runner's network blocks the site"
-      },
-      {
-        "name": "Work",
-        "url": "https://tracesolutionsglobal.com/work.html",
-        "status": "unchecked",
-        "note": "Could not check: Firecrawl is out of credits (daily allowance resets about 5:20 PM today) and this runner's network blocks the site"
-      },
-      {
-        "name": "Marketing dashboard",
-        "url": "https://tracesolutionsglobal.com/marketing/",
-        "status": "unchecked",
-        "note": "Could not check: Firecrawl is out of credits (daily allowance resets about 5:20 PM today) and this runner's network blocks the site"
-      },
-      {
-        "name": "TRACE command centre",
-        "url": "https://tracesolutionsglobal.com/trace/",
-        "status": "unchecked",
-        "note": "Could not check: Firecrawl is out of credits (daily allowance resets about 5:20 PM today) and this runner's network blocks the site"
-      },
-      {
-        "name": "Demo: bake-away",
-        "url": "https://tracesolutionsglobal.com/demos/bake-away/",
-        "status": "unchecked",
-        "note": "Could not check: Firecrawl is out of credits (daily allowance resets about 5:20 PM today) and this runner's network blocks the site"
-      },
-      {
-        "name": "Demo: forma-gym",
-        "url": "https://tracesolutionsglobal.com/demos/forma-gym/",
-        "status": "unchecked",
-        "note": "Could not check: Firecrawl is out of credits (daily allowance resets about 5:20 PM today) and this runner's network blocks the site"
-      },
-      {
-        "name": "Demo: lamp-login",
-        "url": "https://tracesolutionsglobal.com/demos/lamp-login/",
-        "status": "unchecked",
-        "note": "Could not check: Firecrawl is out of credits (daily allowance resets about 5:20 PM today) and this runner's network blocks the site"
-      },
-      {
-        "name": "Demo: leap-yard",
-        "url": "https://tracesolutionsglobal.com/demos/leap-yard/",
-        "status": "unchecked",
-        "note": "Could not check: Firecrawl is out of credits (daily allowance resets about 5:20 PM today) and this runner's network blocks the site"
-      },
-      {
-        "name": "Demo: mandi-house",
-        "url": "https://tracesolutionsglobal.com/demos/mandi-house/",
-        "status": "unchecked",
-        "note": "Could not check: Firecrawl is out of credits (daily allowance resets about 5:20 PM today) and this runner's network blocks the site"
-      },
-      {
-        "name": "Demo: new-mart",
-        "url": "https://tracesolutionsglobal.com/demos/new-mart/",
-        "status": "unchecked",
-        "note": "Could not check: Firecrawl is out of credits (daily allowance resets about 5:20 PM today) and this runner's network blocks the site"
-      },
-      {
-        "name": "Demo: sample-store",
-        "url": "https://tracesolutionsglobal.com/demos/sample-store/",
-        "status": "unchecked",
-        "note": "Could not check: Firecrawl is out of credits (daily allowance resets about 5:20 PM today) and this runner's network blocks the site"
-      },
-      {
-        "name": "Demo: team-dashboard",
-        "url": "https://tracesolutionsglobal.com/demos/team-dashboard/",
-        "status": "unchecked",
-        "note": "Could not check: Firecrawl is out of credits (daily allowance resets about 5:20 PM today) and this runner's network blocks the site"
-      }
-    ],
-    "accounts": [
-      {
-        "name": "Trace Solutions Global",
-        "channel": "Facebook",
-        "status": "connected"
-      },
-      {
-        "name": "Trace Solutions Global",
-        "channel": "Instagram",
-        "status": "connected"
-      },
-      {
-        "name": "Trace Street Clothing",
-        "channel": "Facebook",
-        "status": "not connected"
-      },
-      {
-        "name": "Trace Street Clothing",
-        "channel": "Instagram",
-        "status": "not connected"
-      },
-      {
-        "name": "Bake Away",
-        "channel": "Facebook",
-        "status": "not connected"
-      },
-      {
-        "name": "Bake Away",
-        "channel": "Instagram",
-        "status": "needs sign-in"
-      },
-      {
-        "name": "Supabase (leads database)",
-        "channel": "Supabase",
-        "status": "connected"
-      }
-    ],
-    "jobs": [
-      {
-        "name": "Falcon daily posting (7 PM)",
-        "enabled": true,
-        "last_status": "succeeded",
-        "last_run": "2026-12-29T18:51:02+05:30"
-      },
-      {
-        "name": "Falcon TSG twice daily (9:47 and 4:47 PM)",
-        "enabled": true,
-        "last_status": "succeeded",
-        "last_run": "2026-12-29T16:51:20+05:30"
-      },
-      {
-        "name": "Marketing team Sundays (Captain America, Scarlet Witch, Hawkeye, Vision)",
-        "enabled": true,
-        "last_status": "succeeded",
-        "last_run": "2026-12-27T17:32:33+05:30"
-      },
-      {
-        "name": "Daily concept reel: make + send for approval",
-        "enabled": true,
-        "last_status": "succeeded",
-        "last_run": "2026-12-29T11:18:52+05:30"
-      },
-      {
-        "name": "Daily concept reel: post only after owner approves",
-        "enabled": true,
-        "last_status": "succeeded",
-        "last_run": "2026-12-30T00:04:17+05:30"
-      },
-      {
-        "name": "War Machine daily health check",
-        "enabled": true,
-        "last_status": "running now",
-        "last_run": "2026-12-30T08:15:25+05:30"
-      },
-      {
-        "name": "Doctor Strange new enquiries",
-        "enabled": true,
-        "last_status": "succeeded",
-        "last_run": "2026-12-29T09:24:12+05:30"
-      },
-      {
-        "name": "Black Widow weekly leads",
-        "enabled": true,
-        "last_status": "succeeded",
-        "last_run": "2026-12-28T10:23:01+05:30"
-      },
-      {
-        "name": "Christmas outreach (Black Widow + Spider-Man)",
-        "enabled": true,
-        "last_status": "succeeded",
-        "last_run": "2026-12-29T10:40:53+05:30"
-      },
-      {
-        "name": "Spider-Man sales drafts",
-        "enabled": true,
-        "last_status": "succeeded",
-        "last_run": "2026-12-29T10:45:18+05:30"
-      },
-      {
-        "name": "Iron Man weekly website concept",
-        "enabled": true,
-        "last_status": "succeeded",
-        "last_run": "2026-12-23T11:11:24+05:30"
-      },
-      {
-        "name": "Black Panther guardian + weekly brief",
-        "enabled": true,
-        "last_status": "succeeded",
-        "last_run": "2026-12-27T18:16:52+05:30"
-      }
-    ]
+  "kasun": {
+   "last_run": "2026-12-29T17:55:00+05:30",
+   "summary": "Christmas campaign day 15: no emails sent, because none of today's 26 no-website spas had a public business email we could confirm. Nothing was guessed. All 26 are in the lead sheet with their phone for calling or WhatsApp."
   },
-  "brief": {
-    "week": "21–27 Dec 2026",
-    "written": "2026-12-27T18:40:00+05:30",
-    "summary": "312 new leads went into the lead sheet this week, nearly all from the Christmas campaign (car rentals, hardware stores, photo studios, garages and clothing boutiques). 19 of them got the Christmas offer email, and about 280 have no public email and are waiting for a call or WhatsApp. 1 real website enquiry (a hospital) was planned and its reply draft has been in Gmail, unsent, since 22 Dec. No other sales drafts were made, and 2 website concepts are waiting for your review (gym, 11 days; vegetarian restaurant, 4 days). 36 posts are planned for 27 Dec–10 Jan: 12 ready, 15 on hold (12 Trace Solutions Global posts waiting for your approval and 3 others) and 10 Bake Away posts with no photo. There is no best post this week and no ad numbers, because a password change logged Windsor.ai and Adspirer out of all three Facebook pages and Meta.",
-    "todo": [
-      "Reconnect the three Facebook pages (Trace Solutions Global, Trace Street Clothing, Bake Away) and Bake Away's Instagram at onboard.windsor.ai, sign in at instagram.com for Trace Solutions Global, and reconnect Meta in Adspirer (adspirer.ai/connections). Until then almost nothing can be posted and no numbers can be read.",
-      "Before the Rs. 35,000 Christmas offer ends on 31 Dec: send the hospital reply draft waiting in Gmail, and call or WhatsApp the roughly 280 Christmas leads with no email (they're in the lead sheet with phone numbers).",
-      "Approve or change the 12 Trace Solutions Global posts on hold for 28 Dec–3 Jan (check the wording of 1 Jan evening, 'Bakery website'), and review the two concept pull requests (#15 gym, #16 vegetarian restaurant)."
-    ],
-    "problems": [
-      "All three Facebook pages are disconnected in Windsor.ai after a password change. Trace Solutions Global's Instagram refused posts and Bake Away's Instagram needs to sign in again. Windsor.ai's free plan (1 account, 5 connected) has paused all page numbers for the third week.",
-      "Meta no longer accepts the saved Adspirer login, so there are no ad numbers. The team made no changes to any campaign (checked: ads.json came from read-only calls).",
-      "Bake Away has 10 posts with no photo (27 Dec–10 Jan). Canva makes the photos, but the cloud runner can't download Canva exports, so they never reach the repo.",
-      "Firecrawl credits are almost used up (about 3 left), so the Christmas campaign can't find new leads for 28–31 Dec unless credits are topped up.",
-      "The weekly Black Widow research task is still switched on during the Christmas campaign (TRACE.md expects it to resume on 1 Jan). It will run again on Mon 28 Dec, with almost no Firecrawl credits.",
-      "Leads emailed by the Christmas campaign are still marked 'New' in the lead sheet (it has no 'Contacted' status), so the dashboard shows 0 contacted. After 31 Dec, Spider-Man could write to them again.",
-      "1 Jan evening post 'Bakery website' says 'a bakery website we built for Bake Away', but that demo is labelled a website concept. It is on hold for your approval anyway; change the wording if you prefer 'a concept we designed'.",
-      "Trace Street Clothing 'Star Girl' (2 Jan) is still held as a duplicate title. Rename it and set it to ready, or it won't post.",
-      "Missed posts this week: Trace Solutions Global 'Booking app concept' (27 Dec) failed, Trace Street 'La Vita é Bella' (26 Dec) failed, Bake Away 'Cookie box' (26 Dec) was skipped, and 'Amore Mio' (18 Dec) never went out. Reels 02–04 are held with no voiceover."
-    ]
+  "sahan": {
+   "last_run": "2026-12-23T11:30:00+05:30",
+   "summary": "Second website concept built: a vegetarian restaurant in Colombo (menu by time of day, WhatsApp order builder). The pull request is open for review. Last week's gym concept is still not merged, so no leads were moved to Demo ready."
+  },
+  "oshan": {
+   "last_run": "2026-12-30T08:15:25+05:30",
+   "summary": "Pages unchecked (Firecrawl out of credits, site blocked from this runner). Supabase healthy; all 12 TRACE and marketing jobs enabled, none failed. Images for the next 3 days OK except Bake Away ba-04, ba-05 and ba-06 (missing). Still wrong: Trace Street Clothing and Bake Away Facebook not connected in Windsor.ai (tsc-11 failed yesterday, tsc-12 will fail tonight), Bake Away Instagram needs sign-in, TSG posts tsg-12 to tsg-19 waiting for approval. New: reels 05 to 07 now wait for your OK before posting."
+  },
+  "gaya": {
+   "last_run": "2026-12-27T18:40:00+05:30",
+   "summary": "Weekly audit 21–27 Dec: 36 upcoming posts checked, no new rule breaks (no invented reviews, prices or offers, brands and channels correct, no new duplicate titles); 'Star Girl' stays held and 1 wording note added to the 1 Jan 'Bakery website' post. Ads were read-only. Gmail: 1 TRACE draft waiting (enquiry reply); agents emailed only the owner from Gmail. Lead sheet: 0 'Do not contact' leads, none written to, no private personal data in the 312 new leads. 2 concept pull requests open. All 12 TRACE and marketing tasks enabled, last runs succeeded. Weekly brief written."
   }
+ },
+ "ops": {
+  "checked": "2026-12-30T08:15:25+05:30",
+  "ok": false,
+  "problems": [
+   "Could not check the website or demo pages today: Firecrawl is out of credits and direct access is blocked here. Open tracesolutionsglobal.com yourself to confirm it loads, or top up Firecrawl.",
+   "Trace Street Clothing Facebook is still not connected in Windsor.ai, so yesterday's tsc-11 failed and today's tsc-12 (6:47 PM) will fail too. Reconnect it at onboard.windsor.ai before this evening.",
+   "Bake Away Facebook is still not connected and Bake Away Instagram (bake_away_sl) still needs to sign in again on Windsor.ai (password changed).",
+   "Bake Away images ba-04 (today), ba-05 (1 Jan) and ba-06 (2 Jan) are missing (404). Add them to marketing/assets/ba/, or Falcon will skip them.",
+   "TSG slot posts tsg-12 to tsg-19 (today to 2 Jan) are on hold waiting for your approval; only approved posts go out.",
+   "Reels reel-05, reel-06 and reel-07 are waiting for your OK by email reply; nothing is posted until you approve."
+  ],
+  "pages": [
+   {
+    "name": "Home",
+    "url": "https://tracesolutionsglobal.com/",
+    "status": "unchecked",
+    "note": "Could not check: Firecrawl is out of credits (daily allowance resets about 5:20 PM today) and this runner's network blocks the site"
+   },
+   {
+    "name": "Build",
+    "url": "https://tracesolutionsglobal.com/build.html",
+    "status": "unchecked",
+    "note": "Could not check: Firecrawl is out of credits (daily allowance resets about 5:20 PM today) and this runner's network blocks the site"
+   },
+   {
+    "name": "Work",
+    "url": "https://tracesolutionsglobal.com/work.html",
+    "status": "unchecked",
+    "note": "Could not check: Firecrawl is out of credits (daily allowance resets about 5:20 PM today) and this runner's network blocks the site"
+   },
+   {
+    "name": "Marketing dashboard",
+    "url": "https://tracesolutionsglobal.com/marketing/",
+    "status": "unchecked",
+    "note": "Could not check: Firecrawl is out of credits (daily allowance resets about 5:20 PM today) and this runner's network blocks the site"
+   },
+   {
+    "name": "TRACE command centre",
+    "url": "https://tracesolutionsglobal.com/trace/",
+    "status": "unchecked",
+    "note": "Could not check: Firecrawl is out of credits (daily allowance resets about 5:20 PM today) and this runner's network blocks the site"
+   },
+   {
+    "name": "Demo: bake-away",
+    "url": "https://tracesolutionsglobal.com/demos/bake-away/",
+    "status": "unchecked",
+    "note": "Could not check: Firecrawl is out of credits (daily allowance resets about 5:20 PM today) and this runner's network blocks the site"
+   },
+   {
+    "name": "Demo: forma-gym",
+    "url": "https://tracesolutionsglobal.com/demos/forma-gym/",
+    "status": "unchecked",
+    "note": "Could not check: Firecrawl is out of credits (daily allowance resets about 5:20 PM today) and this runner's network blocks the site"
+   },
+   {
+    "name": "Demo: lamp-login",
+    "url": "https://tracesolutionsglobal.com/demos/lamp-login/",
+    "status": "unchecked",
+    "note": "Could not check: Firecrawl is out of credits (daily allowance resets about 5:20 PM today) and this runner's network blocks the site"
+   },
+   {
+    "name": "Demo: leap-yard",
+    "url": "https://tracesolutionsglobal.com/demos/leap-yard/",
+    "status": "unchecked",
+    "note": "Could not check: Firecrawl is out of credits (daily allowance resets about 5:20 PM today) and this runner's network blocks the site"
+   },
+   {
+    "name": "Demo: mandi-house",
+    "url": "https://tracesolutionsglobal.com/demos/mandi-house/",
+    "status": "unchecked",
+    "note": "Could not check: Firecrawl is out of credits (daily allowance resets about 5:20 PM today) and this runner's network blocks the site"
+   },
+   {
+    "name": "Demo: new-mart",
+    "url": "https://tracesolutionsglobal.com/demos/new-mart/",
+    "status": "unchecked",
+    "note": "Could not check: Firecrawl is out of credits (daily allowance resets about 5:20 PM today) and this runner's network blocks the site"
+   },
+   {
+    "name": "Demo: sample-store",
+    "url": "https://tracesolutionsglobal.com/demos/sample-store/",
+    "status": "unchecked",
+    "note": "Could not check: Firecrawl is out of credits (daily allowance resets about 5:20 PM today) and this runner's network blocks the site"
+   },
+   {
+    "name": "Demo: team-dashboard",
+    "url": "https://tracesolutionsglobal.com/demos/team-dashboard/",
+    "status": "unchecked",
+    "note": "Could not check: Firecrawl is out of credits (daily allowance resets about 5:20 PM today) and this runner's network blocks the site"
+   }
+  ],
+  "accounts": [
+   {
+    "name": "Trace Solutions Global",
+    "channel": "Facebook",
+    "status": "connected"
+   },
+   {
+    "name": "Trace Solutions Global",
+    "channel": "Instagram",
+    "status": "connected"
+   },
+   {
+    "name": "Trace Street Clothing",
+    "channel": "Facebook",
+    "status": "not connected"
+   },
+   {
+    "name": "Trace Street Clothing",
+    "channel": "Instagram",
+    "status": "not connected"
+   },
+   {
+    "name": "Bake Away",
+    "channel": "Facebook",
+    "status": "not connected"
+   },
+   {
+    "name": "Bake Away",
+    "channel": "Instagram",
+    "status": "needs sign-in"
+   },
+   {
+    "name": "Supabase (leads database)",
+    "channel": "Supabase",
+    "status": "connected"
+   }
+  ],
+  "jobs": [
+   {
+    "name": "Falcon daily posting (7 PM)",
+    "enabled": true,
+    "last_status": "succeeded",
+    "last_run": "2026-12-29T18:51:02+05:30"
+   },
+   {
+    "name": "Falcon TSG twice daily (9:47 and 4:47 PM)",
+    "enabled": true,
+    "last_status": "succeeded",
+    "last_run": "2026-12-29T16:51:20+05:30"
+   },
+   {
+    "name": "Marketing team Sundays (Captain America, Scarlet Witch, Hawkeye, Vision)",
+    "enabled": true,
+    "last_status": "succeeded",
+    "last_run": "2026-12-27T17:32:33+05:30"
+   },
+   {
+    "name": "Daily concept reel: make + send for approval",
+    "enabled": true,
+    "last_status": "succeeded",
+    "last_run": "2026-12-29T11:18:52+05:30"
+   },
+   {
+    "name": "Daily concept reel: post only after owner approves",
+    "enabled": true,
+    "last_status": "succeeded",
+    "last_run": "2026-12-30T00:04:17+05:30"
+   },
+   {
+    "name": "War Machine daily health check",
+    "enabled": true,
+    "last_status": "running now",
+    "last_run": "2026-12-30T08:15:25+05:30"
+   },
+   {
+    "name": "Doctor Strange new enquiries",
+    "enabled": true,
+    "last_status": "succeeded",
+    "last_run": "2026-12-29T09:24:12+05:30"
+   },
+   {
+    "name": "Black Widow weekly leads",
+    "enabled": true,
+    "last_status": "succeeded",
+    "last_run": "2026-12-28T10:23:01+05:30"
+   },
+   {
+    "name": "Christmas outreach (Black Widow + Spider-Man)",
+    "enabled": true,
+    "last_status": "succeeded",
+    "last_run": "2026-12-29T10:40:53+05:30"
+   },
+   {
+    "name": "Spider-Man sales drafts",
+    "enabled": true,
+    "last_status": "succeeded",
+    "last_run": "2026-12-29T10:45:18+05:30"
+   },
+   {
+    "name": "Iron Man weekly website concept",
+    "enabled": true,
+    "last_status": "succeeded",
+    "last_run": "2026-12-23T11:11:24+05:30"
+   },
+   {
+    "name": "Black Panther guardian + weekly brief",
+    "enabled": true,
+    "last_status": "succeeded",
+    "last_run": "2026-12-27T18:16:52+05:30"
+   }
+  ]
+ },
+ "brief": {
+  "week": "21–27 Dec 2026",
+  "written": "2026-12-27T18:40:00+05:30",
+  "summary": "312 new leads went into the lead sheet this week, nearly all from the Christmas campaign (car rentals, hardware stores, photo studios, garages and clothing boutiques). 19 of them got the Christmas offer email, and about 280 have no public email and are waiting for a call or WhatsApp. 1 real website enquiry (a hospital) was planned and its reply draft has been in Gmail, unsent, since 22 Dec. No other sales drafts were made, and 2 website concepts are waiting for your review (gym, 11 days; vegetarian restaurant, 4 days). 36 posts are planned for 27 Dec–10 Jan: 12 ready, 15 on hold (12 Trace Solutions Global posts waiting for your approval and 3 others) and 10 Bake Away posts with no photo. There is no best post this week and no ad numbers, because a password change logged Windsor.ai and Adspirer out of all three Facebook pages and Meta.",
+  "todo": [
+   "Reconnect the three Facebook pages (Trace Solutions Global, Trace Street Clothing, Bake Away) and Bake Away's Instagram at onboard.windsor.ai, sign in at instagram.com for Trace Solutions Global, and reconnect Meta in Adspirer (adspirer.ai/connections). Until then almost nothing can be posted and no numbers can be read.",
+   "Before the Rs. 35,000 Christmas offer ends on 31 Dec: send the hospital reply draft waiting in Gmail, and call or WhatsApp the roughly 280 Christmas leads with no email (they're in the lead sheet with phone numbers).",
+   "Approve or change the 12 Trace Solutions Global posts on hold for 28 Dec–3 Jan (check the wording of 1 Jan evening, 'Bakery website'), and review the two concept pull requests (#15 gym, #16 vegetarian restaurant)."
+  ],
+  "problems": [
+   "All three Facebook pages are disconnected in Windsor.ai after a password change. Trace Solutions Global's Instagram refused posts and Bake Away's Instagram needs to sign in again. Windsor.ai's free plan (1 account, 5 connected) has paused all page numbers for the third week.",
+   "Meta no longer accepts the saved Adspirer login, so there are no ad numbers. The team made no changes to any campaign (checked: ads.json came from read-only calls).",
+   "Bake Away has 10 posts with no photo (27 Dec–10 Jan). Canva makes the photos, but the cloud runner can't download Canva exports, so they never reach the repo.",
+   "Firecrawl credits are almost used up (about 3 left), so the Christmas campaign can't find new leads for 28–31 Dec unless credits are topped up.",
+   "The weekly Black Widow research task is still switched on during the Christmas campaign (TRACE.md expects it to resume on 1 Jan). It will run again on Mon 28 Dec, with almost no Firecrawl credits.",
+   "Leads emailed by the Christmas campaign are still marked 'New' in the lead sheet (it has no 'Contacted' status), so the dashboard shows 0 contacted. After 31 Dec, Spider-Man could write to them again.",
+   "1 Jan evening post 'Bakery website' says 'a bakery website we built for Bake Away', but that demo is labelled a website concept. It is on hold for your approval anyway; change the wording if you prefer 'a concept we designed'.",
+   "Trace Street Clothing 'Star Girl' (2 Jan) is still held as a duplicate title. Rename it and set it to ready, or it won't post.",
+   "Missed posts this week: Trace Solutions Global 'Booking app concept' (27 Dec) failed, Trace Street 'La Vita é Bella' (26 Dec) failed, Bake Away 'Cookie box' (26 Dec) was skipped, and 'Amore Mio' (18 Dec) never went out. Reels 02–04 are held with no voiceover."
+  ]
+ }
 }
