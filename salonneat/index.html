@@ -324,9 +324,17 @@ input,select{width:100%;margin-top:6px;height:48px;border-radius:12px;border:1px
 @media(max-width:860px){.vg{grid-template-columns:1fr}}
 .map{display:block;position:relative;margin-top:24px;border-radius:20px;overflow:hidden;border:1px solid #262626;text-decoration:none}.map svg{display:block;width:100%;height:auto;min-height:220px}.map span{position:absolute;right:16px;bottom:16px;background:#fff;color:#0b0b0b;font:600 14px Inter;padding:10px 16px;border-radius:99px}
 .mbar{display:none}@media(max-width:860px){.mbar{display:flex;position:fixed;left:12px;right:12px;bottom:12px;z-index:30;gap:8px}.mbar a{flex:1;min-height:50px;border-radius:99px;display:grid;place-items:center;font:600 15px Inter;text-decoration:none;background:#0b0b0b;color:#fff;border:1px solid #333}.mbar a+a{background:#fff;color:#0b0b0b}footer{padding-bottom:90px}}
+.grb{display:block;background:linear-gradient(135deg,#141414,#0b0b0b);border-top:1px solid #222;color:#fff;text-decoration:none;padding:56px 0}
+.grbi{display:flex;align-items:center;gap:28px;flex-wrap:wrap;justify-content:center}
+.gg{width:64px;height:64px;flex:none}
+.grn{font:700 clamp(64px,9vw,112px)/1 Inter,sans-serif;letter-spacing:-2px}
+.grs{color:#f5b301;font-size:clamp(30px,4vw,44px);letter-spacing:4px;line-height:1}
+.grl{font:500 clamp(17px,2vw,22px) Inter,sans-serif;color:#d8d8d8;margin-top:8px}.grl b{color:#fff}
+.grc{font:600 16px Inter,sans-serif;background:#c9a96e;color:#0b0b0b;border-radius:99px;padding:14px 24px;margin-left:12px;transition:transform .2s}
+.grb:hover .grc{transform:translateX(4px)}
+@media(max-width:860px){.grbi{gap:16px;text-align:center}.grt{width:100%}.grc{margin-left:0}}
 footer{background:var(--blk);color:#8a8a8a;font-size:13px;border-top:1px solid #222;padding:26px 0}
 footer .wrap{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between}
-.frv{color:#d8d8d8;text-decoration:none;display:inline-flex;align-items:center;gap:6px;border:1px solid #333;border-radius:99px;padding:6px 14px}.frv b{color:#fff;font-size:14px}.frv .st{color:#c9a96e;letter-spacing:1px}.frv:hover{border-color:#c9a96e}
 </style>
 <section class="visit" id="visit"><div class="wrap">
   <h2>Find us at Jubilee Post</h2>
@@ -354,7 +362,13 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-con
   </a>
 </div></section>
 <div class="mbar"><a href="#book">Book a chair</a><a href="#visit">Find us</a></div>
-<footer><div class="wrap"><span>© Salon Neat by Harsha Perera · Hair, beauty and grooming · Nugegoda</span><a class="frv" href="https://maps.google.com/maps?cid=15319168682385954124" target="_blank" rel="noopener"><b>4.7</b> <span class="st">★★★★★</span> 78 Google reviews</a><span>Website concept by Trace Solutions Global</span></div></footer>
+<a class="grb" href="https://maps.google.com/maps?cid=15319168682385954124" target="_blank" rel="noopener" aria-label="Rated 4.7 out of 5 from 78 Google reviews"><div class="wrap grbi">
+  <svg class="gg" viewBox="0 0 48 48" aria-hidden="true"><path fill="#FFC107" d="M43.6 20.5H42V20H24v8h11.3C33.7 32.7 29.2 36 24 36c-6.6 0-12-5.4-12-12s5.4-12 12-12c3.1 0 5.8 1.2 7.9 3.1l5.7-5.7C34 6.1 29.3 4 24 4 12.9 4 4 12.9 4 24s8.9 20 20 20 20-8.9 20-20c0-1.3-.1-2.6-.4-3.5z"/><path fill="#FF3D00" d="M6.3 14.7l6.6 4.8C14.7 15.1 19 12 24 12c3.1 0 5.8 1.2 7.9 3.1l5.7-5.7C34 6.1 29.3 4 24 4 16.3 4 9.7 8.3 6.3 14.7z"/><path fill="#4CAF50" d="M24 44c5.2 0 9.9-2 13.4-5.2l-6.2-5.2C29.2 35.1 26.7 36 24 36c-5.2 0-9.6-3.3-11.3-8l-6.5 5C9.5 39.6 16.2 44 24 44z"/><path fill="#1976D2" d="M43.6 20.5H42V20H24v8h11.3c-.8 2.2-2.2 4.2-4.1 5.6l6.2 5.2C37 39.2 44 34 44 24c0-1.3-.1-2.6-.4-3.5z"/></svg>
+  <div class="grn">4.7</div>
+  <div class="grt"><div class="grs">★★★★★</div><div class="grl">Rated 4.7 from <b>78 Google reviews</b></div></div>
+  <span class="grc">Read our reviews →</span>
+</div></a>
+<footer><div class="wrap"><span>© Salon Neat by Harsha Perera · Hair, beauty and grooming · Nugegoda</span><span>Website concept by Trace Solutions Global</span></div></footer>
 
 <script>
 {
