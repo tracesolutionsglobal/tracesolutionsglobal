@@ -327,6 +327,22 @@
    "emailed": 0,
    "skipped_have_website": 44,
    "not_checked": 10
+  },
+  {
+   "date": "2026-12-30",
+   "niche": "Florists & event decorators",
+   "cities": [
+    "Borella",
+    "Wellawatte",
+    "Kotte",
+    "Peradeniya"
+   ],
+   "found": 80,
+   "no_website": 46,
+   "with_email": 1,
+   "emailed": 1,
+   "skipped_have_website": 22,
+   "not_checked": 21
   }
  ],
  "price_html": "<p style=\"font-size:18px;margin:16px 0\">Our normal price: <s style=\"color:#888\">Rs. 65,000</s><br><b style=\"font-size:24px;color:#158A49\">Christmas price: Rs. 35,000</b></p>",

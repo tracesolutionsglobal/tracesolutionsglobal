@@ -3,8 +3,8 @@
  "name": "TRACE",
  "note": "Counts and plain summaries only. Names and contact details stay in Supabase and Gmail.",
  "pipeline": {
-  "Leads": 683,
-  "New": 680,
+  "Leads": 729,
+  "New": 726,
   "Draft ready": 0,
   "Contacted": 0,
   "Called": 1,
@@ -13,8 +13,8 @@
  },
  "agents": {
   "dilini": {
-   "last_run": "2026-12-29T17:55:00+05:30",
-   "summary": "Christmas campaign day 15 (Spas & wellness centres), run at 17:30 after Firecrawl credits refreshed: 80 places checked on Google Maps in Unawatuna, Weligama, Beruwala and Tangalle (Beruwala returned resort hotels, all with websites). 26 new no-website spas saved to the lead sheet; 44 skipped for having their own website, 10 duplicates or not a fit. All 26 double-checked on Google. No public business email could be found (Firecrawl credits ran out again and Facebook/Instagram pages could not be read), so all 26 are for calling or WhatsApp."
+   "last_run": "2026-12-30T17:40:00+05:30",
+   "summary": "Christmas campaign day 16 (Florists & event decorators), run at 17:30 after Firecrawl credits refreshed: 80 places checked on Google Maps in Borella, Wellawatte, Kotte and Peradeniya. 46 new no-website florists saved to the lead sheet; 22 skipped for having their own website (20 on Maps, 2 found on Google), others duplicates or not florists. Credits ran out again after 25 Google double-checks, so 21 leads (mostly Peradeniya) are marked 'not double-checked'. 1 public business email found (from directory listings); 45 are for calling or WhatsApp."
   },
   "arjun": {
    "last_run": "2026-12-30T09:23:00+05:30",
@@ -27,8 +27,8 @@
    "real": 1
   },
   "kasun": {
-   "last_run": "2026-12-29T17:55:00+05:30",
-   "summary": "Christmas campaign day 15: no emails sent, because none of today's 26 no-website spas had a public business email we could confirm. Nothing was guessed. All 26 are in the lead sheet with their phone for calling or WhatsApp."
+   "last_run": "2026-12-30T17:40:00+05:30",
+   "summary": "Christmas campaign day 16: 1 Christmas offer email sent from sales@ via Resend to a no-website florist in Kotte (public directory email). Lead updated with last contact, follow-up in 5 days and the Resend id. The other 45 florists had no public email, so nothing was guessed; they are in the lead sheet for calling."
   },
   "sahan": {
    "last_run": "2026-12-30T11:30:00+05:30",
