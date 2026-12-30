@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T09:23:00+05:30",
+ "updated": "2026-12-30T11:30:00+05:30",
  "name": "TRACE",
  "note": "Counts and plain summaries only. Names and contact details stay in Supabase and Gmail.",
  "pipeline": {
@@ -31,8 +31,8 @@
    "summary": "Christmas campaign day 15: no emails sent, because none of today's 26 no-website spas had a public business email we could confirm. Nothing was guessed. All 26 are in the lead sheet with their phone for calling or WhatsApp."
   },
   "sahan": {
-   "last_run": "2026-12-23T11:30:00+05:30",
-   "summary": "Second website concept built: a vegetarian restaurant in Colombo (menu by time of day, WhatsApp order builder). The pull request is open for review. Last week's gym concept is still not merged, so no leads were moved to Demo ready."
+   "last_run": "2026-12-30T11:30:00+05:30",
+   "summary": "Third website concept built: a bakery and restaurant in Colombo (today's counter in four tabs, cake order form that writes the WhatsApp message). Pull request open for review. The gym and vegetarian restaurant concepts are still not merged, so no leads were moved to Demo ready."
   },
   "oshan": {
    "last_run": "2026-12-30T08:15:25+05:30",
