@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T11:30:00+05:30",
+  "updated": "2026-12-30T18:55:00+05:30",
   "image_base": "https://raw.githubusercontent.com/tracesolutionsglobal/tracesolutionsglobal/main/marketing/assets/",
   "cycle": {
     "anchor": "2026-12-14",
@@ -460,9 +460,10 @@
       "title": "Color Instinct",
       "image": "tsc/color-instinct.jpg",
       "caption": "Colour instinct. Trust it. 🌿\nThe Color Instinct tee from our Art of Living capsule.\n\nDM us to order 📩\n\n#TraceStreetClothing #TraceStreet #StreetwearSriLanka #OversizedTee #MadeInSriLanka",
-      "status": "ready",
+      "status": "failed",
       "made_by": "Kavi",
-      "posted": {}
+      "posted": {},
+      "error": "Facebook needs sign-in: the Trace Street Clothing page is not connected in Windsor.ai - reconnect it at onboard.windsor.ai"
     },
     {
       "id": "tsg-06",
@@ -489,10 +490,10 @@
       "image": "ba/ba-04.jpg",
       "photo_prompt": "Home-kitchen phone photo of a two-tier chocolate celebration cake with simple gold sprinkles on a cake stand, soft daylight, no text",
       "caption": "New Year plans? Let us bring the cake. 🎉\nPre-order your celebration cake now and pick it up fresh.\n\n📲 WhatsApp 077 648 0144 to order\n📍 22/5A Shramadana Mawatha, Pagoda Road, Nugegoda\n\n#BakeAway #NugegodaBakery #SriLankaBakery #HomeBaked",
-      "status": "needs_image",
+      "status": "skipped",
       "made_by": "Kavi",
       "posted": {},
-      "error": "No image: Canva makes the photo, but the cloud runner can't download Canva exports (network blocks export-download.canva.com). Bake Away Facebook/Instagram also need reconnecting in Windsor.ai."
+      "error": "No image: the cloud runner can't download Canva exports. Bake Away Facebook is not connected in Windsor.ai and Bake Away Instagram needs sign-in (password changed)."
     },
     {
       "id": "tsc-13",
@@ -1449,6 +1450,11 @@
       "when": "2026-12-30T17:40:00+05:30",
       "who": "Spider-Man",
       "text": "Christmas day 16 (florists): 1 offer email sent via Resend; 45 leads saved for calling (no public email)."
+    },
+    {
+      "when": "2026-12-30T18:55:00+05:30",
+      "who": "Falcon",
+      "text": "Posting day: nothing went out. Trace Street Clothing \"Color Instinct\" (tsc-12) failed: its Facebook page is still disconnected in Windsor.ai. Bake Away New Year cakes (ba-04) skipped: no image, and Bake Away Facebook/Instagram need reconnecting. TSG slot posts are left to the twice-daily task (both on hold for approval)."
     }
   ]
 }
