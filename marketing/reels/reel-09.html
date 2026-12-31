@@ -1,0 +1,94 @@
+<!DOCTYPE html><html><head><meta charset="utf-8">
+<style>
+@font-face{font-family:PB;font-weight:700;src:url('file:///usr/share/fonts/truetype/google-fonts/Poppins-Bold.ttf')}
+@font-face{font-family:PB;font-weight:600;src:url('file:///usr/share/fonts/truetype/google-fonts/Poppins-Medium.ttf')}
+@font-face{font-family:DM;src:url('file:///usr/share/fonts/truetype/google-fonts/ofl/dmsans/DMSans[opsz,wght].ttf');font-weight:100 1000}
+body{margin:0;background:#000}</style></head><body>
+<canvas id="c" width="720" height="1280"></canvas>
+<img id="wm" src="wordmark-light.png" style="display:none">
+<script src="engine.js"></script>
+<script>
+// reel-09: Bakery example. Cake gallery, sizes and prices, order straight to WhatsApp.
+// Made-up demo business: City Cakes. Scene starts set by setStarts or defaults.
+const INK='#2A0F1C',PINK='#EC4899',PINK2='#FCE7F3';
+function pill(x,y,s,a,col=P.coral,size=22,sc=1){if(a<=0)return;X.save();X.globalAlpha*=a;X.font=F(700,size);const w=X.measureText(s).width+size*1.6;X.translate(x,y);X.scale(sc,sc);X.fillStyle=col==P.coral?'rgba(251,114,80,.18)':'rgba(45,190,108,.18)';rr(-w/2,-size*1.1,w,size*2.2,size*1.1);X.fill();txt(s,0,1,size,col,700,'center');X.restore()}
+function check(x,y,r,a,col=P.g){if(r<=0)return;A(a,()=>{X.fillStyle=col;X.beginPath();X.arc(x,y,r,0,7);X.fill();X.strokeStyle=P.bg;X.lineWidth=r*.16;X.lineCap='round';X.beginPath();X.moveTo(x-r*.5,y);X.lineTo(x-r*.14,y+r*.36);X.lineTo(x+r*.54,y-r*.32);X.stroke()})}
+const CK=[{b:'#7C3F1D',i:'#4A2311',s:'#F9A8D4',n:'Chocolate',bg:'#FDE7D6'},{b:'#F9A8D4',i:'#FFF1F7',s:'#DC2626',n:'Strawberry',bg:'#FCE7F3'},{b:'#FDE68A',i:'#FFFBEB',s:'#F472B6',n:'Vanilla',bg:'#FEF9C3'},
+ {b:'#B91C1C',i:'#FFF7ED',s:'#FFFFFF',n:'Red velvet',bg:'#FEE2E2'},{b:'#FB923C',i:'#FFF7ED',s:'#22C55E',n:'Mango',bg:'#FFEDD5'},{b:'#86C98A',i:'#F0FDF4',s:'#7C3F1D',n:'Pistachio',bg:'#DCFCE7'}];
+function tier(y,w,h,c){X.fillStyle=c.b;rr(-w/2,y,w,h,10);X.fill();X.fillStyle='rgba(0,0,0,.10)';rr(-w/2,y+h-12,w,12,6);X.fill();
+ X.fillStyle=c.i;rr(-w/2-3,y-6,w+6,20,10);X.fill();const n=Math.round(w/26);for(let k=0;k<n;k++){const dx=-w/2+6+k*(w-12)/n,dl=10+((k*37)%3)*9;rr(dx,y,(w-12)/n*.62,dl+8,7);X.fill()}
+ const sp=['#FDE047','#60A5FA',c.s,'#FFFFFF'];for(let k=0;k<Math.round(w/14);k++){X.fillStyle=sp[k%4];X.save();X.translate(-w/2+12+((k*53)%(w-24)),y+30+((k*29)%Math.max(8,h-46)));X.rotate(k);X.fillRect(-4,-1.5,8,3);X.restore()}}
+function cake(cx,cy,s,c=CK[1],candle=true,t=0){if(s<=0)return;X.save();X.translate(cx,cy);X.scale(s,s);X.fillStyle='rgba(0,0,0,.18)';X.beginPath();X.ellipse(0,6,118,16,0,0,7);X.fill();X.fillStyle='#F3F4F6';X.beginPath();X.ellipse(0,0,112,14,0,0,7);X.fill();
+ tier(-92,184,90,c);tier(-170,124,74,c);X.fillStyle=c.s;for(let k=-2;k<=2;k++){X.beginPath();X.arc(k*24,-178,8,0,7);X.fill()}
+ if(candle){X.fillStyle='#FFFFFF';rr(-6,-226,12,46,4);X.fill();X.fillStyle=PINK;for(let k=0;k<3;k++)X.fillRect(-6,-218+k*14,12,5);const f=1+.12*Math.sin(t*19)+.06*Math.sin(t*31);
+  glow(0,-240,48,.5,'253,224,71');X.fillStyle='#FDE047';X.beginPath();X.ellipse(0,-240,8*f,15*f,0,0,7);X.fill();X.fillStyle='#FB923C';X.beginPath();X.ellipse(0,-236,4,8*f,0,0,7);X.fill()}X.restore()}
+function siteTop(x,y,w){X.fillStyle=PINK;X.fillRect(x,y,w,56);X.fillStyle='#FFFFFF';X.beginPath();X.arc(x+28,y+28,15,0,7);X.fill();cake(x+28,y+38,.09,CK[1],false);txt('City Cakes',x+52,y+29,20,'#FFFFFF',700);
+ X.fillStyle='rgba(255,255,255,.85)';for(let k=0;k<3;k++)X.fillRect(x+w-40,y+19+k*8,22,3)}
+function waBtn(x,y,w,sc,glowA=1,label='💬 Order on WhatsApp',size=20){if(sc<=0)return;X.save();X.translate(x,y);X.scale(sc,sc);X.fillStyle='#22C55E';X.shadowColor='rgba(45,190,108,'+(.7*glowA)+')';X.shadowBlur=30;rr(-w/2,-30,w,60,30);X.fill();X.shadowBlur=0;txt(label,0,2,size,'#FFFFFF',700,'center');X.restore()}
+function bubble(x,y,w,s,a,left=true,col=P.card2,fg=P.paper,size=26,dy=0){A(a,()=>{X.save();X.translate(0,dy);X.font=F(600,size);const bw=Math.min(w,X.measureText(s).width+56);const bx=left?x:x-bw;X.fillStyle=col;rr(bx,y,bw,size*2.4,24);X.fill();
+ X.beginPath();if(left){X.moveTo(bx+10,y+size*2.4-14);X.lineTo(bx-10,y+size*2.4+6);X.lineTo(bx+34,y+size*2.4-2)}else{X.moveTo(bx+bw-10,y+size*2.4-14);X.lineTo(bx+bw+10,y+size*2.4+6);X.lineTo(bx+bw-34,y+size*2.4-2)}X.fill();txt(s,bx+28,y+size*1.2+1,size,fg,600);X.restore()})}
+// site home
+function siteHome(x,y,w,h,st,t){siteTop(x,y,w);const k1=oc(st.hero);A(k1,()=>{X.save();X.translate(0,(1-k1)*30);const g=X.createLinearGradient(x,y+66,x+w,y+266);g.addColorStop(0,'#F472B6');g.addColorStop(1,'#DB2777');X.fillStyle=g;rr(x+12,y+66,w-24,200,18);X.fill();
+  txt('Cakes for',x+30,y+120,26,'#FFFFFF',700);txt('every',x+30,y+154,26,'#FFFFFF',700);txt('celebration',x+30,y+188,26,'#FFFFFF',700);cake(x+w-74,y+250,.42,CK[2],true,t);X.restore()});
+ const k2=oc(st.gal);A(k2,()=>{X.save();X.translate((1-k2)*40,0);txt('Our cakes',x+16,y+298,18,INK,700);[0,1,3].forEach((ci,i)=>{const tw=(w-40)/3,tx=x+12+i*(tw+8);X.fillStyle=CK[ci].bg;rr(tx,y+318,tw,110,14);X.fill();cake(tx+tw/2,y+410,.3,CK[ci],false)});X.restore()});
+ const k3=oc(st.price);A(k3,()=>{X.save();X.translate((1-k3)*40,0);[['Sizes','½ kg · 1 kg · 2 kg'],['Delivery','Order 2 days ahead']].forEach((r,i)=>{const yy=y+462+i*34;txt(r[0],x+16,yy,16,INK,700);txt(r[1],x+w-16,yy,15,'#BE185D',600,'right');X.fillStyle='rgba(42,15,28,.08)';X.fillRect(x+16,yy+16,w-32,1.5)});X.restore()});
+ waBtn(x+w/2,y+h-44,w-40,back(st.wa))}
+// gallery screen
+function gallery(x,y,w,h,lt,t0=0,sel=-1){siteTop(x,y,w);txt('Our cakes',x+16,y+86,22,INK,700);txt('Tap a cake to order',x+16,y+114,15,'rgba(42,15,28,.55)',500);
+ const tw=(w-36)/2,th=146;CK.forEach((c,i)=>{const col=i%2,row=Math.floor(i/2);const tx=x+12+col*(tw+12),ty=y+138+row*(th+12);const k=back(pr(lt,t0+i*.16,.4));if(k<=0)return;
+  X.save();X.translate(tx+tw/2,ty+th/2);X.scale(k,k);X.translate(-tx-tw/2,-ty-th/2);X.fillStyle=c.bg;rr(tx,ty,tw,th,16);X.fill();if(i==sel){X.strokeStyle=P.g;X.lineWidth=5;rr(tx,ty,tw,th,16);X.stroke()}cake(tx+tw/2,ty+104,.36,c,false);txt(c.n,tx+tw/2,ty+128,15,INK,700,'center');X.restore()})}
+const DEF=[
+ {head:"Your cakes look|*amazing*.",hs:66,draw:(lt)=>{const k=back(pr(lt,.05,.6));glow(360,760,360,.35*oc(pr(lt,.1,.6)),'236,72,153');
+   cake(360,930,2.1*k,CK[1],true,lt);spark(360,520,lt,.55,14,PINK);spark(200,800,lt,.75,8);spark(530,760,lt,.9,8,PINK);
+   for(let i=0;i<6;i++){const a=back(pr(lt,.5+i*.08,.4));if(a>0){const ang=i/6*6.283+lt*.6;A(.8,()=>txt('✦',360+Math.cos(ang)*290,760+Math.sin(ang)*250,30*a,i%2?P.mint:'#F9A8D4',700,'center'))}}}},
+ {head:"But can customers|*see* them?",hs:60,draw:(lt)=>{searchBar(56,360,608,'birthday cake near me',lt,.05,.7,1);
+   const k=oc(pr(lt,.6,.4));A(k,()=>{X.save();X.translate(0,(1-k)*50);card(56,490,608,560,1,28);A(.18,()=>cake(360,940,1.35,CK[1],false));
+    X.setLineDash([14,12]);X.strokeStyle='rgba(205,239,217,.35)';X.lineWidth=3;rr(96,530,528,480,22);X.stroke();X.setLineDash([]);txt('?',360,760,190,'rgba(205,239,217,.9)',700,'center');X.restore()});
+   const b=back(pr(lt,1.1,.4));if(b>0)pill(360,1130,'No website, nothing to see',1,P.coral,26,b)}},
+ {head:"No website? You get the|*same questions* all day.",hs:46,draw:(lt)=>{
+   const M=[['Hi! Which cakes do you have?','9:04 am'],['What sizes do you make?','11:32 am'],['How much for a big one?','2:15 pm'],['Price please 🙏','6:48 pm'],['Which cakes? How much?','9:51 pm']];
+   M.forEach((m,i)=>{const t0=.15+i*.5,k=oc(pr(lt,t0,.35));if(k<=0)return;notif(56,350+i*126,608,'💬',m[0],'Message · '+m[1],k,(1-k)*-40)});
+   const c=back(pr(lt,2.6,.4));if(c>0){X.save();X.translate(600,1010);X.scale(c,c);X.fillStyle=P.coral;X.beginPath();X.arc(0,0,44,0,7);X.fill();txt('!',0,2,40,P.paper,700,'center');X.restore();txt('again',600,1070,20,P.coral,700,'center')}}},
+ {head:"Which cakes?|What sizes? *How much?*",hs:54,draw:(lt)=>{
+   [['🎂','Which cakes?',.05,true],['📏','What sizes?',1.0,false],['💰','How much?',2.05,true]].forEach((q,i)=>{const k=back(pr(lt,q[2],.45));if(k<=0)return;const y=400+i*230;
+    X.save();const cx=q[3]?250:470;X.translate(cx,y+70);X.scale(k,k);X.translate(-cx,-y-70);X.fillStyle=i==2?'rgba(251,114,80,.22)':P.card2;rr(cx-200,y,400,140,34);X.fill();X.strokeStyle=i==2?P.coral:P.line;X.lineWidth=3;X.stroke();
+    X.fillStyle=X.strokeStyle==P.coral?'rgba(251,114,80,.22)':P.card2;X.beginPath();if(q[3]){X.moveTo(cx-150,y+130);X.lineTo(cx-180,y+175);X.lineTo(cx-100,y+138)}else{X.moveTo(cx+150,y+130);X.lineTo(cx+180,y+175);X.lineTo(cx+100,y+138)}X.fill();
+    txt(q[0],cx-130,y+72,50,P.paper,700,'center');txt(q[1],cx-78,y+72,36,P.paper,700);X.restore()})}},
+ {head:"Now picture *City Cakes*|online.",hs:54,draw:(lt)=>{const k=oc(pr(lt,0,.5));X.save();X.translate(0,(1-k)*220);
+   phone(360,850,340,620,k,(x,y,w,h)=>siteHome(x,y,w,h,{hero:pr(lt,.35,.45),gal:pr(lt,.7,.4),price:pr(lt,.9,.4),wa:pr(lt,1.1,.4)},lt));X.restore();
+   const b=back(pr(lt,1.3,.4));if(b>0){X.save();X.translate(590,520);X.scale(b,b);X.fillStyle=P.g;rr(-62,-24,124,48,24);X.fill();txt('● Live',0,1,20,P.bg,700,'center');X.restore()}}},
+ {head:"A *gallery* of|every cake.",hs:62,draw:(lt)=>{phone(360,840,360,640,1,(x,y,w,h)=>gallery(x,y,w,h,lt,.1));
+   const b=back(pr(lt,1.2,.4));if(b>0)pill(360,1215,'📸 Every cake, with photos',1,P.g,24,b)}},
+ {head:"Sizes and prices,|*clear*.",hs:62,draw:(lt)=>{const k=oc(pr(lt,0,.45));A(k,()=>{X.save();X.translate(0,(1-k)*80);X.fillStyle=P.paper;X.shadowColor='rgba(0,0,0,.35)';X.shadowBlur=30;rr(70,350,580,800,30);X.fill();X.shadowBlur=0;
+    X.save();rr(70,350,580,330,30);X.clip();X.fillStyle=CK[0].bg;X.fillRect(70,350,580,330);X.restore();cake(360,640,1.25,CK[0],true,lt);
+    txt('Chocolate cake',100,730,34,INK,700);txt('City Cakes · made to order',100,770,19,'rgba(42,15,28,.55)',500);
+    const S=[['½ kg','Rs 2,400'],['1 kg','Rs 4,200'],['2 kg','Rs 7,900']];const sel=lt<1.3?0:lt<1.9?1:1;const selK=oc(pr(lt,1.3,.3));
+    S.forEach((s,i)=>{const sx=100+i*178,sy=820;const a=back(pr(lt,.3+i*.15,.4));if(a<=0)return;X.save();X.translate(sx+76,sy+60);X.scale(a,a);X.translate(-sx-76,-sy-60);
+     const on=(i==0&&selK<1)?1-selK:(i==1?selK:0);X.fillStyle=on>.5?'#DCFCE7':'#F5F5F4';rr(sx,sy,152,120,20);X.fill();X.strokeStyle=on>.5?P.g2:'rgba(42,15,28,.12)';X.lineWidth=on>.5?4:2;X.stroke();
+     txt(s[0],sx+76,sy+42,28,INK,700,'center');txt(s[1],sx+76,sy+84,22,'#BE185D',700,'center');X.restore()});
+    tap(354,880,lt,1.25);X.fillStyle='rgba(42,15,28,.08)';X.fillRect(100,980,520,2);
+    A(oc(pr(lt,1.6,.4)),()=>{txt('Price shown up front',100,1030,22,INK,600);check(590,1030,20,1);txt('No "message me for price"',100,1080,20,'rgba(42,15,28,.55)',500)});X.restore()})}},
+ {head:"Pick one.|Choose a *date*.",hs:62,draw:(lt)=>{phone(360,840,360,640,1,(x,y,w,h)=>{siteTop(x,y,w);X.fillStyle=CK[0].bg;rr(x+12,y+68,w-24,110,16);X.fill();cake(x+70,y+165,.34,CK[0],false);txt('Chocolate cake',x+130,y+108,20,INK,700);txt('1 kg · Rs 4,200',x+130,y+140,17,'#BE185D',700);check(x+w-40,y+122,16*back(pr(lt,.15,.3)),1);
+    txt('Pick a date',x+16,y+210,19,INK,700);txt('January 2027',x+w-16,y+210,15,'rgba(42,15,28,.55)',600,'right');
+    const cw=(w-32)/7;['M','T','W','T','F','S','S'].forEach((d,i)=>txt(d,x+16+cw*i+cw/2,y+244,14,'rgba(42,15,28,.45)',700,'center'));
+    const pick=16;const pk=oc(pr(lt,.6,.25));for(let d=1;d<=31;d++){const idx=d+3,col=idx%7,row=Math.floor(idx/7);const cx=x+16+cw*col+cw/2,cy=y+278+row*44;const a=oc(pr(lt,.1+d*.008,.25));
+     A(a,()=>{if(d==pick&&pk>0){X.fillStyle=PINK;X.beginPath();X.arc(cx,cy,19*back(pk),0,7);X.fill()}txt(String(d),cx,cy+1,15,d==pick&&pk>.5?'#FFFFFF':INK,600,'center')})}
+    if(lt>.85){const ca=oc(pr(lt,.85,.25));A(ca,()=>txt('Sat, 16 January ✓',x+w/2,y+h-104,17,'#15803D',700,'center'))}
+    waBtn(x+w/2,y+h-50,w-40,back(pr(lt,.95,.35))*(1-.06*oc(pr(lt,1.25,.1))+.06*oc(pr(lt,1.37,.12))))});
+   const cw2=(360-32)/7;tap(180+16+cw2*5+cw2/2,520+278+2*44,lt,.5);tap(360,840+320-50,lt,1.25)}},
+ {head:"The order goes straight|to *WhatsApp*.",hs:52,draw:(lt)=>{phone(360,850,360,640,1,(x,y,w,h)=>{X.fillStyle='#ECE5DD';X.fillRect(x,y,w,h);X.fillStyle='#075E54';X.fillRect(x,y,w,70);X.fillStyle='#FFFFFF';X.beginPath();X.arc(x+38,y+38,20,0,7);X.fill();cake(x+38,y+50,.12,CK[1],false);txt('New customer',x+70,y+30,19,'#FFFFFF',700);txt('online',x+70,y+54,14,'rgba(255,255,255,.75)',500);
+    const k=oc(pr(lt,.35,.45));A(k,()=>{X.save();X.translate(0,(1-k)*40);X.fillStyle='#FFFFFF';rr(x+16,y+100,w-70,250,16);X.fill();
+     ['Hi City Cakes! New order:','🎂 Chocolate cake','⚖️ 1 kg · Rs 4,200','📅 Sat, 16 January','📍 Delivery to Kandy'].forEach((l,i)=>txt(l,x+34,y+136+i*42,i?18:17,i?INK:'#075E54',i?600:700));txt('10:42',x+w-70,y+330,12,'rgba(0,0,0,.4)',500,'right');X.restore()});
+    const r=oc(pr(lt,1.1,.35));A(r,()=>{X.fillStyle='#DCF8C6';rr(x+120,y+380,w-136,64,16);X.fill();txt('Got it! See you Saturday 🎉',x+136,y+412,15,INK,600)})});
+   const n=oc(pr(lt,.1,.4));notif(56,330+(n-1)*60,608,'💬','WhatsApp · New order','Chocolate cake, 1 kg, Sat 16 Jan',n*(1-oc(pr(lt,1.1,.3))));
+   spark(360,560,lt,.6,12);const b=back(pr(lt,1.45,.4));if(b>0)pill(360,1230,'Order lands on your phone',1,P.g,24,b)}},
+ {head:"Trace Solutions Global|builds it in *1–2 days*.",hs:48,draw:(lt)=>{[['Day 1','Your site designed'],['Day 2','Your site live']].forEach((d,i)=>{const k=back(pr(lt,.2+i*.45,.45));if(k<=0)return;const y=390+i*250;
+    X.save();X.translate(360,y+100);X.scale(k,k);X.translate(-360,-y-100);card(80,y,560,200,1,30);X.fillStyle=P.g;rr(110,y+40,120,120,24);X.fill();txt(d[0].split(' ')[0],170,y+80,22,P.bg,700,'center');txt(d[0].split(' ')[1],170,y+122,46,P.bg,700,'center');
+    txt(d[1],260,y+100,30,P.paper,700);check(590,y+100,24*back(pr(lt,.5+i*.45,.4)),1);X.restore()});
+   logo(360,1010,300,oc(pr(lt,1.3,.5)));const b=back(pr(lt,1.6,.4));if(b>0)pill(360,1150,'🎂 Your bakery, online',1,P.g,26,b)}},
+ {draw:(lt)=>endCard(lt,'Build your free concept','tracesolutionsglobal.com',['Build your free','website concept'])}
+];
+window.SCENES=DEF.map((s,i)=>Object.assign({},s,{t0:(window.STARTS||[0,2.05,4.1,8.3,11.3,13.4,15.55,17.8,19.3,21.4,24.6])[i]}));
+function fixDur(){const S=window.SCENES;S.forEach((s,i)=>{s.dur=i+1<S.length?S[i+1].t0-s.t0:99})}fixDur();
+window.setStarts=(a)=>{window.SCENES.forEach((s,i)=>s.t0=a[i]);fixDur()};
+</script></body></html>

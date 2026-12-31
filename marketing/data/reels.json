@@ -787,6 +787,124 @@
           22.6
         ]
       }
+    },
+    {
+      "id": "reel-09",
+      "date": "2026-12-31",
+      "concept": "Bakery example: cake gallery, sizes, order form straight to WhatsApp",
+      "status": "needs_voice",
+      "approval_status": "awaiting_approval",
+      "voice_status": "needs_voice",
+      "note": "Voice generated (Lowen, eleven_v4, one take, 29.2 s, 415 credits) and scenes timed to its word timings, but this sandbox cannot download ElevenLabs files. Rendered with music and sound effects only; when the owner sends the MP3, re-mix with reel_audio.py (same events) and re-mux. No re-timing needed.",
+      "script": "Your cakes look amazing. But can customers see them? A bakery without a website gets the same questions all day: which cakes, what sizes, how much? Picture City Cakes online. A gallery of every cake. Sizes and prices, clear. Pick one, choose a date, and the order goes straight to WhatsApp. Trace Solutions Global builds it in one to two days. Build your free website concept today, at tracesolutionsglobal dot com.",
+      "caption": "Your cakes look amazing, so let customers see them. A gallery of every cake, clear sizes and prices, and orders that go straight to your WhatsApp. Build your free website concept today: tracesolutionsglobal.com #SmallBusiness #SriLanka #Bakery #WebDesign",
+      "html": "marketing/reels/reel-09.html",
+      "video": "https://raw.githubusercontent.com/tracesolutionsglobal/tracesolutionsglobal/main/marketing/assets/reels/reel-09.mp4",
+      "voice": {
+        "flow": "https://elevenlabs.io/app/flows/kSQfNhhimtIWPCBoKFMr",
+        "session_id": "fBhOGtz2cZDZ5WzppxHo",
+        "generation_id": "LtMa8n42WUeFNZWAUd52",
+        "voice": "Lowen",
+        "model": "eleven_v4",
+        "duration_secs": 29.2,
+        "history_link": "https://elevenlabs.io/app/speech-synthesis/text-to-speech?historyItemId=vqxgAHYlZFYm8C15Z6Iy"
+      },
+      "starts": [
+        0,
+        2.05,
+        4.1,
+        8.3,
+        11.3,
+        13.4,
+        15.55,
+        17.8,
+        19.3,
+        21.4,
+        24.6
+      ],
+      "events": {
+        "dur": 31.7,
+        "whoosh": [
+          2.05,
+          4.1,
+          8.3,
+          11.3,
+          13.4,
+          15.55,
+          17.8,
+          19.3,
+          21.4,
+          24.6
+        ],
+        "pop": [
+          0.1,
+          4.25,
+          4.75,
+          5.25,
+          5.75,
+          6.25,
+          8.35,
+          9.3,
+          10.35,
+          13.5,
+          13.66,
+          13.82,
+          13.98,
+          14.14,
+          14.3,
+          15.85,
+          16.0,
+          16.15,
+          21.6,
+          22.05,
+          25.5
+        ],
+        "ping": [
+          6.7,
+          12.6,
+          19.4,
+          20.4
+        ],
+        "click": [
+          [
+            2.1,
+            8,
+            0.08
+          ],
+          [
+            16.8,
+            1,
+            0.1
+          ],
+          [
+            18.3,
+            1,
+            0.1
+          ],
+          [
+            19.05,
+            1,
+            0.1
+          ]
+        ],
+        "fail": [
+          3.15
+        ],
+        "boom": [
+          11.35
+        ],
+        "chime": [
+          0.6,
+          17.15,
+          20.75,
+          22.0,
+          24.7
+        ],
+        "riser": [
+          10.6,
+          23.9
+        ]
+      }
     }
   ]
 }
