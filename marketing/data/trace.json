@@ -3,8 +3,8 @@
  "name": "TRACE",
  "note": "Counts and plain summaries only. Names and contact details stay in Supabase and Gmail.",
  "pipeline": {
-  "Leads": 729,
-  "New": 726,
+  "Leads": 774,
+  "New": 771,
   "Draft ready": 0,
   "Contacted": 0,
   "Called": 1,
@@ -13,8 +13,8 @@
  },
  "agents": {
   "dilini": {
-   "last_run": "2026-12-30T17:40:00+05:30",
-   "summary": "Christmas campaign day 16 (Florists & event decorators), run at 17:30 after Firecrawl credits refreshed: 80 places checked on Google Maps in Borella, Wellawatte, Kotte and Peradeniya. 46 new no-website florists saved to the lead sheet; 22 skipped for having their own website (20 on Maps, 2 found on Google), others duplicates or not florists. Credits ran out again after 25 Google double-checks, so 21 leads (mostly Peradeniya) are marked 'not double-checked'. 1 public business email found (from directory listings); 45 are for calling or WhatsApp."
+   "last_run": "2026-12-31T17:40:00+05:30",
+   "summary": "Christmas campaign day 17, the last day (Pet shops & vet clinics), run at 17:30 after Firecrawl credits refreshed: 59 places checked on Google Maps in Ragama, Kandana, Polonnaruwa and Puttalam. 45 new no-website pet shops, aquariums and vet clinics saved to the lead sheet; 6 skipped for having their own website, 4 closed or not pet businesses, 1 duplicate. 11 double-checked on Google (none had their own site); 34 are marked 'not double-checked yet'. 1 public business email found (pet directory listing); 44 are for calling or WhatsApp."
   },
   "arjun": {
    "last_run": "2026-12-31T14:53:00+05:30",
@@ -27,8 +27,8 @@
    "real": 0
   },
   "kasun": {
-   "last_run": "2026-12-30T17:40:00+05:30",
-   "summary": "Christmas campaign day 16: 1 Christmas offer email sent from sales@ via Resend to a no-website florist in Kotte (public directory email). Lead updated with last contact, follow-up in 5 days and the Resend id. The other 45 florists had no public email, so nothing was guessed; they are in the lead sheet for calling."
+   "last_run": "2026-12-31T17:40:00+05:30",
+   "summary": "Christmas campaign day 17 (last day): 1 Christmas offer email sent from sales@ via Resend to a no-website dog day care in Kandana (public directory email). Lead updated with last contact, follow-up in 5 days and the Resend id. The other 44 had no public email, so nothing was guessed. Campaign total: 66 emails sent over 15 days."
   },
   "sahan": {
    "last_run": "2026-12-30T11:30:00+05:30",

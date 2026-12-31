@@ -343,6 +343,22 @@
    "emailed": 1,
    "skipped_have_website": 22,
    "not_checked": 21
+  },
+  {
+   "date": "2026-12-31",
+   "niche": "Pet shops & vet clinics",
+   "cities": [
+    "Ragama",
+    "Kandana",
+    "Polonnaruwa",
+    "Puttalam"
+   ],
+   "found": 59,
+   "no_website": 45,
+   "with_email": 1,
+   "emailed": 1,
+   "skipped_have_website": 6,
+   "not_checked": 34
   }
  ],
  "price_html": "<p style=\"font-size:18px;margin:16px 0\">Our normal price: <s style=\"color:#888\">Rs. 65,000</s><br><b style=\"font-size:24px;color:#158A49\">Christmas price: Rs. 35,000</b></p>",
