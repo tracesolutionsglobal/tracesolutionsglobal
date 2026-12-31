@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T11:30:00+05:30",
+ "updated": "2026-12-31T08:25:00+05:30",
  "name": "TRACE",
  "note": "Counts and plain summaries only. Names and contact details stay in Supabase and Gmail.",
  "pipeline": {
@@ -35,8 +35,8 @@
    "summary": "Third website concept built: a bakery and restaurant in Colombo (today's counter in four tabs, cake order form that writes the WhatsApp message). Pull request open for review. The gym and vegetarian restaurant concepts are still not merged, so no leads were moved to Demo ready."
   },
   "oshan": {
-   "last_run": "2026-12-30T08:15:25+05:30",
-   "summary": "Pages unchecked (Firecrawl out of credits, site blocked from this runner). Supabase healthy; all 12 TRACE and marketing jobs enabled, none failed. Images for the next 3 days OK except Bake Away ba-04, ba-05 and ba-06 (missing). Still wrong: Trace Street Clothing and Bake Away Facebook not connected in Windsor.ai (tsc-11 failed yesterday, tsc-12 will fail tonight), Bake Away Instagram needs sign-in, TSG posts tsg-12 to tsg-19 waiting for approval. New: reels 05 to 07 now wait for your OK before posting."
+   "last_run": "2026-12-31T08:25:00+05:30",
+   "summary": "Main site pages up again (home, build, work, marketing, TRACE all 200); demo pages unchecked (Firecrawl credits ran out). Supabase healthy; all 12 TRACE and marketing jobs enabled, none failed. Images for the next 3 days OK except Bake Away ba-05 and ba-06 (missing). Still wrong: Trace Street Clothing and Bake Away Facebook not connected (tsc-13 on 1 Jan will fail), Bake Away Instagram needs sign-in, TSG posts tsg-14 to tsg-21 waiting for approval, reels 05 to 08 not approved."
   },
   "gaya": {
    "last_run": "2026-12-27T18:40:00+05:30",
@@ -44,94 +44,95 @@
   }
  },
  "ops": {
-  "checked": "2026-12-30T08:15:25+05:30",
+  "checked": "2026-12-31T08:25:00+05:30",
   "ok": false,
   "problems": [
-   "Could not check the website or demo pages today: Firecrawl is out of credits and direct access is blocked here. Open tracesolutionsglobal.com yourself to confirm it loads, or top up Firecrawl.",
-   "Trace Street Clothing Facebook is still not connected in Windsor.ai, so yesterday's tsc-11 failed and today's tsc-12 (6:47 PM) will fail too. Reconnect it at onboard.windsor.ai before this evening.",
+   "Trace Street Clothing Facebook is still not connected in Windsor.ai, so tomorrow's tsc-13 'Red Flag' (1 Jan) will fail. Reconnect it at onboard.windsor.ai before 1 Jan evening.",
    "Bake Away Facebook is still not connected and Bake Away Instagram (bake_away_sl) still needs to sign in again on Windsor.ai (password changed).",
-   "Bake Away images ba-04 (today), ba-05 (1 Jan) and ba-06 (2 Jan) are missing (404). Add them to marketing/assets/ba/, or Falcon will skip them.",
-   "TSG slot posts tsg-12 to tsg-19 (today to 2 Jan) are on hold waiting for your approval; only approved posts go out.",
-   "Reels reel-05, reel-06 and reel-07 are waiting for your OK by email reply; nothing is posted until you approve."
+   "Bake Away images ba-05 (1 Jan) and ba-06 (2 Jan) are still missing (404). Add them to marketing/assets/ba/, or Falcon will skip them.",
+   "TSG slot posts tsg-14 to tsg-21 (today to 3 Jan) are on hold waiting for your approval; today's two TSG posts will not go out unless you approve them.",
+   "Trace Street Clothing tsc-14 'Star Girl' (2 Jan) is held: duplicate title. Rename it and set it back to ready if you want it posted.",
+   "Reels reel-05 to reel-07 wait for your OK by email reply, and reel-08 has no voiceover yet (needs_voice); nothing is posted until you approve.",
+   "Demo pages could not be checked: Firecrawl credits ran out after the 5 main pages (they refresh about 5:20 PM today)."
   ],
   "pages": [
    {
     "name": "Home",
     "url": "https://tracesolutionsglobal.com/",
-    "status": "unchecked",
-    "note": "Could not check: Firecrawl is out of credits (daily allowance resets about 5:20 PM today) and this runner's network blocks the site"
+    "status": "up",
+    "note": "HTTP 200 via Firecrawl"
    },
    {
     "name": "Build",
     "url": "https://tracesolutionsglobal.com/build.html",
-    "status": "unchecked",
-    "note": "Could not check: Firecrawl is out of credits (daily allowance resets about 5:20 PM today) and this runner's network blocks the site"
+    "status": "up",
+    "note": "HTTP 200 via Firecrawl"
    },
    {
     "name": "Work",
     "url": "https://tracesolutionsglobal.com/work.html",
-    "status": "unchecked",
-    "note": "Could not check: Firecrawl is out of credits (daily allowance resets about 5:20 PM today) and this runner's network blocks the site"
+    "status": "up",
+    "note": "HTTP 200 via Firecrawl"
    },
    {
     "name": "Marketing dashboard",
     "url": "https://tracesolutionsglobal.com/marketing/",
-    "status": "unchecked",
-    "note": "Could not check: Firecrawl is out of credits (daily allowance resets about 5:20 PM today) and this runner's network blocks the site"
+    "status": "up",
+    "note": "HTTP 200 via Firecrawl"
    },
    {
     "name": "TRACE command centre",
     "url": "https://tracesolutionsglobal.com/trace/",
-    "status": "unchecked",
-    "note": "Could not check: Firecrawl is out of credits (daily allowance resets about 5:20 PM today) and this runner's network blocks the site"
+    "status": "up",
+    "note": "HTTP 200 via Firecrawl"
    },
    {
     "name": "Demo: bake-away",
     "url": "https://tracesolutionsglobal.com/demos/bake-away/",
     "status": "unchecked",
-    "note": "Could not check: Firecrawl is out of credits (daily allowance resets about 5:20 PM today) and this runner's network blocks the site"
+    "note": "Could not check: Firecrawl credits ran out (refresh about 5:20 PM) and this runner's network blocks the site"
    },
    {
     "name": "Demo: forma-gym",
     "url": "https://tracesolutionsglobal.com/demos/forma-gym/",
     "status": "unchecked",
-    "note": "Could not check: Firecrawl is out of credits (daily allowance resets about 5:20 PM today) and this runner's network blocks the site"
+    "note": "Could not check: Firecrawl credits ran out (refresh about 5:20 PM) and this runner's network blocks the site"
    },
    {
     "name": "Demo: lamp-login",
     "url": "https://tracesolutionsglobal.com/demos/lamp-login/",
     "status": "unchecked",
-    "note": "Could not check: Firecrawl is out of credits (daily allowance resets about 5:20 PM today) and this runner's network blocks the site"
+    "note": "Could not check: Firecrawl credits ran out (refresh about 5:20 PM) and this runner's network blocks the site"
    },
    {
     "name": "Demo: leap-yard",
     "url": "https://tracesolutionsglobal.com/demos/leap-yard/",
     "status": "unchecked",
-    "note": "Could not check: Firecrawl is out of credits (daily allowance resets about 5:20 PM today) and this runner's network blocks the site"
+    "note": "Could not check: Firecrawl credits ran out (refresh about 5:20 PM) and this runner's network blocks the site"
    },
    {
     "name": "Demo: mandi-house",
     "url": "https://tracesolutionsglobal.com/demos/mandi-house/",
     "status": "unchecked",
-    "note": "Could not check: Firecrawl is out of credits (daily allowance resets about 5:20 PM today) and this runner's network blocks the site"
+    "note": "Could not check: Firecrawl credits ran out (refresh about 5:20 PM) and this runner's network blocks the site"
    },
    {
     "name": "Demo: new-mart",
     "url": "https://tracesolutionsglobal.com/demos/new-mart/",
     "status": "unchecked",
-    "note": "Could not check: Firecrawl is out of credits (daily allowance resets about 5:20 PM today) and this runner's network blocks the site"
+    "note": "Could not check: Firecrawl credits ran out (refresh about 5:20 PM) and this runner's network blocks the site"
    },
    {
     "name": "Demo: sample-store",
     "url": "https://tracesolutionsglobal.com/demos/sample-store/",
     "status": "unchecked",
-    "note": "Could not check: Firecrawl is out of credits (daily allowance resets about 5:20 PM today) and this runner's network blocks the site"
+    "note": "Could not check: Firecrawl credits ran out (refresh about 5:20 PM) and this runner's network blocks the site"
    },
    {
     "name": "Demo: team-dashboard",
     "url": "https://tracesolutionsglobal.com/demos/team-dashboard/",
     "status": "unchecked",
-    "note": "Could not check: Firecrawl is out of credits (daily allowance resets about 5:20 PM today) and this runner's network blocks the site"
+    "note": "Could not check: Firecrawl credits ran out (refresh about 5:20 PM) and this runner's network blocks the site"
    }
   ],
   "accounts": [
@@ -176,73 +177,73 @@
     "name": "Falcon daily posting (7 PM)",
     "enabled": true,
     "last_status": "succeeded",
-    "last_run": "2026-12-29T18:51:02+05:30"
+    "last_run": "2026-12-30T18:49:51+05:30"
    },
    {
     "name": "Falcon TSG twice daily (9:47 and 4:47 PM)",
     "enabled": true,
     "last_status": "succeeded",
-    "last_run": "2026-12-29T16:51:20+05:30"
+    "last_run": "2026-12-30T16:50:42+05:30"
    },
    {
     "name": "Marketing team Sundays (Captain America, Scarlet Witch, Hawkeye, Vision)",
     "enabled": true,
     "last_status": "succeeded",
-    "last_run": "2026-12-27T17:32:33+05:30"
+    "last_run": "2026-12-27T17:23:22+05:30"
    },
    {
     "name": "Daily concept reel: make + send for approval",
     "enabled": true,
     "last_status": "succeeded",
-    "last_run": "2026-12-29T11:18:52+05:30"
+    "last_run": "2026-12-30T11:13:48+05:30"
    },
    {
     "name": "Daily concept reel: post only after owner approves",
     "enabled": true,
     "last_status": "succeeded",
-    "last_run": "2026-12-30T00:04:17+05:30"
+    "last_run": "2026-12-31T00:03:24+05:30"
    },
    {
     "name": "War Machine daily health check",
     "enabled": true,
     "last_status": "running now",
-    "last_run": "2026-12-30T08:15:25+05:30"
+    "last_run": "2026-12-31T08:14:02+05:30"
    },
    {
     "name": "Doctor Strange new enquiries",
     "enabled": true,
     "last_status": "succeeded",
-    "last_run": "2026-12-29T09:24:12+05:30"
+    "last_run": "2026-12-30T09:23:37+05:30"
    },
    {
     "name": "Black Widow weekly leads",
     "enabled": true,
     "last_status": "succeeded",
-    "last_run": "2026-12-28T10:23:01+05:30"
+    "last_run": "2026-12-28T10:20:15+05:30"
    },
    {
     "name": "Christmas outreach (Black Widow + Spider-Man)",
     "enabled": true,
     "last_status": "succeeded",
-    "last_run": "2026-12-29T10:40:53+05:30"
+    "last_run": "2026-12-30T10:39:55+05:30"
    },
    {
     "name": "Spider-Man sales drafts",
     "enabled": true,
     "last_status": "succeeded",
-    "last_run": "2026-12-29T10:45:18+05:30"
+    "last_run": "2026-12-29T10:43:28+05:30"
    },
    {
     "name": "Iron Man weekly website concept",
     "enabled": true,
     "last_status": "succeeded",
-    "last_run": "2026-12-23T11:11:24+05:30"
+    "last_run": "2026-12-30T11:07:38+05:30"
    },
    {
     "name": "Black Panther guardian + weekly brief",
     "enabled": true,
     "last_status": "succeeded",
-    "last_run": "2026-12-27T18:16:52+05:30"
+    "last_run": "2026-12-27T18:14:00+05:30"
    }
   ]
  },
