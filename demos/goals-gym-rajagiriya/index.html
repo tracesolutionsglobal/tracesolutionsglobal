@@ -1,0 +1,259 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Goal's Gym Rajagiriya · Website concept</title>
+<meta name="description" content="Website concept by Trace Solutions Global for a gym in Rajagiriya: training areas, sample weeks by goal, membership and visit requests.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#17191c">
+<style>
+@font-face{font-family:Barlow;font-weight:400;font-display:swap;src:url(fonts/barlow-latin-400-normal.woff2) format("woff2")}
+@font-face{font-family:Barlow;font-weight:600;font-display:swap;src:url(fonts/barlow-latin-600-normal.woff2) format("woff2")}
+@font-face{font-family:Barlow;font-weight:700;font-display:swap;src:url(fonts/barlow-latin-700-normal.woff2) format("woff2")}
+@font-face{font-family:"Barlow Condensed";font-weight:700;font-display:swap;src:url(fonts/barlow-condensed-latin-700-normal.woff2) format("woff2")}
+/* Accent follows the chosen goal, using competition plate colours: red 25, blue 20, green 10 */
+:root{--c:#c4202e;--c-soft:#f8e3e5;--bg:#e9ecee;--paper:#fff;--ink:#17191c;--ink-2:#4c535b;--line:#cbd1d6;--rubber:#17191c;--head:"Barlow Condensed","Arial Narrow",sans-serif}
+:root[data-goal=fat]{--c:#1650b0;--c-soft:#e0e9f8}
+:root[data-goal=begin]{--c:#19713f;--c-soft:#def0e5}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.55 Barlow,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+button,input,select{font:inherit;color:inherit}
+.wrap{max-width:1180px;margin:0 auto;padding-inline:clamp(18px,4vw,36px)}
+h1,h2,h3,p{margin:0}
+h1,h2{font-family:var(--head);font-weight:700;line-height:.98;text-wrap:balance}
+h1{font-size:clamp(3.1rem,7.2vw,5.9rem)}
+h2{font-size:clamp(2.3rem,4.6vw,3.6rem)}
+h3{font-size:1.3rem;font-weight:700;line-height:1.25}
+.lead{color:var(--ink-2);max-width:54ch;font-size:1.1rem;margin-top:1rem}
+section{padding:clamp(3.6rem,8vw,6.2rem) 0}
+:focus-visible{outline:3px solid var(--c);outline-offset:3px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:.5rem 1.4rem;border-radius:6px;border:2px solid var(--c);background:var(--c);color:#fff;font-weight:700;text-decoration:none;cursor:pointer;transition:background .3s,border-color .3s,filter .15s}
+.btn:hover{filter:brightness(.9)}
+.btn.line{background:none;color:var(--ink);border-color:var(--ink)}
+.ph{display:inline-block;border:1.5px dashed currentColor;border-radius:4px;padding:.02em .4em;font-weight:600;font-size:.94em;line-height:1.4}
+
+.concept{background:var(--rubber);color:#fff;text-align:center;font-size:.9rem;font-weight:600;padding:.5rem 1rem}
+.concept a{text-underline-offset:3px}
+.top{position:sticky;top:0;z-index:10;background:var(--paper);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;gap:1.6rem;min-height:68px}
+.logo{font-family:var(--head);font-weight:700;font-size:1.65rem;line-height:1;text-decoration:none;margin-right:auto;white-space:nowrap}
+.logo span{color:var(--c);transition:color .3s}
+.top nav{display:flex;gap:1.5rem;font-weight:600}
+.top nav a{text-decoration:none;padding:.6rem 0}
+.top nav a:hover{text-decoration:underline;text-underline-offset:5px}
+.top .btn{min-height:44px}
+
+.hero{padding:clamp(2.4rem,5vw,4.4rem) 0 clamp(3rem,6vw,5rem);background:var(--paper)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:clamp(2rem,5vw,4.5rem);align-items:center}
+.goals{border:0;padding:0;margin:1.9rem 0 1.6rem}
+.goals legend{font-weight:700;padding:0;margin-bottom:.6rem}
+.goals div{display:flex;flex-wrap:wrap;gap:.6rem}
+.goals input{position:absolute;opacity:0}
+.goals label{display:inline-flex;align-items:center;gap:.6rem;min-height:48px;padding:.4rem 1.1rem .4rem .8rem;border:2px solid var(--line);border-radius:999px;font-weight:600;cursor:pointer}
+.goals label::before{content:"";width:20px;height:20px;border-radius:50%;border:6px solid var(--p);background:#fff}
+.goals input:checked+label{border-color:var(--p);background:var(--c-soft)}
+.goals input:focus-visible+label{outline:3px solid var(--p);outline-offset:3px}
+.plate{width:100%;max-width:500px;display:block;margin:0 auto}
+.plate .face,.plate .on{fill:var(--c);transition:fill .35s}
+.plate .off{fill:#343a41}
+.plate text{font-family:var(--head);font-weight:700;text-anchor:middle;dominant-baseline:central}
+
+.areas{display:grid;grid-template-columns:1.35fr 1fr;grid-template-rows:1fr 1fr;gap:1.1rem;margin-top:2.2rem}
+.area{background:var(--paper);border-radius:10px;overflow:hidden;display:flex;flex-direction:column}
+.area:first-child{grid-row:span 2}
+.slot{flex:1;min-height:190px;background:#d3d9de;display:grid;place-items:center;color:#3e464e;position:relative;padding:1rem}
+.area:first-child .slot{min-height:380px}
+.slot svg{width:min(62%,300px);height:auto;color:#a5afb8}
+.slot span{position:absolute;left:1rem;bottom:.9rem;font-size:.9rem;font-weight:600}
+.area div:last-child{padding:1.2rem 1.3rem 1.4rem}
+.area p{color:var(--ink-2);margin-top:.25rem}
+
+.weekly{background:var(--rubber);color:#fff}
+.weekly .lead{color:#c3cad1}
+.week{list-style:none;padding:0;margin:2.2rem 0 0;display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:.6rem}
+.week li{background:#262b30;border-top:6px solid var(--c);border-radius:6px;padding:1rem .9rem 1.2rem;min-height:180px;transition:border-color .35s}
+.week li.rest{border-color:#4b535b;background:none;box-shadow:inset 0 0 0 1px #343a41}
+.week b{display:block;font-size:1.06rem;line-height:1.25;margin:.5rem 0 .4rem}
+.week small{font-size:.92rem;font-weight:600;color:#c3cad1}
+.week p{font-size:.95rem;line-height:1.4;color:#c3cad1}
+.fine{margin-top:1.2rem;font-size:.98rem;color:var(--ink-2)}
+.weekly .fine{color:#c3cad1}
+
+.two{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(1.8rem,5vw,4rem);align-items:start}
+.table{background:var(--paper);border-radius:10px;padding:.4rem 1.5rem}
+.table div{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:.4rem 1.2rem;padding:1.15rem 0;border-bottom:1px solid var(--line)}
+.table div:last-child{border:0}
+.table p{color:var(--ink-2)}
+.table h3+p{margin-top:.1rem}
+.classes{margin-top:clamp(3rem,6vw,4.6rem)}
+
+.book{background:var(--paper)}
+form,.done{border:2px solid var(--ink);border-radius:10px;padding:clamp(1.2rem,3vw,2rem)}
+.f{display:grid;gap:.3rem;margin-bottom:1rem}
+.f label{font-weight:600}
+.f input,.f select{width:100%;min-height:50px;padding:.6rem .8rem;border:1.5px solid #7d868f;border-radius:6px;background:#fff;font-size:17px}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:0 1rem}
+form .btn{width:100%}
+.err{color:#a3121f;font-weight:600;margin-bottom:.8rem}
+.msg{background:var(--c-soft);border-radius:10px 10px 10px 2px;padding:1rem 1.2rem;margin:1rem 0;white-space:pre-line;overflow-wrap:anywhere}
+.facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.8rem;margin-top:2rem}
+.facts>div{border-top:3px solid var(--ink);padding-top:1rem}
+.facts p{margin:.3rem 0 1rem;color:var(--ink-2)}
+footer{background:var(--rubber);color:#c3cad1;padding:2.2rem 0}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.6rem 2rem}
+footer a{color:#fff}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+[hidden]{display:none!important}
+@media(max-width:940px){.week{grid-template-columns:1fr}.week li{min-height:0;display:grid;grid-template-columns:3.4rem 1fr;border-top:0;border-left:6px solid var(--c);padding:.85rem 1rem}.week small{grid-row:span 2;padding-top:.1rem}.week b{margin:0 0 .15rem}.top nav{display:none}}
+@media(max-width:800px){.hero .wrap,.two{grid-template-columns:minmax(0,1fr)}.areas{grid-template-columns:1fr;grid-template-rows:none}.area:first-child{grid-row:auto}.area:first-child .slot,.slot{min-height:220px}.facts{grid-template-columns:1fr}.plate{max-width:380px}}
+@media(max-width:480px){.pair{grid-template-columns:1fr}.logo{font-size:1.4rem}.top .wrap{gap:1rem}.top .btn{padding-inline:1rem}.hero-cta .btn{width:100%}}
+.hero-cta{display:flex;flex-wrap:wrap;gap:.7rem}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div class="concept">Website concept by <a href="/">Trace Solutions Global</a></div>
+<header class="top"><div class="wrap">
+  <a class="logo" href="#top">Goal's Gym <span>Rajagiriya</span></a>
+  <nav aria-label="Main"><a href="#train">Training</a><a href="#week">Your week</a><a href="#join">Membership</a><a href="#visit">Find us</a></nav>
+  <a class="btn" href="#book">Book a visit</a>
+</div></header>
+
+<main id="top">
+<section class="hero"><div class="wrap">
+  <div>
+    <h1>What's your goal?</h1>
+    <p class="lead">Pick one and see how a training week could look at Goal's Gym, on Rajagiriya Road.</p>
+    <fieldset class="goals"><legend>My goal is to</legend><div>
+      <span style="--p:#c4202e"><input type="radio" name="goal" id="g1" value="muscle" checked><label for="g1">Build muscle</label></span>
+      <span style="--p:#1650b0"><input type="radio" name="goal" id="g2" value="fat"><label for="g2">Lose weight</label></span>
+      <span style="--p:#19713f"><input type="radio" name="goal" id="g3" value="begin"><label for="g3">Just get started</label></span>
+    </div></fieldset>
+    <div class="hero-cta"><a class="btn" href="#book">Book a visit</a><a class="btn line" href="#week">See the full week</a></div>
+  </div>
+  <svg class="plate" id="plate" viewBox="0 0 500 500" role="img" aria-labelledby="plateT"><title id="plateT"></title><g id="plateG"></g></svg>
+</div></section>
+
+<section id="train"><div class="wrap">
+  <h2>Three ways to train</h2>
+  <p class="lead">Strength, cardio and functional training under one roof. Your own photos go in each space below.</p>
+  <div class="areas">
+    <article class="area"><div class="slot"><svg viewBox="0 0 300 120" fill="currentColor" aria-hidden="true"><rect x="0" y="55" width="300" height="10" rx="5"/><rect x="38" y="10" width="20" height="100" rx="6"/><rect x="64" y="26" width="14" height="68" rx="5"/><rect x="242" y="10" width="20" height="100" rx="6"/><rect x="222" y="26" width="14" height="68" rx="5"/></svg><span>Your photo: weights area</span></div><div><h3>Strength</h3><p>For building muscle, getting stronger and learning good form.</p></div></article>
+    <article class="area"><div class="slot"><svg viewBox="0 0 300 120" fill="none" stroke="currentColor" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 64h70l24-46 40 88 30-66 16 24h104"/></svg><span>Your photo: cardio machines</span></div><div><h3>Cardio</h3><p>For stamina, heart health and burning energy.</p></div></article>
+    <article class="area"><div class="slot"><svg viewBox="0 0 300 130" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M118 52c-8-20-4-46 32-46s40 26 32 46a42 42 0 1 1-64 0zm15-9a42 42 0 0 1 34 0c5-13 1-22-17-22s-22 9-17 22z"/></svg><span>Your photo: functional area</span></div><div><h3>Functional</h3><p>For moving better, balance and everyday strength.</p></div></article>
+  </div>
+</div></section>
+
+<section class="weekly" id="week"><div class="wrap">
+  <h2 id="weekH"></h2>
+  <p class="lead" id="weekP"></p>
+  <ol class="week" id="weekL"></ol>
+  <p class="fine">A sample week to show the idea. Your trainers would supply the real plans. Change the goal at the <a href="#top">top of the page</a>.</p>
+</div></section>
+
+<section id="join"><div class="wrap">
+  <div class="two">
+    <div><h2>Membership</h2><p class="lead">Clear prices mean fewer phone calls and more people walking in ready to join.</p></div>
+    <div class="table">
+      <div><span><h3>Day pass</h3><p>One visit</p></span><span class="ph">[YOUR PRICE]</span></div>
+      <div><span><h3>Monthly</h3><p>Renews each month</p></span><span class="ph">[YOUR PRICE]</span></div>
+      <div><span><h3>Yearly</h3><p>Twelve months</p></span><span class="ph">[YOUR PRICE]</span></div>
+      <div><span><h3>Personal training</h3><p>One to one with a trainer</p></span><span class="ph">[YOUR PRICE]</span></div>
+    </div>
+  </div>
+  <div class="two classes">
+    <div><h2>Classes</h2><p class="lead">If you run group sessions, members can check the timetable here before they leave home.</p></div>
+    <div class="table">
+      <div><h3 class="ph">[CLASS NAME]</h3><span class="ph">[DAY AND TIME]</span></div>
+      <div><h3 class="ph">[CLASS NAME]</h3><span class="ph">[DAY AND TIME]</span></div>
+      <div><h3 class="ph">[CLASS NAME]</h3><span class="ph">[DAY AND TIME]</span></div>
+    </div>
+  </div>
+</div></section>
+
+<section class="book" id="book"><div class="wrap two">
+  <div><h2>Come and see the gym</h2><p class="lead">Choose a day and time. Your request arrives at the front desk as a WhatsApp message, ready to answer.</p></div>
+  <div>
+    <form id="form" novalidate>
+      <div class="pair">
+        <div class="f"><label for="n">Your name</label><input id="n" autocomplete="name"></div>
+        <div class="f"><label for="p">Phone or WhatsApp</label><input id="p" type="tel" autocomplete="tel" placeholder="07X XXX XXXX"></div>
+        <div class="f"><label for="d">Day</label><input id="d" type="date"></div>
+        <div class="f"><label for="t">Time</label><select id="t"><option>Morning</option><option>Afternoon</option><option>Evening</option></select></div>
+      </div>
+      <p class="err" id="err" role="alert" hidden></p>
+      <button class="btn">Book a visit</button>
+      <p class="fine">This is a concept, so nothing is sent or saved.</p>
+    </form>
+    <div class="done" id="done" tabindex="-1" hidden>
+      <h3>This is the message the gym would receive</h3>
+      <p class="msg" id="msg"></p>
+      <p>This is a concept, so nothing was sent or saved.</p>
+      <p style="margin-top:1rem"><button class="btn line" id="again" type="button">Change the details</button></p>
+    </div>
+  </div>
+</div></section>
+
+<section id="visit"><div class="wrap">
+  <h2>Find us on Rajagiriya Road</h2>
+  <div class="facts">
+    <div><h3>Address</h3><p>27 Rajagiriya Road, Rajagiriya</p><a class="btn" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=Goal%27s%20Gym%20Rajagiriya%2C%2027%20Rajagiriya%20Rd">Get directions</a></div>
+    <div><h3>Opening hours</h3><p>Weekdays <span class="ph">[YOUR HOURS]</span></p><p>Weekends <span class="ph">[YOUR HOURS]</span></p></div>
+    <div><h3>Call or WhatsApp</h3><p><span class="ph">[YOUR NUMBER]</span></p></div>
+  </div>
+</div></section>
+</main>
+
+<footer><div class="wrap"><span>Goal's Gym Rajagiriya</span><span>Website concept by <a href="/">Trace Solutions Global</a></span></div></footer>
+
+<script>
+const DAYS = ["Mon","Tue","Wed","Thu","Fri","Sat","Sun"];
+/* Sample weeks: [session, detail], or null for a rest day */
+const GOALS = {
+  muscle: { title: "A week to build muscle", label: "build muscle", text: "Four lifting days, with time to recover in between.",
+    week: [["Chest and arms","Presses, dips and curls."],["Back","Rows and pulldowns."],null,["Legs","Squats, leg press and calves."],null,["Full body","Big lifts, steady pace."],null] },
+  fat: { title: "A week to lose weight", label: "lose weight", text: "Five shorter sessions that mix cardio with strength.",
+    week: [["Cardio","Easy pace, 30 minutes."],["Full body","Light weights, short rests."],["Functional","Kettlebells and bodyweight."],null,["Cardio","Short, faster intervals."],["Full body","Machines, then a stretch."],null] },
+  begin: { title: "A week to get started", label: "just get started", text: "Three sessions, with a day off after each one.",
+    week: [["Learn the machines","Light weights, good form."],null,["Easy cardio","20 minutes, then stretch."],null,["Full body","Monday's moves again."],null,null] }
+};
+const $ = s => document.getElementById(s);
+const pt = (r, a) => [250 + r * Math.sin(a), 250 - r * Math.cos(a)].map(n => n.toFixed(1)).join(" ");
+let goal = "muscle";
+
+function show(k) {
+  goal = k; const g = GOALS[k], n = g.week.filter(Boolean).length, gap = .035, step = Math.PI * 2 / 7;
+  document.documentElement.dataset.goal = k;
+  $("plateT").textContent = `Weight plate showing ${n} training days: ${g.week.map((d, i) => d && DAYS[i]).filter(Boolean).join(", ")}`;
+  let s = '<circle cx="250" cy="250" r="246" fill="#17191c"/>';
+  g.week.forEach((d, i) => {
+    const a = i * step - step / 2 + gap, b = a + step - gap * 2, m = (a + b) / 2, [x, y] = pt(186, m).split(" ");
+    s += `<path class="${d ? "on" : "off"}" d="M${pt(232, a)}A232 232 0 0 1 ${pt(232, b)}L${pt(140, b)}A140 140 0 0 0 ${pt(140, a)}Z"/><text x="${x}" y="${y}" font-size="38" fill="${d ? "#fff" : "#b4bcc4"}">${DAYS[i]}</text>`;
+  });
+  s += `<circle cx="250" cy="250" r="122" fill="#e9ecee"/><text x="250" y="226" font-size="112" fill="#17191c">${n}</text><text x="250" y="304" font-size="30" fill="#17191c">days a week</text>`;
+  $("plateG").innerHTML = s;
+  $("weekH").textContent = g.title; $("weekP").textContent = g.text;
+  $("weekL").innerHTML = g.week.map((d, i) => `<li class="${d ? "" : "rest"}"><small>${DAYS[i]}</small><b>${d ? d[0] : "Rest"}</b><p>${d ? d[1] : "Recover and sleep well."}</p></li>`).join("");
+}
+document.querySelectorAll("[name=goal]").forEach(r => r.addEventListener("change", () => show(r.value)));
+show((document.querySelector("[name=goal]:checked") || {}).value || "muscle");
+
+const now = new Date(); now.setMinutes(now.getMinutes() - now.getTimezoneOffset());
+$("d").min = now.toISOString().slice(0, 10);
+$("form").addEventListener("submit", e => {
+  e.preventDefault();
+  const n = $("n").value.trim(), p = $("p").value.trim(), d = $("d").value;
+  const bad = !n ? ["n", "Add your name."] : p.replace(/\D/g, "").length < 9 ? ["p", "Add a phone number with at least 9 digits."] : !d || d < $("d").min ? ["d", "Choose today or a later day."] : null;
+  $("err").hidden = !bad;
+  if (bad) { $("err").textContent = bad[1]; $(bad[0]).focus(); return; }
+  const day = new Date(d + "T12:00").toLocaleDateString("en-GB", { weekday: "long", day: "numeric", month: "long" });
+  $("msg").textContent = `Hi, I'd like to visit the gym.\nName: ${n}\nPhone: ${p}\nWhen: ${day}, ${$("t").value.toLowerCase()}\nMy goal: ${GOALS[goal].label}`;
+  $("form").hidden = true; $("done").hidden = false; $("done").focus();
+});
+$("again").addEventListener("click", () => { $("done").hidden = true; $("form").hidden = false; $("n").focus(); });
+</script>
+</body>
+</html>
